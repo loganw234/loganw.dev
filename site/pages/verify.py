@@ -40,8 +40,8 @@ import re
 
 import facts
 from pages import _dossier
-from pages.corrections import (G3D2_ENTRY, CI_RED_ENTRY, LEAD_1102_ENTRY, M3F3_ENTRY, M3L_ENTRY, entry_prose,
-                               pinned_entry_date)
+from pages.corrections import (G3D2_ENTRY, CI_RED_ENTRY, LEAD_1102_ENTRY, M3CR_ENTRY, M3F3_ENTRY, M3L_ENTRY,
+                               entry_prose, pinned_entry_date)
 from render import C, L, SOURCE_REPO, render
 
 PAGE = {"file": "verify.html", "nav": "Verify",
@@ -92,8 +92,9 @@ def checks():
 
     # The replay is a committed build product, and its record says so (decision 56 asks no cost of it: it has a
     # browser tab and no time). What it holds is the page's own README's sample. The module it runs was stale from
-    # 2026-10-22 until b9d60ebc, as the entry quoted below says; the record tells of an earlier stale module too, in
-    # its section on ABI 0.12, so this gives no count (verifier-P2's first pass, round 3).
+    # 2026-10-22 until b9d60ebc, as the entry quoted below says; the README holds rebuilds at earlier ABI steps too
+    # (its line 971 at be0653b is on ABI 0.12, where a module lacked exports), so this gives no count of stale
+    # periods (verifier-P2's first pass, round 3; corrected in round 4, whose README has no section of that name).
     items.append([
         L(url.raw, "cft-fp256's own conformance replay"), ", in the browser. Cost: a browser tab, nothing "
         "installed. It ",
@@ -213,12 +214,23 @@ def checks():
                                "suite (`cardstress`, about ten minutes in WSL since 2026-10-22; skipped by name "
                                "while another process uses the card)") + ")"),
         ". That list does not name the GPU backend's stages, ", C("hip"), " and ", C("hip-tier"),
-        ", which the runner's gate budget holds. The same document's rows for them say “",
+        ", which the runner's gate budget holds. The same document's row for ", C("hip"), " says “",
         P("cft-fp256", "docs/VERIFICATION.md",
           r"(In the gate budget; its ceilings are 1,200 s on the 5060 Ti and 1,800 s on the RX 7600, re-measured "
           r"at d38904af by parcel G3D-1 \(2026-11-26\))"),
-        ",” and “",
+        ",” and its row for ", C("hip-tier"), " says “",
         P("cft-fp256", "docs/VERIFICATION.md", r"(In the gate budget, skipped by name where `hip` is)"),
+        ".” The stress driver's suite has later timings in the record than the list's. In the entry dated ",
+        pinned_entry_date("cft-fp256", VALIDATION, M3CR_ENTRY), ": “",
+        entry_prose("cft-fp256", VALIDATION, M3CR_ENTRY,
+                    r"^\*\*The dry suite\*\*, first at 865a388e (\(WSL, `bash hw/test-card-stress\.sh --no-plants`\): "
+                    r"1,459 checks, 1 failed, 4 skipped, 1,029 s)"),
+        ",” of which the entry says “",
+        entry_prose("cft-fp256", VALIDATION, M3CR_ENTRY, r"(The one was my own check) \("),
+        ".” In the entry dated ", pinned_entry_date("cft-fp256", VALIDATION, M3F3_ENTRY), ", on amd-arc-box in the "
+        "box gate run quoted at the golden item: “",
+        entry_prose("cft-fp256", VALIDATION, M3F3_ENTRY,
+                    r"^  - (cardstress: PASS in 820 s, with the dry suite's 4 inner skips);"),
         ".” The gate: ",
         P("cft-fp256", "CLAUDE.md", r"^make verify-gate\s+# (~\d+ h quiet, \d+ of \d+ - what a change should pass)",
           num=True), "; the document's own figure is “",
@@ -231,8 +243,8 @@ def checks():
         P("cft-fp256", "docs/VERIFICATION.md",
           r"\"loaded\" is (" + ws("the same host on 2026-09-07 carrying two other simulation suites, a formal run and "
                                   "a Vivado implementation at once") + r")\."),
-        ".” The newest box gate of the record, in the entry dated ",
-        pinned_entry_date("cft-fp256", VALIDATION, M3F3_ENTRY), ", whose run is the golden item's: “",
+        ".” The newest run of ", C("--budget gate"), " on the box that the record gives is in the entry dated ",
+        pinned_entry_date("cft-fp256", VALIDATION, M3F3_ENTRY), " (the run of the golden item): “",
         entry_prose("cft-fp256", VALIDATION, M3F3_ENTRY,
                     r"^  - (the 45 stages of `--budget gate` but golden and cardstress: PASS in 9,796 s, 36 ok and "
                     r"9 skipped by name)"),
@@ -427,6 +439,11 @@ def _new_quote_controls():
             lambda: facts.prose("cft-fp256", WASM, "(" + ws("So the committed module was stale from 2026-10-30 "
                                                             "until this one") + ")"),
             "no longer matches")
+    refused("cardstress-wsl-timing-old-words", "the stress suite's later WSL timing given the document's old words",
+            lambda: entry_prose("cft-fp256", VALIDATION, M3CR_ENTRY,
+                                r"^\*\*The dry suite\*\*, first at 865a388e (\(WSL, `bash hw/test-card-stress\.sh "
+                                r"--no-plants`\): about ten minutes)"),
+            "does not match within the entry")
     refused("cardstress-clause-reworded", "the cardstress clause given a reworded sentence",
             lambda: facts.prose("cft-fp256", "docs/VERIFICATION.md",
                                 r"^\| (`cardstress` \(`hw/test-card-stress\.sh --no-plants`: the stress driver's own "

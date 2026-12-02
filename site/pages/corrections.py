@@ -224,6 +224,9 @@ M3L_ENTRY = ('2026-11-24 10:25:09 - parcel M3L: pow, powr, pown, rootn and compo
 CI_RED_ENTRY = ("2026-11-27 - main's CI red after G3D-1's merge: the libcft stage on Linux; the c"
     "ause (.gitignore lacked the two binaries make test now builds) and the lead's fi"
     'x (the lead)')
+M3CR_ENTRY = ("2026-11-27 - parcel M3CR: compound's seven rows in ROUTINE_N_DIGESTS, and every "
+    'hw/ line, test, plant and anchor that said compound is not built at fp32 (Sonnet'
+    ' 5.5)')
 M3F3_ENTRY = ("2026-11-27 - parcel M3F3's merge, the lead's: the merge, verifier VM3F3's checks"
     ", the hip stage at its tip, and the known limits the parcel's entry lacks (the l"
     'ead)')
