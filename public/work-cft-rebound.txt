@@ -3,56 +3,56 @@ cft-rebound — dossier
 
 I. What it is
 
-REBOUND's IAS15 integrator with its arithmetic routed through libcft, the IEEE 754-2019 binary32/64/128/256 library of the cft-fp256 project, so that the same integrator runs at binary64, binary128 and binary256 - and, given an artifact, on the FP256 tile - with the same bits everywhere [fact 2921].
+REBOUND's IAS15 integrator with its arithmetic routed through libcft, the IEEE 754-2019 binary32/64/128/256 library of the cft-fp256 project, so that the same integrator runs at binary64, binary128 and binary256 - and, given an artifact, on the FP256 tile - with the same bits everywhere [fact 3120].
 
 II. What it is not
 
-The README carries no “what it is not” heading. Its nearest equivalent is “Scope: what it integrates, and what it refuses [fact 2922]”, a refusal list rather than a limits statement. In the README's own words: “Everything below is refused, by name, with a message - never silently ignored, never approximated [fact 2923]. The list is one table in code (cft_support_rows, src/cft_supported.c) that both entry points walk, and the gate walks it too and fails on any row no case exercises [fact 2924]”
+The README carries no “what it is not” heading. Its nearest equivalent is “Scope: what it integrates, and what it refuses [fact 3121]”, a refusal list rather than a limits statement. In the README's own words: “Everything below is refused, by name, with a message - never silently ignored, never approximated [fact 3122]. The list is one table in code (cft_support_rows, src/cft_supported.c) that both entry points walk, and the gate walks it too and fails on any row no case exercises [fact 3123]”
 
-- this is direct summation. REB_GRAVITY_COMPENSATED is refused too: a different summation from the one ported [fact 2925]
-- WHFast is ranked first to follow (docs/INTEGRATORS.md) and has not been done [fact 2926]
-- a heap overread in REBOUND's own gravity loop. There is no bit-identity to claim against undefined behaviour [fact 2927]
+- this is direct summation. REB_GRAVITY_COMPENSATED is refused too: a different summation from the one ported [fact 3124]
+- WHFast is ranked first to follow (docs/INTEGRATORS.md) and has not been done [fact 3125]
+- a heap overread in REBOUND's own gravity loop. There is no bit-identity to claim against undefined behaviour [fact 3126]
 
 III. The contract
 
-At binary64 it is REBOUND's own IAS15 bit for bit, which is a gate the port passes on every build [fact 2928].
+At binary64 it is REBOUND's own IAS15 bit for bit, which is a gate the port passes on every build [fact 3127].
 
 IV. Verified
 
-Last verified: 2026-11-21 [fact 2929].
+Last verified: 2026-11-21 [fact 3128].
 
-- 2026-09-09 - Phase 3 gate: the port at binary64 is REBOUND's IAS15, bit for bit [fact 2930]
-- 2026-09-14 [fact 2931] — 37. Five benchmarks on a real integration: where the hardware pays, and where a step's time actually goes [fact 2932]
+- 2026-09-09 - Phase 3 gate: the port at binary64 is REBOUND's IAS15, bit for bit [fact 3129]
+- 2026-09-14 [fact 3130] — 37. Five benchmarks on a real integration: where the hardware pays, and where a step's time actually goes [fact 3131]
 
 V. Kept failures
 
-- REBOUND's IAS15 was thought to leave a *stale polynomial* behind when a particle is removed [fact 2933]. So the polynomial is not stale. It is aliased, and the survivors do not inherit each other's coefficients - they inherit fragments of the level above [fact 2934] — 2026-09-11 [fact 2935], 30. Collisions, and a defect that was not the one we wrote down [fact 2936]. Fixed by commit 1561d35 [fact 2937].
-- A banner is the only place in this suite that states a step count without executing it, so under --light it was the only place that could overstate the work done [fact 2938] — 2026-09-11 [fact 2939], 33. --light, and the banner that overstated it [fact 2940]. Fixed by commit e12aed9 [fact 2941].
+- REBOUND's IAS15 was thought to leave a *stale polynomial* behind when a particle is removed [fact 3132]. So the polynomial is not stale. It is aliased, and the survivors do not inherit each other's coefficients - they inherit fragments of the level above [fact 3133] — 2026-09-11 [fact 3134], 30. Collisions, and a defect that was not the one we wrote down [fact 3135]. Fixed by commit 1561d35 [fact 3136].
+- A banner is the only place in this suite that states a step count without executing it, so under --light it was the only place that could overstate the work done [fact 3137] — 2026-09-11 [fact 3138], 33. --light, and the banner that overstated it [fact 3139]. Fixed by commit e12aed9 [fact 3140].
 
 VI. Test it
 
-- make check-quick: cheaper arguments + the gate cache [fact 2942], 42 min cold, 13 s warm, 19 legs, 9e9879f, 2026-11-06 [fact 2943].
-- make check-light: cheaper arguments, the cache, and step counts scaled down [fact 2944], 63 min cold, 24 legs, e5636a9, 2026-11-12, shared host [fact 2945].
-- make check: every gate at every format, never skipping one [fact 2946], 2 h 52 min, 26 legs, 61e45bc, 2026-11-20, shared host; 3 h 17 min, 25 legs, 620c98b, 2026-11-19, shared host [fact 2947].
+- make check-quick: cheaper arguments + the gate cache [fact 3141], 42 min cold, 13 s warm, 19 legs, 9e9879f, 2026-11-06 [fact 3142].
+- make check-light: cheaper arguments, the cache, and step counts scaled down [fact 3143], 63 min cold, 24 legs, e5636a9, 2026-11-12, shared host [fact 3144].
+- make check: every gate at every format, never skipping one [fact 3145], 2 h 52 min, 26 legs, 61e45bc, 2026-11-20, shared host; 3 h 17 min, 25 legs, 620c98b, 2026-11-19, shared host [fact 3146].
 
 VII. Prove it wrong
 
 The site-wide rules of engagement are stated once, on the Corrections page.
 
-- make check-quick on a clean clone, and see whether the cache lets anything silently pass: Every skip prints itself by name [fact 2948].
+- make check-quick on a clean clone, and see whether the cache lets anything silently pass: Every skip prints itself by name [fact 3147].
 - make check-light end to end, and compare it against make check on the same commit: a scaled leg that disagrees with the full one is a disproof.
 - Point CFT_REBOUND_ARTIFACT at the software backend and at a card image on the same problem and diff every coordinate: the contract is bit identity at binary64, not agreement within a tolerance.
-- Run make check itself, which executes [fact 2949], and read the log rather than the exit code.
+- Run make check itself, which executes [fact 3148], and read the log rather than the exit code.
 
 VIII. Connections
 
-- cft-fp256 underlies cft-rebound: REBOUND's IAS15 integrator with its arithmetic routed through libcft [fact 2957]
-- cft-rebound was distilled into ParcelRound: lifted into a standalone repository [fact 2962]
+- cft-fp256 underlies cft-rebound: REBOUND's IAS15 integrator with its arithmetic routed through libcft [fact 3156]
+- cft-rebound was distilled into ParcelRound: lifted into a standalone repository [fact 3161]
 
 IX. Provenance
 
-cft-rebound read at 6137773 [fact 2990].
+cft-rebound read at 6137773 [fact 3189].
 
-- README.md [fact 2991]
-- CLAUDE.md [fact 2992]
-- docs/VALIDATION.md [fact 2993]
+- README.md [fact 3190]
+- CLAUDE.md [fact 3191]
+- docs/VALIDATION.md [fact 3192]

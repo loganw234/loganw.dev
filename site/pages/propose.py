@@ -12,7 +12,7 @@ from render import L, esc, render
 # Deferred in spirit only: build.py imports pages.*, which is how these
 # modules already exist by the time this one does; the import itself is a
 # normal top-level one, since pages.propose has no dependency the other way.
-from pages import thread_determinism, thread_film, thread_preservation
+from pages import thread_determinism, thread_film, thread_machine_learning, thread_preservation
 
 PAGE = {"file": "propose.html", "nav": "Propose",
         "title": "Propose — loganw.dev",
@@ -76,7 +76,7 @@ def proposal_block():
 # ---------------------------------------------------------------------------
 
 def door_method():
-    """The spec's fourth standing door - the method itself, MIT, no thread
+    """The spec's fifth standing door - the method itself, MIT, no thread
     of its own. Logan's exact words; "MIT" is verified separately, below,
     at each method's own LICENSE."""
     return facts.stated("the method (MIT, no permission needed; a story of it working or failing is worth "
@@ -94,7 +94,7 @@ def mit_confirmed():
 
 
 DOORS = [("Determinism", thread_determinism.door), ("Film & photography", thread_film.door),
-        ("Preservation", thread_preservation.door)]
+        ("Preservation", thread_preservation.door), ("Machine learning", thread_machine_learning.door)]
 
 
 def doors_block():
