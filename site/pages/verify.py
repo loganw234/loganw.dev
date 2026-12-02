@@ -4,10 +4,13 @@ Four checks, in the spec's order, each with what it costs, where and when that
 was measured where a source says, and what a pass does and does not prove.
 The page ranks them by no cost (decision 56): no current figure ranks them on
 one machine, since the replay has no time, make golden's newest timing is the
-runner's golden stage on the build box, of 2026-10-30, and CLAUDE.md's two
-budget lines name no machine and no date. Their time figures were written on
-2026-09-12 and have not changed since; their stage counts have, last on
-2026-10-22 (git log -L at the pin; verifier-P2's second pass, round 3).
+runner's golden stage on the build box, in the box gate run 2026-11-30 (round 4:
+it was the stage's timing of 2026-10-30, 3,385 s, until the pin moved), and
+CLAUDE.md's two budget lines name no machine and no date. Their time figures
+were written on 2026-09-12 and have not changed since (the lines with their
+stage counts masked, at each commit that touched them); their stage counts have,
+last on 2026-11-27 (git log -L9,10 at be0653b; round 4's P2). Each later box
+gate the page quotes is found by its entry's whole heading (pages/corrections.py).
 docs/VERIFICATION.md dates its own figure for the gate, quiet on
 the Windows desktop in the census of 2026-09-04 and loaded on 2026-09-07
 (item 3 quotes where and when). The first three checks
@@ -37,6 +40,8 @@ import re
 
 import facts
 from pages import _dossier
+from pages.corrections import (G3D2_ENTRY, CI_RED_ENTRY, LEAD_1102_ENTRY, M3F3_ENTRY, M3L_ENTRY, entry_prose,
+                               pinned_entry_date)
 from render import C, L, SOURCE_REPO, render
 
 PAGE = {"file": "verify.html", "nav": "Verify",
@@ -49,8 +54,11 @@ WASM = "bindings/wasm/README.md"
 # cft-fp256's ledger entries this page reads, by the line of their heading at the pin.
 EXP2_TIE = 18206       # 2026-10-05: the golden model's exp2 tie fixed, the profile's major step to 3
 DIGESTS_OPEN = 23474   # 2026-10-22: gates that could pass a damaged input; it keeps the digests limit open
-GOLDEN_RUN = 26082     # 2026-10-30: the lead's entry whose gate runs hold the golden stage's newest timing
 ISSUE_1 = 26149        # 2026-10-30: the report, its fix, and the committed module's rebuild
+# The later entries this page reads (round 4) are found by their headings' whole text, in pages/corrections.py,
+# beside issue 1's row: the golden stage's newest timing is in M3F3_ENTRY, the newest quick run on the box in
+# G3D2_ENTRY, the module's comparison at M3L's change in M3L_ENTRY, and a defect no gate saw in CI_RED_ENTRY
+# and LEAD_1102_ENTRY.
 
 
 def ws(text):
@@ -107,20 +115,49 @@ def checks():
         P("cft-fp256", VALIDATION,
           r"- \*\*(" + ws("b9d60ebc, the module.** The node module, the conformance page and the demos page were "
                           "rebuilt in the pinned emsdk 6.0.9 image") + ")"),
-        ".”",
+        ".” The README's own account goes on, in its entry of ",
+        P("cft-fp256", WASM, r"^### Rebuilt at ABI 0\.18, (2026-11-12) \(profile 3\.1\) - the GPU backend's G1A"),
+        ": “",
+        P("cft-fp256", WASM, "(" + ws("So the committed module was stale from 2026-11-02 until this one") + ")"),
+        ".” And in its entry of ",
+        P("cft-fp256", WASM, r"^### Rebuilt at ABI 0\.18, (2026-11-18) \(profile 3\.1\) - the GPU backend's round 2"),
+        ": “",
+        P("cft-fp256", WASM,
+          "(" + ws("So the module was rebuilt, as every change to its sources requires, and it came out the same "
+                   "bytes") + r")\."),
+        ".” After that rebuild the record's last word on the module is the entry of ",
+        pinned_entry_date("cft-fp256", VALIDATION, M3L_ENTRY), ", which compared its sources before and after a "
+        "change to cft.h: “",
+        entry_prose("cft-fp256", VALIDATION, M3L_ENTRY,
+                    r"(The sources did not change in a way the module reads \(`cft\.h`'s `CFT_LANGUAGE_MINOR` "
+                    r"reaches no module source\); the module needs no rebuild by this comparison, which is the "
+                    r"lead's to rule on)\."),
+        ".” This page does not say the committed module is at its sources' present state; that is what the full "
+        "census's node and wasm stages hold.",
     ])
 
-    # Decision 56 and the lead's ruling: the record's newest timing of the golden stage, with its entry's date and
-    # host, and no old cell. docs/VERIFICATION.md's table (its golden row, line 354 at the pin) gives other figures
-    # for it, which this line overtakes; P1's dossier quotes the same line. The runner's own line for the stage is
-    # quoted beside it, and the Makefile's for `make golden`, so that the timing's basis is on the page: the runner's
+    # Decision 56 and the lead's ruling: the record's newest timing of the golden stage, with where and when and no
+    # old cell. At be0653b it is the box gate of M3F3's push (docs/VALIDATION.md:30628, 8,286 s on amd-arc-box, the
+    # run's own dates in the bullet before it), read from the entry headed 2026-11-27; the run's date is
+    # 2026-11-30, so both are printed and the run's is never called the entry's. The other clone ran the gate's
+    # other stages beside it ("two clones of one bundle"), so no figure here is a quiet one. P1's dossier reads the
+    # same line. docs/VERIFICATION.md's table (its golden row) gives other figures for the stage, which this line
+    # overtakes; its test count is quoted for what the stage runs. The runner's own line for the stage is quoted
+    # beside it, and the Makefile's for `make golden`, so that the timing's basis is on the page: the runner's
     # names no worker option, and `make golden` adds pytest-xdist's workers where it imports (Makefile:20, :22, :26
     # and :112 at the pin). The timing is the runner's, not make golden's (verifier-P2's first pass, round 3).
     items.append([
         C("make golden"), " in a clone of cft-fp256. Cost: the record's newest timing of the golden stage, in the "
-        "entry of ", _dossier.ledger_date("cft-fp256", VALIDATION, GOLDEN_RUN), ", on ",
-        P("cft-fp256", VALIDATION, r"MEASURED on (amd-arc-box) \(box_m2f2\.sh at 922c2ade"), ": “",
-        P("cft-fp256", VALIDATION, r"  - (golden ok 3,385 s, 5,951 passed and 3 skipped)\. Against M2F1's gate"),
+        "entry dated ", pinned_entry_date("cft-fp256", VALIDATION, M3F3_ENTRY), ", whose box gate was “",
+        entry_prose("cft-fp256", VALIDATION, M3F3_ENTRY,
+                    r"^- \*\*The box gate\*\* \((box_gate_m3f3\.sh on amd-arc-box, 2026-11-30 07:55:26 to 10:54:44; "
+                    r"two clones of one bundle)"),
+        ",” and its golden stage in the other clone: “",
+        entry_prose("cft-fp256", VALIDATION, M3F3_ENTRY,
+                    r"^  - (golden alone in the other clone: PASS, 8,525 passed and 4 skipped in 8,286 s);"),
+        ".” The suite's size, in docs/VERIFICATION.md's row for it: “",
+        P("cft-fp256", "docs/VERIFICATION.md",
+          r"^\| `golden` \(pytest, (8,529 tests collected since parcel M3F3 \(2026-11-27\))"),
         ".” The stage the runner runs for it is “",
         P("cft-fp256", "verify/run.sh", r'^  (PY -m pytest "\$ROOT/python/tests" -q -rs --color=no)$'),
         ",” which names no worker option. ", C("make golden"), " itself runs “",
@@ -141,8 +178,17 @@ def checks():
 
     items.append([
         C("make verify-quick"), ". Cost: ",
-        P("cft-fp256", "CLAUDE.md", r"^make verify-quick\s+# (~\d+ min, \d+ of \d+ stages)", num=True), ". ",
-        C("quick"), " is ",
+        P("cft-fp256", "CLAUDE.md", r"^make verify-quick\s+# (~\d+ min, \d+ of \d+ stages)", num=True),
+        ". That line names no machine and no date. The document it points to says “",
+        P("cft-fp256", "docs/VERIFICATION.md", r"^(The budgets in `verify/run\.sh` are cuts of that table)"),
+        ",” and the table's own machine and date are the census quoted below. The newest ", C("--budget quick"),
+        " the record gives is on amd-arc-box, in its entry of ",
+        pinned_entry_date("cft-fp256", VALIDATION, G3D2_ENTRY), ": “",
+        entry_prose("cft-fp256", VALIDATION, G3D2_ENTRY,
+                    r"^- \*\*The box gate\*\* \((box_gate_g3d2\.sh on amd-arc-box, 14:24:57 to 15:07:58, beside "
+                    r"another project's link at nice 19\): `--budget quick` PASS in 2,575 s, 24 ok and 7 skipped by "
+                    r"name)"),
+        ".” ", C("quick"), " is ",
         P("cft-fp256", "docs/VERIFICATION.md",
           "`quick` is (" + ws("the `docs`, `generated`, `buildargs`, `sweepjudge`, `innerskips` and `ensurevectors` "
                               "checks, the model-versus-C stages, the language's compiler (`lang`, about two and a "
@@ -166,7 +212,14 @@ def checks():
                                "(`acceptance`, about six minutes since 2026-10-02) and the stress driver's own "
                                "suite (`cardstress`, about ten minutes in WSL since 2026-10-22; skipped by name "
                                "while another process uses the card)") + ")"),
-        ". The gate: ",
+        ". That list does not name the GPU backend's stages, ", C("hip"), " and ", C("hip-tier"),
+        ", which the runner's gate budget holds. The same document's rows for them say “",
+        P("cft-fp256", "docs/VERIFICATION.md",
+          r"(In the gate budget; its ceilings are 1,200 s on the 5060 Ti and 1,800 s on the RX 7600, re-measured "
+          r"at d38904af by parcel G3D-1 \(2026-11-26\))"),
+        ",” and “",
+        P("cft-fp256", "docs/VERIFICATION.md", r"(In the gate budget, skipped by name where `hip` is)"),
+        ".” The gate: ",
         P("cft-fp256", "CLAUDE.md", r"^make verify-gate\s+# (~\d+ h quiet, \d+ of \d+ - what a change should pass)",
           num=True), "; the document's own figure is “",
         P("cft-fp256", "docs/VERIFICATION.md", r"\*\*(about two hours quiet\s+and four loaded on this host)\*\*"),
@@ -178,6 +231,11 @@ def checks():
         P("cft-fp256", "docs/VERIFICATION.md",
           r"\"loaded\" is (" + ws("the same host on 2026-09-07 carrying two other simulation suites, a formal run and "
                                   "a Vivado implementation at once") + r")\."),
+        ".” The newest box gate of the record, in the entry dated ",
+        pinned_entry_date("cft-fp256", VALIDATION, M3F3_ENTRY), ", whose run is the golden item's: “",
+        entry_prose("cft-fp256", VALIDATION, M3F3_ENTRY,
+                    r"^  - (the 45 stages of `--budget gate` but golden and cardstress: PASS in 9,796 s, 36 ok and "
+                    r"9 skipped by name)"),
         ".” And, ",
         P("cft-fp256", "README.md", r"\*\*(CI's green tick does not cover synthesis, timing or silicon)\.\*\*"),
         ".",
@@ -252,6 +310,23 @@ def limits():
         P("cft-fp256", VALIDATION,
           r"^- (the oracle is only as wide as its pools: the ten now see both, and nothing but this case moved, but no "
           r"sweep has asked which families any pool lacks)"),
+        ".” More from the record, each in its own words. The "
+        "entry of ", pinned_entry_date("cft-fp256", VALIDATION, LEAD_1102_ENTRY), " says of the oracle's pools: “",
+        entry_prose("cft-fp256", VALIDATION, LEAD_1102_ENTRY,
+                    r"^  - (The trigonometric and third pools took fp256's base pool at every format)\."),
+        ",” and “",
+        entry_prose("cft-fp256", VALIDATION, LEAD_1102_ENTRY,
+                    r"^  - (Verifier VOPS planted asin\(-0\), and showed the old trig phase missing it at 19de866c "
+                    r"and finding it at 1f76254a)\."),
+        ".” And in the entry of ", pinned_entry_date("cft-fp256", VALIDATION, CI_RED_ENTRY),
+        ", on a change that went red in CI: “",
+        entry_prose("cft-fp256", VALIDATION, CI_RED_ENTRY,
+                    r"\*\*Why no gate saw it:\*\* .*?(the lead's box gate of the merge ran `--budget quick`, "
+                    r"which does not hold libcft)\."),
+        ",” and “",
+        entry_prose("cft-fp256", VALIDATION, CI_RED_ENTRY,
+                    r"\*\*(A change to host/Makefile's `test:` needs the libcft stage on Linux, whatever the "
+                    r"budget a gate runs)\.\*\*"),
         ".”",
     ]
     digests = [
@@ -279,7 +354,12 @@ def limits():
     # The card's nightly run is none of the checks above: its page is cft-fp256's own, it goes on past the pin, and
     # its figures at the pin are P1's, on the dossier, so none is printed here.
     nightly = [
-        "The card's nightly stress run is none of the checks above. The README says its ",
+        "The stage ", C("cardstress"), " runs, in cft-fp256's own words, “",
+        P("cft-fp256", "docs/VERIFICATION.md",
+          r"^\| (`cardstress` \(`hw/test-card-stress\.sh --no-plants`: the long-run stress driver's own suite "
+          r"against its stand-ins, no card, and, since 2026-10-23 \(parcel TG\), the coverage report's own test and "
+          r"the nightly page's, run by its `testfiles` group)"),
+        ".” The card's nightly stress run is none of the checks above. The README says its ",
         L(P("cft-fp256", "README.md",
             r"\[nightly\.html\]\((https://loganw234\.github\.io/cft-fp256/nightly\.html)\)").raw, "nightly page"),
         " “",
@@ -324,6 +404,37 @@ def _replay_old_words():
     return ("replay-old-words", False, "the old pin's words for the full claim were read at the new pin")
 
 
+def _new_quote_controls():
+    """Round 4: three of this page's new quotes given words their sources do not have. Each must be refused by
+    name, saying the pattern no longer matches (or, inside an entry, does not match within it)."""
+    out = []
+
+    def refused(name, what, fn, must):
+        try:
+            fn()
+            out.append((name, False, "%s was read" % what))
+        except facts.Unavailable:
+            raise
+        except facts.Refusal as e:
+            out.append((name, must in str(e), "%s: %s ... %s" % (what, str(e)[:70], str(e)[-18:])))
+
+    refused("golden-old-timing", "the golden line given the old pin's timing",
+            lambda: entry_prose("cft-fp256", VALIDATION, M3F3_ENTRY,
+                                r"^  - (golden alone in the other clone: PASS, 5,951 passed and 3 skipped in "
+                                r"3,385 s);"),
+            "does not match within the entry")
+    refused("second-stale-period-other-words", "the README's second stale period given another date",
+            lambda: facts.prose("cft-fp256", WASM, "(" + ws("So the committed module was stale from 2026-10-30 "
+                                                            "until this one") + ")"),
+            "no longer matches")
+    refused("cardstress-clause-reworded", "the cardstress clause given a reworded sentence",
+            lambda: facts.prose("cft-fp256", "docs/VERIFICATION.md",
+                                r"^\| (`cardstress` \(`hw/test-card-stress\.sh --no-plants`: the stress driver's own "
+                                r"suite and the nightly run)"),
+            "no longer matches")
+    return out
+
+
 def controls():
     """1. The negative control named "an unsourced sentence on Verify" (P1.md):
     render.fig() already refuses a figure no fact produced, so the way past
@@ -332,14 +443,17 @@ def controls():
     by this page but by the numbers stage reading the built page, so this
     proves it, on a copy of this page's own built HTML.
     2. The browser replay's sentence given the old pin's words is refused by
-    name (_replay_old_words)."""
+    name (_replay_old_words).
+    3. Round 4's new quotes, each given its source's other words: the golden
+    timing given the old pin's (3,385 s), the second stale period given other
+    words, and the cardstress clause reworded (_new_quote_controls)."""
     import pathlib
     import shutil
     import tempfile
 
     import build
 
-    out = [_replay_old_words()]
+    out = [_replay_old_words()] + _new_quote_controls()
     page = build.PUBLIC / PAGE["file"]
     if not page.is_file():
         out.append(("unsourced-sentence", False,
