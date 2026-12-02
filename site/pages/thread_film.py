@@ -133,6 +133,22 @@ def account():
         "The earliest work here is bare, by Logan's own account: CanonBracketTool, ",
         facts.api_description("CanonBracketTool"), ", and Microscope-Stacker, ",
         facts.api_description("Microscope-Stacker"), "."]))
+    # edsdk-bridge (decision 59), beside CanonBracketTool's line: its README's words and its own hardware matrix,
+    # which carries the limit. Neither README says one came from the other, so no sentence here says so.
+    paras.append(render([
+        "edsdk-bridge, born ", facts.born("edsdk-bridge"), ", is “",
+        P("edsdk-bridge", "README.md",
+          r"^(Unofficial, cross-platform Python bindings, capability-driven camera control bridge, CLI, AI-agent "
+          r"tool seam, zero-dependency browser studio, and optional IR/Astro RAW toolkit for Canon's EOS Digital "
+          r"SDK \(EDSDK v13\.21\.10\))\."),
+        ".” Its README's own hardware matrix, for the Canon EOS R10 on Windows: “",
+        P("edsdk-bridge", "README.md",
+          r"^\| \*\*Canon EOS R10\*\* \(`fw 1\.4\.0`\) \| (Verified \(probe, capture, Live View MJPEG, focus stack, "
+          r"reconnect, AF pulse\)) \|"),
+        ",” and on Linux, for the same body: “",
+        P("edsdk-bridge", "README.md",
+          r"^\| \*\*Canon EOS R10\*\* \(`fw 1\.4\.0`\) \| Verified \([^)]*\) \| (Pending hardware run) \|"),
+        ".”"]))
     paras.append(render([
         "atlas-darkroom grew out of the same cloud atlas as the Determinism thread's PrettyCloud: ",
         P("atlas-darkroom", "README.md",
