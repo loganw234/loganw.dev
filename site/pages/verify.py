@@ -93,7 +93,7 @@ def checks():
     # The replay is a committed build product, and its record says so (decision 56 asks no cost of it: it has a
     # browser tab and no time). What it holds is the page's own README's sample. The module it runs was stale from
     # 2026-10-22 until b9d60ebc, as the entry quoted below says; the README holds rebuilds at earlier ABI steps too
-    # (its line 971 at be0653b is on ABI 0.12, where a module lacked exports), so this gives no count of stale
+    # (its line 971 at be0653b: "ABI 0.12's scalar mask was never bound either"), so this gives no count of stale
     # periods (verifier-P2's first pass, round 3; corrected in round 4, whose README has no section of that name).
     items.append([
         L(url.raw, "cft-fp256's own conformance replay"), ", in the browser. Cost: a browser tab, nothing "
