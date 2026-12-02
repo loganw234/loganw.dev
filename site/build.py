@@ -84,14 +84,18 @@ SOURCE_PATHS = {
     ".gitmodules", "ADOPTION.md", "CASE-STUDY-2.md", "CASE-STUDY-3.md", "CASE-STUDY-4.md", "CASE-STUDY-5.md",
     "CASE-STUDY-6.md", "CASE-STUDY.md", "CHANGELOG.md", "CLAUDE.md", "CONFORMANCE.md", "LICENSE", "METHOD.md",
     "Makefile", "README.md",
-    "Research/open-weight-harness-requirements.md", "Rounds/HonestHarness-R1/CASE-STUDY.md", "bindings/wasm/README.md",
+    "Research/open-weight-harness-requirements.md", "Rounds/HonestHarness-R1/CASE-STUDY.md",
+    "Rounds/Muse-Softfloat-Study/REPORT.md", "bindings/wasm/README.md",
     "docs/CERTIFICATES.md",
     "docs/COMPLIANCE.md", "docs/DETERMINISM.md", "docs/HARDWARE-RESULTS.md", "docs/HOSTAPI.md", "docs/LANGUAGE.md",
-    "docs/PARCEL-ROUNDS.md",
-    "docs/PREREGISTRATION.md", "docs/README.md", "docs/TRANSCENDENTALS.md", "docs/VALIDATION.md",
+    "docs/PARCEL-ROUNDS.md", "docs/PHASE0.md",
+    "docs/PREREGISTRATION.md", "docs/README.md", "docs/RECORD.md", "docs/TRANSCENDENTALS.md", "docs/VALIDATION.md",
     "docs/VERIFICATION.md", "docs/prints/ibm-kingston-pauli-4x4-print.png", "docs/prints/ibm-kingston-pauli-4x4.json",
     "docs/prints/pauli-print.png", "docs/prints/poisson-print.png", "docs/prints/trix-print.png",
-    "host/include/cft.h", "projects/method/README.md", "site/nightly.json", "tools/check_method.py", "verify/run.sh"}
+    "host/include/cft.h", "projects/method/README.md",
+    "records/ablation_layer4_lfm25_gguf_2026-11-27.json", "records/live_7ch_4layer_lfm25_lora_2026-11-27.jsonl",
+    "records/live_testchmb_a02_4layer_lfm25_lora_2026-11-27.jsonl", "records/runs.jsonl",
+    "site/nightly.json", "tools/check_method.py", "verify/run.sh"}
 
 
 def sha256(b):
@@ -132,8 +136,8 @@ def validate(mods):
     dup = {x for x in files if files.count(x) > 1}
     if dup:
         raise Refusal("two pages publish the same file: %s" % sorted(dup))
-    # A navigation entry may have several pages (a section: the three threads,
-    # the dossiers); exactly one of them is the section's own page, which the
+    # A navigation entry may have several pages (a section: the threads, the
+    # dossiers); exactly one of them is the section's own page, which the
     # navigation links to. A lone page is its section's own page.
     for label in {m.PAGE["nav"] for m in mods} - {None}:
         group = [m for m in mods if m.PAGE["nav"] == label]

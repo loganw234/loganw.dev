@@ -207,8 +207,14 @@ def rows():
                    [P("muse-softfloat-toy", "README.md",
                       r"^(A deterministic desk toy: a gallery of exact simulations \(orbits,\s+chaos, precision "
                       r"demos\))")],
-                   [P("muse-softfloat-toy", "README.md",
-                      r"^(Thirteen cartridges so far, each proven host == board == browser)\.")],
+                   # The state is its record's newest entry, not its README's "Thirteen cartridges so far"
+                   # and "proven today on RP2040": the README was last changed on 2026-11-04, and the record's
+                   # entry of 2026-11-06, at the same pin, has the proof on the RP2350 (P5's design, round 4).
+                   [P("muse-softfloat-toy", "docs/RECORD.md",
+                      r"^## Hardware day: the toy is a product on its own glass \((\d{4}-\d{2}-\d{2})\)$", num=True),
+                    ": ",
+                    P("muse-softfloat-toy", "docs/RECORD.md",
+                      r"(the 23-cartridge proof\s+reproduced host == RP2350 at every reported step)", num=True)],
                    [C("bash " + facts.exists("muse-softfloat-toy", "tools/run.sh").text + " check")]))
     T = "Film & photography"
     for name in ("CanonBracketTool", "Microscope-Stacker"):
@@ -270,10 +276,9 @@ def rows():
     out.append(row(T, "ML-AirHockey",
                    [P("ML-AirHockey", "README.md",
                       r"^(A small neural network that learns to play air hockey by neuroevolution),")],
-                   [P("ML-AirHockey", "README.md", r"^\*\*(Phase 0, the headless spike, measured) \(\d{4}-\d{2}-\d{2}\)",
-                      num=True), ", ",
-                    P("ML-AirHockey", "README.md", r"^\*\*Phase 0, the headless spike, measured \((\d{4}-\d{2}-\d{2})\)",
-                      num=True)],
+                   # Its README's newest of three status paragraphs, not its first (P3's design, round 4).
+                   [P("ML-AirHockey", "README.md",
+                      r"^\*\*(Pinning the best champion, measured \d{4}-\d{2}-\d{2}, did not help)\.\*\*", num=True)],
                    [C("node " + facts.exists("ML-AirHockey", "tools/check.ts").text)]))
     out.append(row(T, "Portal-ML",
                    [P("Portal-ML", "README.md",

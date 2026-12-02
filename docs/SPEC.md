@@ -526,8 +526,11 @@ seam commit. The push waits on your word."
     its pin, not the option's words, which were the lead's. cft-debris's
     README names thirteen rounds, DEBRIS-A to DEBRIS-M, each with its own
     verification, and gives no count of verified rounds, so "eight verified
-    rounds" is not its. muse-softfloat-toy's names the RP2350 as its target,
-    proven so far on the RP2040, which "the RP2040 desk toy" leaves out.
+    rounds" is not its. muse-softfloat-toy's README, last changed on
+    2026-11-04, names the RP2350 as its target, "proven today on RP2040", and
+    counts thirteen cartridges. Its record's newest entry at the same pin, of
+    2026-11-06, has the 23-cartridge proof reproduced on the RP2350, so "the
+    RP2040 desk toy" is behind its record, which its row reads (P5's design).
 60. **The pins:** "All but the organisation's": "The Preservation thread's
     three pins wait for a later round; the other five move." cft-fp256,
     cft-rebound, HonestHarness, muse-softfloat and QRO-Crate move to their

@@ -9,7 +9,7 @@
   "atlas-film": {"dir": "atlas-film", "commit": "be1d674", "workflows": {"tests": "verifies"}},
   "atlas-engine": {"dir": "atlas-engine", "commit": "867c57a", "workflows": {"gates": "verifies"}},
   "cft-fp256": {"dir": "cft-fp256", "commit": "be0653b", "workflows": {"gates": "verifies", "pages": "deploys"}},
-  "cft-rebound": {"dir": "cft-rebound", "commit": "6137773", "verified_by": {"ledger": {"path": "docs/VALIDATION.md", "passes": {"a gate row marked **PASS**": "\\*\\*PASS\\*\\*", "hw/verify-image.sh, N of N PASS": "`hw/verify-image\\.sh`:?\\s+\\**(\\d+) of \\1 PASS", "device-test, 0 failed": "`device-test`[^\\n]*\\n?[^\\n]*?\\*{0,2}(?<![\\d,.])0 failed"}}}, "workflows": {"ci": "verifies"}},
+  "cft-rebound": {"dir": "cft-rebound", "commit": "6137773", "verified_by": {"ledger": {"path": "docs/VALIDATION.md", "passes": {"a gate row marked **PASS**": "\\*\\*PASS\\*\\*", "hw/verify-image.sh, N of N PASS": "`hw/verify-image\\.sh`:?\\s+\\**(\\d+) of \\1 PASS", "device-test, 0 failed": "`device-test`[^\\n]*\\n?[^\\n]*?\\*{0,2}(?<![\\d,.])0 failed", "RESULT lines, all PASS": "RESULT(?:\\s+lines)?,\\s+all\\s+PASS"}}}, "workflows": {"ci": "verifies"}},
   "ParcelRound": {"dir": "ParcelRound", "commit": "f42242e", "workflows": {}},
   "HonestFramework": {"dir": "HonestFramework", "commit": "65447fd", "workflows": {}},
   "HonestHarness": {"dir": "HonestHarness", "commit": "e20f7ee", "workflows": {}},

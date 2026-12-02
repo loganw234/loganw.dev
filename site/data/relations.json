@@ -130,6 +130,10 @@
   {"tail": "HonestFramework", "head": "Undertone", "kind": "built-on", "bend": 0,
    "repo": "Undertone", "path": "README.md", "pattern": "^Under (two methods of the owner's: HonestFramework \\(no claim rests on an agent's judgement\\) and ParcelRound \\(splitting work across agents without losing the seams\\))\\."},
   {"tail": "ParcelRound", "head": "Undertone", "kind": "built-on", "bend": 0,
-   "repo": "Undertone", "path": "README.md", "pattern": "^Under (two methods of the owner's: HonestFramework \\(no claim rests on an agent's judgement\\) and ParcelRound \\(splitting work across agents without losing the seams\\))\\."}
+   "repo": "Undertone", "path": "README.md", "pattern": "^Under (two methods of the owner's: HonestFramework \\(no claim rests on an agent's judgement\\) and ParcelRound \\(splitting work across agents without losing the seams\\))\\."},
+  {"tail": "HonestFramework", "head": "ML-AirHockey", "kind": "built-on", "bend": 0,
+   "repo": "ML-AirHockey", "path": "CLAUDE.md", "pattern": "(The method is Logan's HonestFramework and ParcelRound, applied \\*\\*light\\*\\*)"},
+  {"tail": "ParcelRound", "head": "ML-AirHockey", "kind": "built-on", "bend": 0,
+   "repo": "ML-AirHockey", "path": "CLAUDE.md", "pattern": "(The method is Logan's HonestFramework and ParcelRound, applied \\*\\*light\\*\\*)"}
  ]
 }
