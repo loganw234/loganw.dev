@@ -193,18 +193,34 @@ def account():
                                                r"modding)"),
         ", is one of ", facts.family("(mercs2-|merc2-|wad-simulator)", ["Merc2-Mods-Exp"]),
         " public mercs2 repositories under Logan's own account besides Merc2-Mods-Exp."])
+    # ProbeTab (decision 59), in its README's words: an aim, its dated status, and its limit. Its README says
+    # nothing of a dead or retired thing, so this page says nothing of one either; the lane is Logan's choice and
+    # the door stays his. It is not in REPOS: the credits are as Logan stated them.
+    probe = render([
+        "ProbeTab is “",
+        P("ProbeTab", "README.md", r"^(Classroom sensors in a browser tab)\."),
+        ".” Its README says: “",
+        P("ProbeTab", "README.md", r"(ProbeTab aims to bring Vernier's LabPro\s+sensor interface back into everyday "
+                                   r"use)\."),
+        ".” Its status, as the README gives it: “",
+        P("ProbeTab", "README.md", r"^\*\*(Status, 2026-12-01: Phase 0, the first contact with a LabPro, is under "
+                                   r"way)\.\*\*"),
+        ".” And its limit: “",
+        P("ProbeTab", "README.md", r"^(ProbeTab is an independent project\. It is not affiliated with, or endorsed "
+                                   r"by,\s+Vernier or Texas Instruments)\."),
+        ".”"])
     org = "".join("<li>%s</li>" % render([repo.split("/")[-1], ": "] + segs + ["."]) for repo, segs in org_items())
     # The repositories outside the organisation are named from REPOS, so the
     # sentence can't name one the credits don't cover, or leave one out
     # (verifier-P4's D4); org_items() holds the organisation's.
     own = [r for r in REPOS if not r.startswith(ORG)]
     named = ", ".join(own[:-1]) + " and " + own[-1] if len(own) > 1 else own[0]
-    return ("<p>%s</p><p>%s</p>"
+    return ("<p>%s</p><p>%s</p><p>%s</p>"
             "<p>The Mercenaries-Fan-Build organisation's repositories that this site pins, each in its own "
             "README's words:</p><ul class=\"plain\">%s</ul>"
             "<p>The credits below name every contributor to %s, and to the organisation's repositories listed "
-            "above; no other repository is covered.</p>"
-            % (revival, ess, org, esc(named)))
+            "above; no other repository is covered, ProbeTab among them.</p>"
+            % (revival, ess, probe, org, esc(named)))
 
 
 def door():

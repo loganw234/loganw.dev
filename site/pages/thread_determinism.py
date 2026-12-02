@@ -1,4 +1,4 @@
-"""Thread: Determinism (docs/SPEC.md, thread 1). One of three thread pages;
+"""Thread: Determinism (docs/SPEC.md, thread 1). One of the thread pages;
 the section's own page is threads.py. Every sentence that states a fact
 about a project is sourced or stated, as the common rules require.
 """
@@ -32,11 +32,7 @@ def account():
         P("cft-fp256", "README.md", r"^\*\*(A math coprocessor that gets the same answer everywhere)\.\*\*"),
         ". Its ABI is ", facts.macros("cft-fp256", "host/include/cft.h",
                                       ["CFT_ABI_VERSION_MAJOR", "CFT_ABI_VERSION_MINOR"]),
-        " on main, checked by ", C("make verify-quick"), " (",
-        P("cft-fp256", "CLAUDE.md", r"^make verify-quick\s+# (~\d+ min, \d+ of \d+ stages)", num=True), ") and ",
-        C("make verify-gate"), " (",
-        P("cft-fp256", "CLAUDE.md", r"^make verify-gate\s+# (~\d+ h quiet, \d+ of \d+ - what a change should pass)",
-          num=True), ")."]))
+        " on main, checked by ", C("make verify-quick"), " and ", C("make verify-gate"), "."]))
     paras.append(render([
         "The same repository also holds a language: ",
         P("cft-fp256", "docs/LANGUAGE.md",
@@ -100,11 +96,68 @@ def account():
           r"^## 2026-10-30 - [^:]+: (exp2m1\(emax \+ 1\) toward zero raised overflow, in the golden model, the C, the "
           r"vectors and the WebAssembly module); "),
         ".”"]))
+    # muse-softfloat-toy (decision 59): its README says what it is and what it is built on; its own record, newer
+    # than the README's board line, says where the board proof stands. The README's "(RP2350 target; proven today
+    # on RP2040)" and its count of cartridges are older than that record (its 2026-11-06 entry), so neither is
+    # quoted here.
+    paras.append(render([
+        "muse-softfloat-toy is “",
+        P("muse-softfloat-toy", "README.md",
+          r"^(A deterministic desk toy: a gallery of exact simulations \(orbits,\s+chaos, precision demos\) for a "
+          r"round-touch board)"),
+        ",” with “",
+        P("muse-softfloat-toy", "README.md", r"(every state re-derivable bit-for-bit on\s+a desktop)\."),
+        ".” Its README says what it is built on: “",
+        P("muse-softfloat-toy", "README.md",
+          r"(Built on\s+\[muse-softfloat\]\([^)]*\)\s+\(vendored as a pinned submodule at its sealed `v1\.0\.0` "
+          r"tag\), whose\s+binary64 arithmetic is the simulation engine for every cartridge)\."),
+        ".” Its record's entry “",
+        P("muse-softfloat-toy", "docs/RECORD.md",
+          r"^## (Hardware day: the toy is a product on its own glass \(2026-11-06\))$"),
+        "” says “",
+        P("muse-softfloat-toy", "docs/RECORD.md",
+          r"(the 23-cartridge proof\s+reproduced host == RP2350 at every reported step)"),
+        ".”"]))
     paras.append(render([
         "HonestFramework and ParcelRound also run on open-weight models: HonestHarness is “",
         P("HonestHarness", "README.md",
           r"^(A harness for running \[ParcelRound\]\([^)]*\)\s+and \[HonestFramework\]\([^)]*\) on\s+"
           r"open-weight models)\."),
+        ".” Its record also holds a study of muse-softfloat, “",
+        P("HonestHarness", "Rounds/Muse-Softfloat-Study/REPORT.md",
+          r"^# (How muse-softfloat ran the methods \(HonestHarness study, report\))$"),
+        ",” whose first answer is “",
+        P("HonestHarness", "Rounds/Muse-Softfloat-Study/REPORT.md",
+          r"^- \*\*Q1, transfer\.\*\* (The methods ran mostly as written)\."),
+        ".” Of the obligations that answer counts, “",
+        P("HonestHarness", "Rounds/Muse-Softfloat-Study/REPORT.md",
+          r"^\s+- (Of 171 obligations in the kit's 15 method texts):"),
+        ",” the report says “",
+        P("HonestHarness", "Rounds/Muse-Softfloat-Study/REPORT.md",
+          r"^\s+- (for 49 the record cannot show either way)\."),
+        ".”"]))
+    # cft-debris (decision 59), in its README's words and no count of its own: the README gives no count of
+    # verified rounds, and each round's status is its own row's (the lead's "eight verified rounds" was wrong at
+    # the pin). Its newest round is quoted with the clause that says what failed.
+    paras.append(render([
+        "cft-debris is “",
+        P("cft-debris", "README.md",
+          r"^(Space-debris tracking and simulation, held to the methods of \[HonestFramework\]\([^)]*\) and "
+          r"\[ParcelRound\]\([^)]*\))\."),
+        ".” Of its aim, its README says “",
+        P("cft-debris", "README.md",
+          r"(The aim is a simulation that keeps up with real time, or runs a little faster, on a consumer GPU)\."),
+        ".” Its README says of its force model: “",
+        P("cft-debris", "README.md",
+          r"(Round DEBRIS-I wrote M1's force model as a cft program, run on libcft's software executor)"),
+        ".” Its first round's question ends “",
+        P("cft-debris", "README.md", r"^\| DEBRIS-A \|[^|]*? (Received from cft-rebound's lead\.) \|"),
+        "” The table's newest round was “",
+        P("cft-debris", "README.md",
+          r"^\| DEBRIS-M \|.*?\| (run for 60 hours, from 2026-11-28 01:00:00 TDB, and checked by verifier-M twice "
+          r"with no wrong answer)\."),
+        ",” and of it the same row says “",
+        P("cft-debris", "README.md", r"^\| DEBRIS-M \|.*?\. (Its pacing fails by its letter): in four spells"),
         ".”"]))
     paras.append(render([
         "binary-sites is ", facts.api_visibility(["binary-sites"]), " for now: ",
