@@ -107,8 +107,16 @@ def _sections(built):
                r"READ by\s+DEBRIS-A\)\. No gate ran either tool\.)"),
          " — ", _dossier.ledger_date(NAME, "docs/VALIDATION.md", 6646), ", ",
          L(facts.pin(NAME).href("docs/VALIDATION.md", 6646), _dossier.ledger_title(NAME, "docs/VALIDATION.md", 6646)),
-         ". Fixed by commit ",
-         _dossier.kept_failure(NAME, "68551e2", "state_to_problem.py carries the active and zonal lines"), "."],
+         ". The entry names its fix “",
+         prose(NAME, "docs/VALIDATION.md", r"### (The fix, `68551e2` to `06c4384`)"),
+         "”, by these commits: ",
+         _dossier.kept_failure(NAME, "68551e2", "the tools, the gate and its leg, in the entry's words"), ", ",
+         _dossier.kept_failure(NAME, "ac2a152", "the entry names it as the commit after its verifier's first look"), " and ",
+         _dossier.kept_failure(NAME, "06c4384", "the entry names it as the commit after its verifier's second look"),
+         ". Of them the entry says: “",
+         prose(NAME, "docs/VALIDATION.md",
+               r"(VS, the fix's verifier, said READY on `68551e2`, with a\s+defect and a gap in the gate that "
+               r"`ac2a152` answers, and READY on\s+`ac2a152`, with three items that `06c4384` answers)\."), ".”"],
     ])])
 
     test_it = S("Test it", [_dossier.list_([

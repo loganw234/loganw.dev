@@ -36,34 +36,34 @@ V. Kept failures
 
 - REBOUND's IAS15 was thought to leave a *stale polynomial* behind when a particle is removed [fact 2881]. So the polynomial is not stale. It is aliased, and the survivors do not inherit each other's coefficients - they inherit fragments of the level above [fact 2882] — 2026-09-11 [fact 2883], 30. Collisions, and a defect that was not the one we wrote down [fact 2884]. Fixed by commit 1561d35 [fact 2885].
 - A banner is the only place in this suite that states a step count without executing it, so under --light it was the only place that could overstate the work done [fact 2886] — 2026-09-11 [fact 2887], 33. --light, and the banner that overstated it [fact 2888]. Fixed by commit e12aed9 [fact 2889].
-- state_to_problem.py wrote the name, G, N and the bodies. Round 4's P0 gave the grammar its active and zonal lines, and no one owned this tool, so it dropped them (entry 46's limits, READ by DEBRIS-A). No gate ran either tool. [fact 2890] — 2026-11-12 [fact 2891], 52. After round 4: `tools/state_to_problem.py` carries the `active` and `zonal` lines, and a reversal is gated; forward with J2 and J4, it had come back without them [fact 2892]. Fixed by commit 68551e2 [fact 2893].
+- state_to_problem.py wrote the name, G, N and the bodies. Round 4's P0 gave the grammar its active and zonal lines, and no one owned this tool, so it dropped them (entry 46's limits, READ by DEBRIS-A). No gate ran either tool. [fact 2890] — 2026-11-12 [fact 2891], 52. After round 4: `tools/state_to_problem.py` carries the `active` and `zonal` lines, and a reversal is gated; forward with J2 and J4, it had come back without them [fact 2892]. The entry names its fix “The fix, 68551e2 to 06c4384 [fact 2893]”, by these commits: 68551e2 [fact 2894], ac2a152 [fact 2895] and 06c4384 [fact 2896]. Of them the entry says: “VS, the fix's verifier, said READY on 68551e2, with a defect and a gap in the gate that ac2a152 answers, and READY on ac2a152, with three items that 06c4384 answers [fact 2897].”
 
 VI. Test it
 
-- make check-quick: cheaper arguments + the gate cache [fact 2894], 42 min cold, 13 s warm, 19 legs, 9e9879f, 2026-11-06 [fact 2895].
-- make check-light: cheaper arguments, the cache, and step counts scaled down [fact 2896], 63 min cold, 24 legs, e5636a9, 2026-11-12, shared host [fact 2897].
-- make check: every gate at every format, never skipping one [fact 2898], 2 h 52 min, 26 legs, 61e45bc, 2026-11-20, shared host; 3 h 17 min, 25 legs, 620c98b, 2026-11-19, shared host [fact 2899].
+- make check-quick: cheaper arguments + the gate cache [fact 2898], 42 min cold, 13 s warm, 19 legs, 9e9879f, 2026-11-06 [fact 2899].
+- make check-light: cheaper arguments, the cache, and step counts scaled down [fact 2900], 63 min cold, 24 legs, e5636a9, 2026-11-12, shared host [fact 2901].
+- make check: every gate at every format, never skipping one [fact 2902], 2 h 52 min, 26 legs, 61e45bc, 2026-11-20, shared host; 3 h 17 min, 25 legs, 620c98b, 2026-11-19, shared host [fact 2903].
 
-The cells are CLAUDE.md's “last measured” column, and CLAUDE.md says under it: “24 legs each at d9c8c8c, 25 since check_reversal (entry 52), and 26 since check_wave (entry 56): count the --leg lines under each target, since every round adds some. A time from a shared host is that host's load as much as the suite's, and the rows are not like for like: 9e9879f's and round 5's ran from clean with the build, round 4's on a built tree. [fact 2900]”
+The cells are CLAUDE.md's “last measured” column, and CLAUDE.md says under it: “24 legs each at d9c8c8c, 25 since check_reversal (entry 52), and 26 since check_wave (entry 56): count the --leg lines under each target, since every round adds some. A time from a shared host is that host's load as much as the suite's, and the rows are not like for like: 9e9879f's and round 5's ran from clean with the build, round 4's on a built tree. [fact 2904]”
 
 VII. Prove it wrong
 
 The site-wide rules of engagement are stated once, on the Corrections page.
 
-- make check-quick on a clean clone, and see whether the cache lets anything silently pass: Every skip prints itself by name [fact 2901].
+- make check-quick on a clean clone, and see whether the cache lets anything silently pass: Every skip prints itself by name [fact 2905].
 - make check-light end to end, and compare it against make check on the same commit: a scaled leg that disagrees with the full one is a disproof.
 - Point CFT_REBOUND_ARTIFACT at the software backend and at a card image on the same problem and diff every coordinate: the contract is bit identity at binary64, not agreement within a tolerance.
-- Run make check itself, which executes [fact 2902], and read the log rather than the exit code.
+- Run make check itself, which executes [fact 2906], and read the log rather than the exit code.
 
 VIII. Connections
 
-- cft-fp256 underlies cft-rebound: REBOUND's IAS15 integrator with its arithmetic routed through libcft [fact 2910]
-- cft-rebound was distilled into ParcelRound: lifted into a standalone repository [fact 2915]
+- cft-fp256 underlies cft-rebound: REBOUND's IAS15 integrator with its arithmetic routed through libcft [fact 2914]
+- cft-rebound was distilled into ParcelRound: lifted into a standalone repository [fact 2919]
 
 IX. Provenance
 
-cft-rebound read at 6137773 [fact 2943].
+cft-rebound read at 6137773 [fact 2947].
 
-- README.md [fact 2944]
-- CLAUDE.md [fact 2945]
-- docs/VALIDATION.md [fact 2946]
+- README.md [fact 2948]
+- CLAUDE.md [fact 2949]
+- docs/VALIDATION.md [fact 2950]
