@@ -43,8 +43,10 @@ snapshot's list. Each README was read at GitHub's main:
   whose weights stay adaptable while it runs, on one AMD Alveo U50". Seven
   rounds, and its own docs/VALIDATION.md.
 - **cft-debris** (2026-11-13): space-debris propagation held to HonestFramework
-  and ParcelRound, rounds DEBRIS-A to DEBRIS-H in `studies/`.
-- **muse-softfloat-toy** (2026-11-04): a deterministic desk toy on the RP2040,
+  and ParcelRound, its README naming rounds DEBRIS-A to DEBRIS-M, with their
+  studies in `studies/`.
+- **muse-softfloat-toy** (2026-11-04): a deterministic desk toy for a
+  round-touch board, the RP2350 its target and proven so far on the RP2040,
   built on muse-softfloat's sealed `v1.0.0`, with docs/RECORD.md.
 - **edsdk-bridge** (2026-12-02 UTC): Python bindings and a browser studio for
   Canon's EOS Digital SDK, with docs/VALIDATION.md and CI.
@@ -73,7 +75,7 @@ ledger records it:
 ## Logan's decisions (2026-12-01)
 
 His twelve answers, by 19:57:31, each the option he chose in the words the
-lead wrote for it. SPEC.md keeps them as decisions 57 to 62:
+lead wrote for it. P0 writes them into SPEC.md as decisions 57 to 62:
 
 57. **A fourth thread, Machine learning:** ML-AirHockey, Portal-ML and
     Undertone. Its own account page, its own lane on the map, and its own
@@ -127,7 +129,8 @@ Each is a standing rule, with where it was given.
   `stated()` figure is his statement or is labelled as drafted from his words,
   and the spec's choices are his. They change only at his word, except that a
   stated line a pin has overtaken may be replaced by a figure read from its
-  source, recorded in the ledger (decision 36).
+  source, recorded in the ledger (decision 36). Anything that needs new words
+  of his, or drops one of the spec's choices, goes to him.
 - Logan's pronouns are he and his (trap 18). Anyone else is written by name
   unless their pronouns are stated.
 - No published file holds an email address but `logan@loganw.dev` (trap 14),
@@ -147,9 +150,12 @@ Each is a standing rule, with where it was given.
     one has reported;
   - a report filed after it was sent is copied by command from the lead's
     exact copy, never retyped;
-  - a verifier's later pass is scoped from the restate commit's own parent;
-  - a worktree outside `<repos>` sets `LOGANW_REPOS`, or reads the site's
-    cache in place of the owner's clones.
+  - a verifier's later pass is scoped from the restate commit's own parent.
+- **This round's own lesson, from its trial:** a worktree outside `<repos>`
+  sets `LOGANW_REPOS`, or it reads the site's cache in place of the owner's
+  clones. `.cache/` is not tracked, so a fresh worktree has none: the lead
+  copies its own into each worktree it cuts, and every build there runs with
+  `LOGANW_FETCH=1` too, so that no pin with no `dir` is skipped by name.
 
 ## The shape
 
@@ -192,7 +198,10 @@ On `round4`, from `3c61c2c`. What P0 does:
   - cft-rebound's dossier's line citations (123, 3638, 2705 and 3070 are 124,
     3639, 2706 and 3071), its CLAUDE.md cost for `make check-quick`, and
     whatever the build refuses after those.
-  The parcels make the pages current; P0 makes them build.
+  The parcels make the pages current; P0 makes them build. So P0 edits two
+  pages that are parcels' afterwards, `thread_determinism.py` (P5's) and
+  `work_cft_rebound.py` (P4's), only by those requotes, before either parcel
+  starts.
 - **Map & Ledger** (`site/pages/home.py`): a row for each of the seven, in its
   thread (decisions 57 and 59), each read from its own README at its pin: what
   it is, its state, when it was last verified, and the check a reader runs.
@@ -217,10 +226,18 @@ On `round4`, from `3c61c2c`. What P0 does:
   and edsdk-bridge's join it. Each new heading must parse (trap 3), and the
   lead reads the rows they add.
 - **The resume**, which is the lead's, is re-read at cft-fp256's new pin. Its
-  nightly item reads the data file's newest night, and its printout keeps its
-  two pages by one point (decision 55), so the lead measures the fit.
+  nightly item dated the sweep by the data file's newest night, and took its
+  totals from the ledger's last "Totals:" line. At the new pin those are two
+  different nights: the date is night 32's, 2026-11-30, and the last
+  "Totals:" line is night 10's, since the ledger stopped writing that line.
+  Every quote still matched, and no gate saw it. P0 reads the totals from the
+  data file's `totals`, beside its date. The printout keeps its two pages by
+  one point (decision 55), so the lead measures the fit.
 - **Method's** Muse count reads muse-softfloat's trailers at its new pin.
   Logan's statement there is unchanged.
+- SPEC's decision 12, "Only three repositories keep a ledger", records what
+  was true on 2026-09-29. More keep one now, and the Record merges every
+  pinned one; the decision's record is not rewritten.
 - **SPEC.md:** decisions 57 to 62. Section 1, the spec as given, keeps its
   "three, not a project list"; decision 57 adds the fourth.
 
@@ -246,7 +263,9 @@ controls (below), commits, and reports.
 
 **The checks every parcel runs,** each in seconds: `python site/build.py`,
 then its `--numbers`, `--links`, `--local-only`, `--check` and
-`--verify-facts` modes, with `LOGANW_REPOS` set. The full gate is the lead's.
+`--verify-facts` modes, with `LOGANW_REPOS` and `LOGANW_FETCH=1` set, in a
+worktree the lead cut with its `.cache/` copied in. `--verify-facts` must
+skip no fact by name. The full gate is the lead's.
 
 **The controls every parcel runs**, each built in a copy under its scratch
 directory, never in its worktree, with its output reported:
@@ -267,7 +286,7 @@ held.
 ### P1: cft-fp256's dossier
 
 - **Owns:** `site/pages/work_cft_fp256.py`.
-- **What moved:** 477 commits, from 2026-10-30 to 2026-12-01. Among them the
+- **What moved:** 477 commits, dated 2026-11-02 to 2026-12-01. Among them the
   nightly campaign's later nights, issue 1's follow-ups, and what the record
   says of sin, cos and tan, the profile, and the budgets that round 3 left
   with Logan.
@@ -301,8 +320,10 @@ held.
 ### P3: the Machine learning thread
 
 - **Owns:** a new page module, `site/pages/thread_machine_learning.py`
-  (`thread-machine-learning.html`), and the fourth entry in
-  `site/pages/threads.py`'s list, which must land with the page.
+  (`thread-machine-learning.html`); `site/pages/threads.py`, whose list,
+  description and door check name three threads now; and the fourth entry in
+  `site/pages/propose.py`'s `DOORS`, which prints each thread's door. All three
+  must land together, since the page's door is printed in two places.
 - **The account:** where the three projects came from, in their own READMEs'
   and records' words at their pins: ML-AirHockey's neuroevolution, Portal-ML's
   layered agent, and Undertone's learner in fabric. It is drawn from the
@@ -359,7 +380,8 @@ The seams and the shared pages are the lead's: `site/facts.py`,
 `site/pages/_settled.py`, `site/pages/_p5.py`, `site/pages/front.py`,
 `site/pages/about.py`, `site/pages/method.py`, `site/pages/propose.py`, the
 other dossiers, and every document (README, CLAUDE.md, `docs/`), but for
-`site/pages/threads.py`'s fourth entry, which is P3's. A stylesheet a parcel
+`site/pages/threads.py` and `propose.py`'s fourth door, which are P3's. A
+stylesheet a parcel
 needs is a new file of its own under `site/styles/`. `public/` is generated:
 parcels rebuild it on their branches, and at each merge the lead rebuilds it
 rather than merging its text.
@@ -396,7 +418,8 @@ As in round 3. Each dispatch and report goes in the lead's ledger file, with
 the runtime's own figures, its "tokens" recorded as the context at the run's
 end. `tools/round_metrics.py` in the ledger, round 2's script with this
 round's prefix, "R4 ", reads the transcripts at the round's end, the lead's
-own session from the request at 19:41:32. Its table goes in the round's entry
+own session from the request at 19:41:32 -0700, which the script takes in UTC
+as 2026-12-02T02:41:32Z. Its table goes in the round's entry
 in `docs/VALIDATION.md`, beside the wall clock and the planted-fault yield. It
 counts the agents described "R4 " in the lead's own subagent folder, so a
 parcel's own subagents are not counted (each brief asks a parcel to say in its
