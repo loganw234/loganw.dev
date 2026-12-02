@@ -193,7 +193,9 @@ def account():
                                                r"modding)"),
         ", is one of ", facts.family("(mercs2-|merc2-|wad-simulator)", ["Merc2-Mods-Exp"]),
         " public mercs2 repositories under Logan's own account besides Merc2-Mods-Exp."])
-    # ProbeTab (decision 59), in its README's words: an aim, its dated status, and its limit. Its README says
+    # ProbeTab (decision 59), in its README's words: an aim, its dated status, and that it is an independent
+    # project, which the README says under its heading "Not affiliated with Vernier or Texas Instruments" and
+    # never calls a limit, so the page doesn't either (verifier-P5 and verifier-I, round 4). Its README says
     # nothing of a dead or retired thing, so this page says nothing of one either; the lane is Logan's choice and
     # the door stays his. It is not in REPOS: the credits are as Logan stated them.
     probe = render([
@@ -205,7 +207,7 @@ def account():
         ".” Its status, as the README gives it: “",
         P("ProbeTab", "README.md", r"^\*\*(Status, 2026-12-01: Phase 0, the first contact with a LabPro, is under "
                                    r"way)\.\*\*"),
-        ".” And its limit: “",
+        ".” And the README adds: “",
         P("ProbeTab", "README.md", r"^(ProbeTab is an independent project\. It is not affiliated with, or endorsed "
                                    r"by,\s+Vernier or Texas Instruments)\."),
         ".”"])

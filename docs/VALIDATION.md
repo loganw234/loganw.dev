@@ -3073,3 +3073,68 @@ comes after this entry, so it is not in the table.
     workflow.
 - Where the round's ledger is archived, and the plant branches, which are
   bundled and deleted at the round's end.
+
+## 2026-12-02 - round 4's integration verifier: SPEC's class rule was in the option Logan chose, and the record now shows it; ProbeTab's line restated; the round's entry corrected in five places
+
+**verifier-I**, on Haiku, read the lead's own work on `round4` from
+`d9eb942` to `d25cacc`, and SPEC as P0 left it:
+- **the five merges**, made again from their parents with `git merge-tree`.
+  Outside `public/`, each is as the merge of its parents gives it, and P5's
+  is `07c74bb`'s tree, `public/` included;
+- **each merge's second parent**, the parcel's own commit. Each planted copy
+  differs from it by its key's two plants alone, each key's SHA-256 is the
+  one the round's ledger records for it, and no plant's text is at the tip;
+- **each restate**, against its source at the pin. It ran the nightly guard
+  in a copy: each malformed file its docstring says it refuses was refused
+  by name, and a wrong legs or disagreements figure, which it says it does
+  not hold, was accepted;
+- **the round's entry**: its pins, its cost table run again from the
+  transcripts, its gate figures, and its counts of plants and points;
+- **the full gate**, which it ran itself on `d25cacc` after the lead's:
+  VERDICT: PASS, nothing skipped; `--control` caught 529 of 529.
+
+It did not do three of its brief's checks, which the lead asks of its
+second pass: `--check` at each merge commit, which the lead's gates ran in
+their build stage; the held reports' bodies against the lead's exact
+copies; and a reading of every page the round changed.
+
+**What it found.** One point, on which it was NOT READY: SPEC section 4
+classes a deploy workflow `verifies` "where it holds the repository's only
+checks and runs them on every run (round 4's ML-AirHockey, ProbeTab and
+muse-softfloat-toy)", which, it said, Logan's answer of decision 63 did not
+give. The lead read the question in the lead's transcript. The option
+Logan chose showed him, as its preview, the rule section 4 now gives, that
+sentence word for word. The three were classed `verifies` at `15f1017`,
+after verifier-P0's first pass and before the question, which said that no
+class, row or page was wrong. But neither SPEC nor the round's ledger quoted
+the preview, so the record could not show what Logan saw. Decision 63 now
+says it, and the round's ledger quotes the preview whole.
+
+Beside it, verifier-I would have sent back the Preservation thread's "its
+limit", which introduced ProbeTab's statement that it is an independent
+project, as verifier-P5 had noted. The README gives that statement under
+its own heading, "Not affiliated with Vernier or Texas Instruments", and
+never calls it a limit. The page now says "And the README adds".
+
+**The round's entry, corrected.** The lead found these after the entry's
+commit, and verifier-I agreed with each, the second and third without
+reading their sources:
+- "The Mercenaries-Fan-Build organisation's three pins stay where they
+  were": pins.json pins four of the organisation's repositories. The three
+  that were behind their mains stay where they were; the fourth,
+  mercs2-qol-mods, was at its main.
+- "The wide map's two labels that the later snapshot ran into a neighbour":
+  it was the axis, which now runs to the new snapshot's date, that ran them
+  into their neighbours.
+- P3's "with each result of a model read from the run record that measured
+  it where one is committed": a result of ML-AirHockey's or Portal-ML's
+  model is read from the run that measured it, but for two of
+  ML-AirHockey's figures, its size, from its protocol, and its one time in
+  a browser, from its README. Undertone's figures are quoted from its
+  README, which says they are results in software, though Undertone
+  commits run records.
+- P5's "names its two make targets without their costs": the targets are
+  cft-fp256's, make verify-quick and make verify-gate.
+- The lead's slips gain one: P3's merge gate passed, run
+  `20261202-092305-23b06cc`, and the round's ledger gave its result only
+  after the round's entry.

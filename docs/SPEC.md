@@ -568,7 +568,15 @@ seam commit. The push waits on your word."
     as a limit. No class, row or page changes. The integration verifier reads
     the new wording at the round's end, and the five parcels start designing
     now." (2026-12-02, by 06:06:01, read from `date` right after the
-    answer.) Section 4's "Last verified" says it.
+    answer.) Section 4's "Last verified" says it. The option showed Logan,
+    as its preview, the rule section 4 now gives, with its sentence on the
+    deploy workflows classed `verifies` (ML-AirHockey's, ProbeTab's and
+    muse-softfloat-toy's) word for word; section 4 adds its examples'
+    details, and that a red run of such a workflow may be its deploy's
+    failure. Those three were classed `verifies` at `15f1017`, before the
+    question was asked, so its "No class, row or page changes" runs from
+    `6589b3b` (verifier-I, round 4, which found that the record did not
+    show the preview).
 
 ---
 
