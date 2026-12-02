@@ -1,15 +1,20 @@
 """Thread: Machine learning (docs/SPEC.md, decisions 57 and 58). The fourth thread page; the section's own page
 is threads.py. Each of its three projects is said in its own repository's words at its pin, dated as the
-repository dates them, and no figure about a model appears without the run that measured it.
+repository dates them. A figure about Portal-ML's or ML-AirHockey's model is read from the run that measured it
+and held to the README's own; Undertone's figures, among them its E2 results, are quoted from its README, and
+say there that they are software results.
 
 What the account leaves out on purpose (round 4, P3's design):
   * ML-AirHockey's Phase 0 times are printed only beside docs/PHASE0.md's own sentence that they were measured on
     the first table and are not comparable with any later run; the README's "steady" median (three runs each) is
     not printed, since docs/PINNED.md reads steady over six seeds, later;
-  * Portal-ML's size, ms/call and 5-seed ablation figures, which no committed record holds; its milestone-5
-    "drop repeatability" limitation, which milestone 9 and the CHANGELOG overtake;
+  * Portal-ML's ms/call, which the page does not print (the ablation record holds planner_calls and
+    total_planner_ms, but the page makes no claim about speed), and its 5-seed decoupled-versus-unconstrained
+    figures, which no committed record holds; its milestone-5 "drop repeatability" limitation, which milestone 9
+    and the CHANGELOG overtake. The planner's size appears only inside the README's own phrase;
   * Undertone's +0.35 only with its README's own words that it is a result in software.
-The three facts below read a run's record and refuse when the README's figure is not what the record holds.
+Five of the six facts below read a run's record and refuse when the README's figure is not what the record
+holds; the sixth, ablation_date, reads the record's own date.
 """
 import json
 import re
@@ -250,8 +255,7 @@ def account():
         q(P(PM, "README.md", r"^3\. \*\*Layer 3 \(Motor Control\):\*\* (6-DOF `MoveVector` \+ automatic multi-skill "
                               r"routing across neuroevolved MLPs)", num=True), ",") +
         [" and strategic memory as a planner that can be "] +
-        q(P(PM, "README.md", r"our \*\*20/20 (LoRA-tuned) `1\.16 GiB`")) + [" "] +
-        q(P(PM, "README.md", r"our \*\*20/20 LoRA-tuned `1\.16 GiB` `(LFM2\.5-1\.2B)`", num=True), ".")))
+        q(P(PM, "README.md", r"our \*\*20/20 (LoRA-tuned `1\.16 GiB` `LFM2\.5-1\.2B`)", num=True), ".")))
     paras.append(render(
         ["Its README states the claim as architectural: "] +
         q(P(PM, "README.md", r"^(The core claim is architectural: separating \*strategic sequencing\* \(Layer 4\) "
@@ -331,12 +335,13 @@ def account():
 
 
 # ---------------------------------------------------------------------------
-# The door (decision 58): Logan's words of 2026-12-01, stored without the final full stop, as the other three
-# are, since the page supplies it.
+# The door (decision 58): Logan's words of 2026-12-01, stored exactly as he chose them, with the final full
+# stop. (Round 4's design said the other doors are stored without one; Film's, at least, is stored with it, and
+# no page adds one to a door.)
 # ---------------------------------------------------------------------------
 
 DOOR = ("bring a task, a budget and a test that can fail — and see how small a model learns it, with every "
-        "run dated")
+        "run dated.")
 
 
 def door():
