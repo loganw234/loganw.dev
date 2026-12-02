@@ -2,7 +2,7 @@
 # pins: PrettyCloud@5161daa atlas-darkroom@c1b9b6e atlas-optical@dbccafe atlas-film@be1d674 atlas-engine@867c57a cft-fp256@be0653b cft-rebound@6137773 ParcelRound@f42242e HonestFramework@65447fd HonestHarness@e20f7ee QRO-Crate@4ddb35a softfloat-bootstrap@a23a0ff muse-softfloat@b78af18 muse-softfloat-toy@b74a0aa cft-debris@969b8f4 edsdk-bridge@e530c71 ProbeTab@90d3fe1 ML-AirHockey@0f78163 Portal-ML@8b4a029 Undertone@8ee0978 Quantum-Film@3a73823 binary-sites@dacdcb8 StoryDocs@8548802 Mercenaries2@e51dcbe Merc2-Mods-Exp@0ec1db2 mercs2-lua-essentials@3430c0b Mercenaries-Fan-Build/mercs2-modkit@9acb750 Mercenaries-Fan-Build/mercs2-qol-mods@6f1fc59 Mercenaries-Fan-Build/mercs2-wad-simulator@d18af76 Mercenaries-Fan-Build/notes-on-the-released-game@dac773d
 # source pins.json 4eb26f9fe89764130b2e276839acaae105997be77326e001830e4fcbb86b03f4
 # source sources/github-2026-12-02-0454.json d450e8c7233803fd8ea9f9e78d2bde30380a719588aeab48593e536f1020e07e
-# source docs/VALIDATION.md a130ac54ecd0a2a69e5fd81570b094d3671208f0d3453769999712edf9152e86
+# source docs/VALIDATION.md 47eabfad4f77b6cd675ce24e9c817177838cd3be43c596dc1ba72b4c6fb81660
 # source site/build.py 1b272db7ca3c2b7cd87171d0cb09463934b16a2d73cbeb317dbeccb93816928b
 # source site/data/css_hides.json 5425e28b0cb14095e716f2435b88456be445b79836aa3b16063e15e2b0d40836
 # source site/data/numeral_names.json daf0c962b473bbe1254f990dab997998d6b1487e71325d80d63efddea8611cd4

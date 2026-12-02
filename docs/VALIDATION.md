@@ -3138,3 +3138,34 @@ reading their sources:
 - The lead's slips gain one: P3's merge gate passed, run
   `20261202-092305-23b06cc`, and the round's ledger gave its result only
   after the round's entry.
+
+## 2026-12-02 - round 4's integration verifier, its second pass: READY; which commits the planted copies were made from
+
+**verifier-I's second pass** read `9c5d696` against its sources: SPEC's
+decision 63 against the question as the lead's transcript holds it, the
+Preservation thread's ProbeTab sentence against its README, and the entry
+before this one, sentence by sentence. It also did the three checks its
+first pass had not:
+- `--check` passes at each of the five merge commits;
+- each held report, as filed, is `tools/file_report.py`'s output from the
+  lead's exact copy;
+- the pages the round changed, read as text, contradict each other nowhere
+  it looked. It did not read every one of them line by line, nor
+  Undertone's run records, nor the map's SVG.
+
+It withdrew its first point: muse-softfloat-toy was not pinned at
+`3c61c2c`, and the sentence in SPEC section 4 is the preview's, word for
+word.
+
+One sentence of the entry before this one says more than is true: "each
+merge's second parent, the parcel's own commit. Each planted copy differs
+from it by its key's two plants alone". That holds for P1 and P5. P2's,
+P3's and P4's merges took their fixes, `e3b34ca`, `91a29b3` and `b002e83`,
+as second parents. Each of their planted copies was made from the parcel's
+first commit, `0e7c1bb`, `a6baf49` and `9f26336`, and differs from that
+commit by its key's two plants alone.
+
+**The lead's slip.** The full gate on `9c5d696` ran with no other gate, but
+beside two reads of the lead's transcript, which slowed its build to 291 s
+and its controls to 1353 s, where the gate on `d25cacc` took 55 s and
+562 s (CLAUDE.md trap 19). It passed.
