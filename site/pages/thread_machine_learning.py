@@ -1,8 +1,10 @@
 """Thread: Machine learning (docs/SPEC.md, decisions 57 and 58). The fourth thread page; the section's own page
 is threads.py. Each of its three projects is said in its own repository's words at its pin, dated as the
-repository dates them. A figure about Portal-ML's or ML-AirHockey's model is read from the run that measured it
-and held to the README's own; Undertone's figures, among them its E2 results, are quoted from its README, and
-say there that they are software results.
+repository dates them. A result of Portal-ML's or ML-AirHockey's model is read from the run that measured it
+and held to the README's own, but for two: ML-AirHockey's size (its 210 weights and 16 hidden units), from
+docs/PHASE0.md's protocol, and its one time in a browser, quoted from its README (verifier-P3, round 4).
+Undertone's figures, among them its E2 results, are quoted from its README, and say there that they are
+software results.
 
 What the account leaves out on purpose (round 4, P3's design):
   * ML-AirHockey's Phase 0 times are printed only beside docs/PHASE0.md's own sentence that they were measured on
@@ -337,7 +339,8 @@ def account():
 # ---------------------------------------------------------------------------
 # The door (decision 58): Logan's words of 2026-12-01, stored exactly as he chose them, with the final full
 # stop. (Round 4's design said the other doors are stored without one; Film's, at least, is stored with it, and
-# no page adds one to a door.)
+# no page adds one to a door.) A stated limit: check_door holds the printed door to door(), and nothing compares
+# DOOR with SPEC's decision 58, so DOOR's words are held to Logan's by reading (verifier-P3, round 4).
 # ---------------------------------------------------------------------------
 
 DOOR = ("bring a task, a budget and a test that can fail — and see how small a model learns it, with every "
