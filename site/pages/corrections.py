@@ -8,8 +8,9 @@ quoted at its pin. The corrections ledger is seeded from this site's own
 record, docs/VALIDATION.md, read through facts.own_prose()/own_entry() and
 facts.own_commit() - never typed from memory. Its newest row is the first read
 from another repository's ledger: cft-fp256's issue 1 (docs/SPEC.md, decision
-49), every quote and figure in it read from that one entry at the pin, and a
-few typed words joining them (III, below).
+49), every quote and figure in it read from the entry that records it (issue 1's, or
+a later entry of the same ledger that speaks of it) at the pin, and a few typed
+words joining them (III, below).
 """
 import copy
 import re
@@ -53,7 +54,9 @@ def engagement():
 # ---------------------------------------------------------------------------
 # II. "Where I'd attack first" - the gaps the record already names, quoted at
 # cft-fp256's pin. The names are the spec's (Logan's); the quoted sentences
-# are cft-fp256's, re-read at its pin 19de866 in round 3: none is closed.
+# are cft-fp256's, re-read at its pin be0653b in round 4 (docs/COMPLIANCE.md and
+# docs/DETERMINISM.md are byte for byte the old pin's; the others' sentences are
+# unchanged): none is closed. Round 3 read them at 19de866.
 # (Round 2 read them at ab51655. docs/COMPLIANCE.md has no commit between the
 # two pins; the other three sentences are unchanged and moved only by lines;
 # and nothing in the ledger's new entries gives a second card, a different
@@ -136,10 +139,11 @@ def _row(claim_pattern, found_pattern, fix_sha, fix_what):
 
 # The fourth row (docs/SPEC.md, decision 49) is the first read from another
 # repository's ledger: cft-fp256's issue 1, found by "a clean-room audit of
-# loganw234/muse-softfloat". Every quote and figure is read from the one entry
-# that records it, found by its heading's whole text and never by line, and
-# entry_prose looks only between that entry's heading and the next, so a quote
-# cannot come from a second entry: a pattern that matches only elsewhere is
+# loganw234/muse-softfloat". Every quote and figure is read from the entry that
+# records it (issue 1's, or a later entry that speaks of it, named in the cell),
+# found by its heading's whole text and never by line, and entry_prose looks
+# only between that entry's heading and the next, so a quote cannot come from
+# another entry than the one it names: a pattern that matches only elsewhere is
 # refused, saying where. The date is the entry's own, read from the same
 # heading, ISSUE1, as every other cell; nothing else ties it to them
 # (verifier-P3's first pass, round 3).
@@ -152,7 +156,8 @@ def _row(claim_pattern, found_pattern, fix_sha, fix_what):
 #   - "fixed" rests on the fix cell, whose commit is read from the entry's
 #     "merged as" line and shown to be a merge the pin descends from. Beside it
 #     are the entry's own line on what the fix moved (8 published records) and
-#     two of its known limits. cft-fp256's CONFORMANCE.md calls the tree "a
+#     three of its known limits, then what later entries ran on the box and say of
+#     two of them (decision 62). cft-fp256's CONFORMANCE.md calls the tree "a
 #     minor step: cases added, none moved", and no file at the pin records a
 #     profile step for issue 1's fix (the step to 3.1 it records was on
 #     2026-10-13); so the row never says the published record stood
@@ -174,8 +179,61 @@ ISSUE1_MOVED = (r"(The 8 that change are the rtz and rdn transcendental sets of 
                 r"and rdn sets equal the committed record, so those 8 records are the published ones moving)\.")
 ISSUE1_ORACLE = r"^- (the oracle is only as wide as its pools):"
 ISSUE1_COUNTER = r"^- (no test pins the neighbour counter at the new branch)\."
+# The entry's first known limit (decision 62), and the gate it says it ran: on the desktop, at b9d60ebc.
+ISSUE1_BOX = r"^- (the gate ran on the desktop, not on the box);$"
+ISSUE1_OWN_GATE = (r"^\*\*The gate,\*\* (on the desktop \(Logan's choice for that night; the weekend window holds the "
+                   r"box\), at b9d60ebc):")
+# What later entries say. The lead's of 2026-11-02 ran the fixes' gate on the box at another commit, lists the
+# counter's limit among what its small fixes close, and records OPS's own limit; M3F3's entry records a box
+# gate of 2026-11-30 for its push. None is the gate of the commit the entry's own gate ran at.
+LATE_GATE_1102 = (r"^\*\*The fixes' gate\*\* (\(box_gate_1102a\.sh on amd-arc-box\), at their merge 68e6f12d on "
+                  r"night 11's data commit)\.")
+LATE_GOLDEN_1102 = r"^- (golden: 5,955 passed and 3 skipped in 3,621 s)\."
+LATE_COUNTER = r"^  - (no test pinned the neighbour counter at the new n = emax \+ 1 branch);$"
+LATE_COUNTER_PIN = (r'^- \*\*python/tests/test_transcend\.py,\*\* (test_exp2m1_at_the_top_of_the_range: each answer at '
+                    r'emax \+ 1 must raise `STATS\["neighbour"\]` by exactly one)\.')
+LATE_OPS_LIMIT = r"^- (OPS: a family nobody has written down is not found); "
+OPS_HEADING = (r"^## 2026-11-02 - the MPFR oracle's pools, audited family by family: [^;]*; [^;]*; "
+               r"(507,090 cases now ask what the pools did not, 0 mismatches), their count pinned")
+LATE_BOX_1130 = (r"^- \*\*The box gate\*\* \((box_gate_m3f3\.sh on amd-arc-box, 2026-11-30 07:55:26 to 10:54:44)"
+                 r"; two clones")
+LATE_GOLD_1130 = r"^  - (golden alone in the other clone: PASS, 8,525 passed and 4 skipped in 8,286 s);"
+LATE_PUSH_1130 = r"^\*\*Before the push:\*\* done, (at the push's code cd78a548)"
 ISSUE1_FIX_WHAT = ("the merge of fix-exp2m1, which the entry says brought issue 1's fix in; the pin descends "
                    "from it, and it has two parents")
+# The later entries the row and Verify read, each found by its heading's whole text, as above: the lead's of
+# 2026-11-02 (the fixes after issue 1, and their gate on the box), parcel OPS's audit of the oracle's pools, the
+# lead's entries that merged M3F3 and G3D-2, M3L's, and the one on main's CI after G3D-1.
+OPS_ENTRY = ("2026-11-02 - the MPFR oracle's pools, audited family by family: the thirty-nine "
+    "functions at the four formats against the vector generator's operands, the golde"
+    "n model's branches, IEEE 754-2019 9.2 and docs/TRANSCENDENTALS.md; twenty functi"
+    "ons had no specials at three formats, which the audit's fourth commit fixes, and"
+    ' the binary functions were asked 4 to 10 percent of their pairs; 507,090 cases n'
+    'ow ask what the pools did not, 0 mismatches, their count pinned so that a run th'
+    'at asks fewer fails, and they find the exp2 tie of 2026-10-05 in the library as '
+    'it stood (parcel OPS, Sonnet 5.5, claude-sonnet-5-5); **nothing in this entry to'
+    'uched the library, the golden model, the vectors, the card or amd-arc-box**')
+LEAD_1102_ENTRY = ("2026-11-02 - the lead's: night 11 on the page (the weekend window); night 1031 a"
+    "t main; the lead's very small fixes (exp2m1's comments say the top half of the g"
+    'ap below 2^n, the neighbour count at emax + 1 pinned, three docstrings); parcel '
+    'OPS merged, with its stage on the desktop and on the box (the lead; verifiers VL'
+    'F and VOPS)')
+M3L_ENTRY = ('2026-11-24 10:25:09 - parcel M3L: pow, powr, pown, rootn and compound in the lan'
+    "guage, golden-first (M3's build, wave 4; author M3L, Sonnet 5.5, claude-sonnet-5"
+    '-5)')
+CI_RED_ENTRY = ("2026-11-27 - main's CI red after G3D-1's merge: the libcft stage on Linux; the c"
+    "ause (.gitignore lacked the two binaries make test now builds) and the lead's fi"
+    'x (the lead)')
+M3CR_ENTRY = ("2026-11-27 - parcel M3CR: compound's seven rows in ROUTINE_N_DIGESTS, and every "
+    'hw/ line, test, plant and anchor that said compound is not built at fp32 (Sonnet'
+    ' 5.5)')
+M3F3_ENTRY = ("2026-11-27 - parcel M3F3's merge, the lead's: the merge, verifier VM3F3's checks"
+    ", the hip stage at its tip, and the known limits the parcel's entry lacks (the l"
+    'ead)')
+G3D2_ENTRY = ("2026-11-30 - the GPU backend's round 3, parcel G3D-2's merge, the lead's: the me"
+    "rge, verifier VG3D-2's four rounds, and the known limits the parcel's entry lack"
+    's (the lead)')
+
 # Words the row never prints (check_row_words): the lexical edge of "says no more
 # than the entry". A reader's inference in other words is not seen.
 ROW_REFUSES = ("outside", "profile", "none moved")
@@ -286,9 +344,27 @@ def issue1_row():
     date = pinned_entry_date(CFT, CFT_LEDGER, H)
     claim = [entry_prose(CFT, CFT_LEDGER, H, ISSUE1_CLAIM), "."]
     found = [entry_prose(CFT, CFT_LEDGER, H, ISSUE1_FOUND)]
+    # The entry's limits are its own, as written then; the later entries are cited, each by its own heading,
+    # beside them. No word of ours says a limit stands or is closed (decision 62).
+    L, O, M = LEAD_1102_ENTRY, OPS_ENTRY, M3F3_ENTRY
     disp = ["fixed; the entry also records “", entry_prose(CFT, CFT_LEDGER, H, ISSUE1_MOVED),
-            "”, and, among its known limits, “", entry_prose(CFT, CFT_LEDGER, H, ISSUE1_ORACLE), "” and “",
-            entry_prose(CFT, CFT_LEDGER, H, ISSUE1_COUNTER), "”."]
+            "”, and, among its known limits, “", entry_prose(CFT, CFT_LEDGER, H, ISSUE1_BOX), "”, “",
+            entry_prose(CFT, CFT_LEDGER, H, ISSUE1_ORACLE), "” and “",
+            entry_prose(CFT, CFT_LEDGER, H, ISSUE1_COUNTER), "”. Its own gate ran “",
+            entry_prose(CFT, CFT_LEDGER, H, ISSUE1_OWN_GATE), "”. Later entries ran other gates on the box, at "
+            "other commits: the entry of ", pinned_entry_date(CFT, CFT_LEDGER, L), " records “",
+            entry_prose(CFT, CFT_LEDGER, L, LATE_GATE_1102), "”, with “",
+            entry_prose(CFT, CFT_LEDGER, L, LATE_GOLDEN_1102), "”; and the entry of ",
+            pinned_entry_date(CFT, CFT_LEDGER, M), ", for its push, “",
+            entry_prose(CFT, CFT_LEDGER, M, LATE_BOX_1130), "”, ",
+            entry_prose(CFT, CFT_LEDGER, M, LATE_PUSH_1130), ", with “",
+            entry_prose(CFT, CFT_LEDGER, M, LATE_GOLD_1130), "”. Of the oracle's and the counter's limits, the entry of ",
+            pinned_entry_date(CFT, CFT_LEDGER, L), " lists “", entry_prose(CFT, CFT_LEDGER, L, LATE_COUNTER),
+            "” among its small fixes, with “", entry_prose(CFT, CFT_LEDGER, L, LATE_COUNTER_PIN),
+            "”, and records, of the audit of the oracle's pools, “",
+            entry_prose(CFT, CFT_LEDGER, L, LATE_OPS_LIMIT), "”; that audit's own entry, of ",
+            pinned_entry_date(CFT, CFT_LEDGER, O), ", says in its heading “",
+            entry_prose(CFT, CFT_LEDGER, O, OPS_HEADING), "”."]
     fix = [entry_fix(CFT, CFT_LEDGER, H, ISSUE1_FIX, ISSUE1_FIX_WHAT)]
     row = ([date], claim, found, disp, fix)
     check_row_words([plain(cell) for cell in row])
@@ -336,7 +412,7 @@ LEDGER_CAP = ("A selection, not every finding. The older rows are this site's ow
               "early in the site's first round, where a single fix commit answers a single finding, each read "
               "from docs/VALIDATION.md's own entry and checked against this site's own history; the rest of "
               "that entry, and everything since, is in that ledger itself. The newest row is cft-fp256's: each "
-              "quote and figure in it is read from one entry of cft-fp256's own ledger at its pin, joined by a "
+              "quote and figure in it is read from the entry of cft-fp256's own ledger that records it, at its pin, joined by a "
               "few typed words, and its fix commit is checked against cft-fp256's history at that pin. The rest "
               "of that record is in cft-fp256's ledger.")
 
@@ -456,6 +532,23 @@ def _issue1_controls():
             lambda: check_row_words([facts.md_plain(m.group(1))]), "prints 'outside'")
     refused("issue1-row-words", "a cell saying the profile moved",
             lambda: check_row_words(["fixed; the profile moved to the next minor step"]), "prints 'profile'")
+
+    # 7 (round 4, decision 62): issue 1's limit read from an entry other than issue 1's. The box limit is in
+    # issue 1's entry; asked of the entry of parcel OPS's audit it is refused, saying it matches only outside.
+    refused("issue1-limit-other-entry", "issue 1's first limit read from another entry's own text",
+            lambda: entry_prose(CFT, CFT_LEDGER, OPS_ENTRY, ISSUE1_BOX), "it matches only outside it")
+    # ...the limit given other words than the entry has, and the later counter quote given the limit's words:
+    refused("issue1-box-old-words", "the first limit given other words",
+            lambda: entry_prose(CFT, CFT_LEDGER, ISSUE1, ISSUE1_BOX.replace("ran on the desktop, not on the box",
+                                                                          "ran on the box, not on the desktop")),
+            "does not match within the entry")
+    refused("late-counter-old-words", "the later entry's counter quote given the limit's present tense",
+            lambda: entry_prose(CFT, CFT_LEDGER, LEAD_1102_ENTRY,
+                                LATE_COUNTER.replace("no test pinned", "no test pins")),
+            "does not match within the entry")
+    refused("late-golden-old-words", "the 2026-11-30 box gate's golden line given the old timing",
+            lambda: entry_prose(CFT, CFT_LEDGER, M3F3_ENTRY, LATE_GOLD_1130.replace("8,286 s", "3,385 s")),
+            "does not match within the entry")
     return out
 
 
