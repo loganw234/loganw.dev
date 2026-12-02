@@ -3,65 +3,65 @@ Quantum-Film — dossier
 
 I. What it is
 
-Film stocks whose crystals are laid by quantum circuits, and a fixer that makes every print of a roll the same, bit for bit, on every machine [fact 3210].
+Film stocks whose crystals are laid by quantum circuits, and a fixer that makes every print of a roll the same, bit for bit, on every machine [fact 3225].
 
 II. What it is not
 
-- Not a quantum advantage. At these sizes both quantum laws are classically simulable. That is exactly what makes them checkable [fact 3211]
-- Not deterministic at the shot. A roll from a device is unique [fact 3212]
-- The comparison measures; it does not gate. It says how far each device is from the law and from the twin, not whether a device "passed" [fact 3213]
-- Not a model of any real film's grain. [fact 3214]
+- Not a quantum advantage. At these sizes both quantum laws are classically simulable. That is exactly what makes them checkable [fact 3226]
+- Not deterministic at the shot. A roll from a device is unique [fact 3227]
+- The comparison measures; it does not gate. It says how far each device is from the law and from the twin, not whether a device "passed" [fact 3228]
+- Not a model of any real film's grain. [fact 3229]
 
 III. The contract
 
-“The authority is quantum_film/golden: pure Python and mpmath at 256 bits, with exact counter-based uniforms (SHA-256) [fact 3215] It imports nothing it could share with what it judges [fact 3216]; a test holds that mechanically [fact 3217].” The circuits, the float paths and Atlas's results are all scored against it [fact 3218].
+“The authority is quantum_film/golden: pure Python and mpmath at 256 bits, with exact counter-based uniforms (SHA-256) [fact 3230] It imports nothing it could share with what it judges [fact 3231]; a test holds that mechanically [fact 3232].” The circuits, the float paths and Atlas's results are all scored against it [fact 3233].
 
 IV. Verified
 
-Last verified: 2026-09-26 [fact 3219]. It counts only a full run of the runner with nothing skipped; the newest full run the ledger records skipped one stage: “The front door at 83933cc: 17 stages passed and 0 failed. atlas skipped by name, because no Atlas key was used [fact 3220]”.
+Last verified: 2026-09-26 [fact 3234]. It counts only a full run of the runner with nothing skipped; the newest full run the ledger records skipped one stage: “The front door at 83933cc: 17 stages passed and 0 failed. atlas skipped by name, because no Atlas key was used [fact 3235]”.
 
-- 2026-09-25 - P0 finished for round 1: libcft built, the authority held to its own law, device rolls, and a test layout parcels cannot outgrow [fact 3221]
-- 2026-09-26 - P3 merged: the shelf's Pauli law ran on Atlas as a hardware-shaped circuit, and holds [fact 3222]
-- 2026-10-05 - round 3's P1 and P2, merged after their verifiers: the frozen bundle and its runner, the comparison and the predictions [fact 3223]
-- 2026-10-05 - round 3's IBM bundles, their predictions and the pre-registration, committed before any job [fact 3224]
-- 2026-10-05 - round 3's IBM runs: the shelf's Pauli law on three Heron r2 devices, as pre-registered [fact 3225]
+- 2026-09-25 - P0 finished for round 1: libcft built, the authority held to its own law, device rolls, and a test layout parcels cannot outgrow [fact 3236]
+- 2026-09-26 - P3 merged: the shelf's Pauli law ran on Atlas as a hardware-shaped circuit, and holds [fact 3237]
+- 2026-10-05 - round 3's P1 and P2, merged after their verifiers: the frozen bundle and its runner, the comparison and the predictions [fact 3238]
+- 2026-10-05 - round 3's IBM bundles, their predictions and the pre-registration, committed before any job [fact 3239]
+- 2026-10-05 - round 3's IBM runs: the shelf's Pauli law on three Heron r2 devices, as pre-registered [fact 3240]
 
-The results document records its protocol: “Nine jobs, each submitted once, in the pre-registered order. Each job's line was committed and pushed before any result was read. [fact 3226]” Its one-paragraph summary: “All three devices carry the law's two quantum signatures, well clear of the classical twin: 4.3% to 5.4% of their five-crystal shots on forbidden layouts against the twin's 31.1%, and coherences of +0.27 to +0.34 where a classical mixture gives 0. And all three fall short of what their own noise models predicted. [fact 3227]” And it states a limit: “One day. Each device's jobs ran on one day; day-to-day variation is not measured. Within the day, the sheets' runs measure run-to-run variation (above) [fact 3228]”.
+The results document records its protocol: “Nine jobs, each submitted once, in the pre-registered order. Each job's line was committed and pushed before any result was read. [fact 3241]” Its one-paragraph summary: “All three devices carry the law's two quantum signatures, well clear of the classical twin: 4.3% to 5.4% of their five-crystal shots on forbidden layouts against the twin's 31.1%, and coherences of +0.27 to +0.34 where a classical mixture gives 0. And all three fall short of what their own noise models predicted. [fact 3242]” And it states a limit: “One day. Each device's jobs ran on one day; day-to-day variation is not measured. Within the day, the sheets' runs measure run-to-run variation (above) [fact 3243]”.
 
 V. Kept failures
 
-- The claim, in the README, STOCKS.md, ROUND1.md, DETERMINISM.md and the not-yet-dispatched P3 brief: givens.py's Pauli tile ran on Atlas and matched the exact law [fact 3229]. At that entry's date the ledger said: “the shelf's Pauli law has never run on Atlas [fact 3230]” — 2026-09-25 - the P0 verifier: a run credited to the wrong law, gates that could not fail, and what now makes each one fail [fact 3231]. The law ran on Atlas later: see the second row under Verified. Fixed by commit b0e9ed1 [fact 3232].
-- 2026-09-26 - corrections to the P1 entry: two labels copied without their definitions [fact 3233]: The entry copied the label without its definition [fact 3234]. Fixed by commit 283330c [fact 3235].
-- The READMEs frozen into the three IBM bundles say: "To rehearse offline first, add --dry-run". For those bundles that is wrong [fact 3236]. The bundles stay as frozen, since their READMEs are in their manifests' hashes [fact 3237] — 2026-10-05 - the frozen bundles' README advised a dry run the runner refuses; the template is corrected for bundles frozen from now on; the Moth handoff [fact 3238]. The template was corrected by commit 66d17c0 [fact 3239].
+- The claim, in the README, STOCKS.md, ROUND1.md, DETERMINISM.md and the not-yet-dispatched P3 brief: givens.py's Pauli tile ran on Atlas and matched the exact law [fact 3244]. At that entry's date the ledger said: “the shelf's Pauli law has never run on Atlas [fact 3245]” — 2026-09-25 - the P0 verifier: a run credited to the wrong law, gates that could not fail, and what now makes each one fail [fact 3246]. The law ran on Atlas later: see the second row under Verified. Fixed by commit b0e9ed1 [fact 3247].
+- 2026-09-26 - corrections to the P1 entry: two labels copied without their definitions [fact 3248]: The entry copied the label without its definition [fact 3249]. Fixed by commit 283330c [fact 3250].
+- The READMEs frozen into the three IBM bundles say: "To rehearse offline first, add --dry-run". For those bundles that is wrong [fact 3251]. The bundles stay as frozen, since their READMEs are in their manifests' hashes [fact 3252] — 2026-10-05 - the frozen bundles' README advised a dry run the runner refuses; the template is corrected for bundles frozen from now on; the Moth handoff [fact 3253]. The template was corrected by commit 66d17c0 [fact 3254].
 
 VI. Test it
 
-- make verify-quick: ~2 min: lint, docs, vectors, golden, circuits, decode, client, fixer, hardware, pinned, develop, compare, the control and its twin [fact 3240].
-- make verify: every stage [fact 3241]; any stage that cannot run skips BY NAME [fact 3242].
+- make verify-quick: ~2 min: lint, docs, vectors, golden, circuits, decode, client, fixer, hardware, pinned, develop, compare, the control and its twin [fact 3255].
+- make verify: every stage [fact 3256]; any stage that cannot run skips BY NAME [fact 3257].
 
 VII. Prove it wrong
 
 The site-wide rules of engagement are stated once, on the Corrections page.
 
 - Look at the first prints yourself and compare the structure-factor claim against what the eye can actually see in the published images — free.
-- Re-make a table of docs/HARDWARE-RESULTS.md from the committed records, and read whether any cell differs. “Every table below is quantum_film/compare.py's own, made from the records committed under docs/records/2026-10-05/ibm/, and every number in the prose is computed from them [fact 3243]”: python -m quantum_film.compare table --prediction <a prediction> docs/records/2026-10-05/ibm/<device>/run [fact 3244].
-- make verify-quick on a clean clone, and read whether the README's “The negative control, and its twin [fact 3245]” still catch a moved crystal.
+- Re-make a table of docs/HARDWARE-RESULTS.md from the committed records, and read whether any cell differs. “Every table below is quantum_film/compare.py's own, made from the records committed under docs/records/2026-10-05/ibm/, and every number in the prose is computed from them [fact 3258]”: python -m quantum_film.compare table --prediction <a prediction> docs/records/2026-10-05/ibm/<device>/run [fact 3259].
+- make verify-quick on a clean clone, and read whether the README's “The negative control, and its twin [fact 3260]” still catch a moved crystal.
 - Feed the fixer a record with one crystal moved yourself, by hand, and confirm it is refused for its digest and for no other reason.
-- Repeat the same Atlas job and check whether the bytes really differ: “Identical requests to Atlas returned different bytes wherever sampling was involved [fact 3246],” which needs an Atlas account this dossier does not supply.
+- Repeat the same Atlas job and check whether the bytes really differ: “Identical requests to Atlas returned different bytes wherever sampling was involved [fact 3261],” which needs an Atlas account this dossier does not supply.
 
 VIII. Connections
 
-- cft-fp256 underlies Quantum-Film: path = vendor/cft-fp256 [fact 3255]
-- atlas-film underlies Quantum-Film: path = vendor/atlas-film [fact 3256]
-- Quantum-Film underlies QRO-Crate: Its first data are Quantum-Film's runs, on IBM's processors and on Moth's Atlas emulator [fact 3257]
-- StoryDocs documents Quantum-Film: projects/quantum-film [fact 3286]
+- cft-fp256 underlies Quantum-Film: path = vendor/cft-fp256 [fact 3270]
+- atlas-film underlies Quantum-Film: path = vendor/atlas-film [fact 3271]
+- Quantum-Film underlies QRO-Crate: Its first data are Quantum-Film's runs, on IBM's processors and on Moth's Atlas emulator [fact 3272]
+- StoryDocs documents Quantum-Film: projects/quantum-film [fact 3301]
 
 IX. Provenance
 
-Quantum-Film read at 3a73823 [fact 3287].
+Quantum-Film read at 3a73823 [fact 3302].
 
-- README.md [fact 3288]
-- CLAUDE.md [fact 3289]
-- docs/HARDWARE-RESULTS.md [fact 3290]
-- docs/VALIDATION.md [fact 3291]
-- verify/run.sh [fact 3292]
+- README.md [fact 3303]
+- CLAUDE.md [fact 3304]
+- docs/HARDWARE-RESULTS.md [fact 3305]
+- docs/VALIDATION.md [fact 3306]
+- verify/run.sh [fact 3307]
