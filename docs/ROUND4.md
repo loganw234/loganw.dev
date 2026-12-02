@@ -129,8 +129,11 @@ Each is a standing rule, with where it was given.
   `stated()` figure is his statement or is labelled as drafted from his words,
   and the spec's choices are his. They change only at his word, except that a
   stated line a pin has overtaken may be replaced by a figure read from its
-  source, recorded in the ledger (decision 36). Anything that needs new words
-  of his, or drops one of the spec's choices, goes to him.
+  source, recorded in the ledger. Decision 36, in his words: "Where a stated
+  line of yours is overtaken, it may be replaced by a figure read from the
+  source, recorded in the ledger; anything that needs new words of yours, or
+  drops one of your spec's choices (such as a Corrections gap), comes to
+  you."
 - Logan's pronouns are he and his (trap 18). Anyone else is written by name
   unless their pronouns are stated.
 - No published file holds an email address but `logan@loganw.dev` (trap 14),
@@ -236,8 +239,8 @@ On `round4`, from `3c61c2c`. What P0 does:
 - **Method's** Muse count reads muse-softfloat's trailers at its new pin.
   Logan's statement there is unchanged.
 - SPEC's decision 12, "Only three repositories keep a ledger", records what
-  was true on 2026-09-29. More keep one now, and the Record merges every
-  pinned one; the decision's record is not rewritten.
+  was true when it was decided. More keep one now, and the Record merges
+  every pinned one; the decision's record is not rewritten.
 - **SPEC.md:** decisions 57 to 62. Section 1, the spec as given, keeps its
   "three, not a project list"; decision 57 adds the fourth.
 
@@ -336,7 +339,9 @@ held.
   win rate, a size or an accuracy given without the run that measured it, or
   given as current when the record dates it.
 - **Its own control, besides the three:** the door, retyped by a word, is
-  refused by name.
+  refused by name. It lives in the new module's own `controls()`, beside
+  `propose.py`'s check of the Determinism door. P3 also restates any comment
+  in `propose.py` that counts the doors, such as `door_method`'s "fourth".
 
 ### P4: cft-rebound's dossier
 
