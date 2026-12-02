@@ -78,7 +78,7 @@ spec itself is left untouched, so the original stays readable.
 
 ---
 
-## 2. Decisions (Logan, 2026-09-29 to 2026-10-31)
+## 2. Decisions (Logan, 2026-09-29 to 2026-12-02)
 
 Each decision is given in Logan's words where they were brief, and summarised
 where they were longer.
@@ -486,6 +486,73 @@ words the lead wrote for that option; his choice is his word.
     "cheapest first", since no current figure ranks them on one machine."
     (2026-10-31, by 07:39:53, the stamp of the ledger entry that records
     it.)
+
+**Round 4 (2026-12-01).** Logan asked for it in these words: "Its time again
+to update the site, including potentially adding an AI/ML track along with
+the other three". The plan is [ROUND4.md](ROUND4.md). The round's ledger,
+`lead.md`, gives each of his twelve questions whole. His answers came through
+the question tool: the first four by 19:51:59, the next four by 19:54:18 and
+the last four by 19:57:31, the stamps that ledger records. Each answer is the
+option he chose, in the words the lead wrote for that option; his choice is
+his word. He approved the plan at `83b075c` on 2026-12-02, by 03:08:58, in
+round 3's shape (decision 52): "Approve and start (Recommended)": "P0 is
+finished and goes past verifier-P0, then P1 to P5 design, and build after the
+seam commit. The push waits on your word."
+
+57. **A fourth thread, Machine learning.** Which projects it holds:
+    "Learning agents": "ML-AirHockey (a 210-weight network that learns air
+    hockey by neuroevolution, in the browser) and Portal-ML (an evolved
+    reasoning agent in Portal, with a LoRA-tuned 1.2B model)."; and
+    "Undertone": "A small adaptive detector in FPGA fabric on the Alveo U50:
+    seven rounds, its own docs/VALIDATION.md." Its name: "Machine learning
+    (Recommended)": "Plain, as the other three names are. It covers the
+    neuroevolution, the LoRA-tuned planner and the learner in fabric." It has
+    its own account page, its own lane on the map and its own door. Section
+    1's "three, not a project list" stands as the spec was given; this
+    decision adds the fourth.
+58. **Its door:** "A task, a budget, a test": "bring a task, a budget and a
+    test that can fail — and see how small a model learns it, with every run
+    dated."
+59. **The other new projects**, each a Map & Ledger row and a map node:
+    "Determinism additions": "cft-debris (space-debris propagation on cft
+    arithmetic, eight verified rounds) and muse-softfloat-toy (the RP2040 desk
+    toy built on muse-softfloat)."; "edsdk-bridge": "Canon EDSDK bindings with
+    a browser studio and its own docs/VALIDATION.md, in the Film & photography
+    lane after CanonBracketTool."; and "ProbeTab": "Vernier LabPro sensors in
+    a browser tab. It fits no current thread; the nearest is Preservation's
+    door, "dead things"." Where ProbeTab sits: "Preservation lane": "Its door
+    is "dead things". ProbeTab revives a retired interface, beside the
+    Mercenaries2 work." *What the site does:* each row reads its own README at
+    its pin, not the option's words, which were the lead's. At the pins,
+    cft-debris's README names rounds DEBRIS-A to DEBRIS-M, and
+    muse-softfloat-toy's names the RP2350 as its target, proven so far on the
+    RP2040.
+60. **The pins:** "All but the organisation's": "The Preservation thread's
+    three pins wait for a later round; the other five move." cft-fp256,
+    cft-rebound, HonestHarness, muse-softfloat and QRO-Crate move to their
+    mains; mercs2-modkit, mercs2-wad-simulator and notes-on-the-released-game
+    stay at theirs.
+61. **Dossiers:** "None this round": "Rows, nodes and thread pages only."
+    muse-softfloat, whose dossier decision 48 held until the hackathon
+    closed, stays a row.
+62. **Round 3's four choices:** "Settle them now (Recommended)": "The lead
+    asks each one next, and the round carries your answers. cft-fp256's pages
+    are read again anyway." His four answers:
+    - the dossiers' "Prove it wrong" lists: "Keep order, drop the word
+      (Recommended)": "The attack lists keep their order. The opening no
+      longer says "Cheapest first", since nothing on the page measures it, as
+      decision 56 did for Verify."
+    - issue 1's limit, "the gate ran on the desktop, not on the box", on
+      Corrections: "Quote it (Recommended)": "The row's "among its known
+      limits" gains it, read from the entry at cft-fp256's new pin. If a
+      later entry ran the box's gate, the row says that instead."
+    - the Determinism thread's budgets: "Commands only (Recommended)": "The
+      thread names make verify-quick and make verify-gate and leaves the
+      costs to Verify, which says where and when they were measured."
+    - Verify's cardstress item: "Add the source's clause (Recommended)": "The
+      cardstress item quotes cft-fp256's own line on what the stage runs (the
+      driver's suite and the nightly page's test), so it can't be read as the
+      nightly run itself."
 
 ---
 

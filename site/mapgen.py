@@ -50,29 +50,40 @@ WIDE_W = 1100
 STUB0, STUB1 = datetime.date(2025, 11, 1), datetime.date(2025, 11, 9)
 STUB_X0 = 140.0
 MARGIN = datetime.timedelta(days=2)
-LANE_TOP = [30, 178, 306]
-ROWY = {0: [58, 88, 118, 148], 1: [210, 240, 270], 2: [332, 358, 384]}
-AXIS_Y = 418
+# Round 4 added a fourth lane, MACHINE LEARNING (SPEC decision 57), below the other three; the axis moved down
+# with it, and the wide map's height is read from the axis, never typed.
+LANE_TOP = [30, 178, 306, 410]
+ROWY = {0: [58, 88, 118, 148], 1: [210, 240, 270], 2: [332, 358, 384], 3: [436, 462, 488]}
+AXIS_Y = 522
+WIDE_H = AXIS_Y + 22
 KIND = dict(DATA["kinds"])
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 
 # The narrow (phone) layout: time down a vertical axis at NARROW_AXIS_X, the
-# three lanes as columns at COL_X. A node's column is nudged sideways by its
+# lanes as columns at COL_X, four since round 4. A node's column is nudged sideways by its
 # row (layout only, same field the wide layout uses), so nodes born close
-# together in one lane do not print on top of each other; its label sits
-# centred below the marker, never to a side, so a long name cannot run past
-# the viewBox and force a sideways scroll on a phone.
+# together in one lane do not print on top of each other; its label takes the
+# first free place around its marker (svg_narrow says which), never past the
+# viewBox, so a long name cannot force a sideways scroll on a phone.
+# NARROW_Y1 was 900 until round 4, which added a fourth column and a month of
+# births; 1100 gives each label room beside its own marker.
 NARROW_VB_W = 380
 NARROW_STUB_Y0 = 76.0
-NARROW_Y0, NARROW_Y1 = 232.0, 900.0
+NARROW_Y0, NARROW_Y1 = 232.0, 1100.0
 NARROW_AXIS_X = 24.0
-COL_X = [75.0, 190.0, 305.0]
+COL_X = [66.0, 152.0, 238.0, 324.0]
 ROW_DX = 14.0
 # Widths, to keep the phone map's text inside its viewBox and off its month
 # ticks: JetBrains Mono advances every character 0.6 em, and
 # site/styles/map.css sets the phone map's names at 11px and its notes and
 # ticks at 9.5px. An estimate from the font, not a measurement of a browser.
 NARROW_NAME_W, NARROW_SMALL_W = 6.6, 5.7
+# Heights: how far a line's box reaches above its baseline, and below it, at
+# 11px and at 9.5px. Measured in a browser (getBBox, the phone map at 375 px
+# wide, round 4), which also gave the widths above to the hundredth. Round 3
+# used 10.6 and 3.8 at 11px, a box half a unit lower than a browser draws,
+# and 9.2 and 3.3 at 9.5px, whose top a browser draws 0.77 higher.
+NARROW_NAME_UP, NARROW_SMALL_UP, NARROW_DOWN = 11.08, 9.97, 3.32
 
 
 class Axis:
@@ -225,7 +236,17 @@ def build():
         label = n.get("label", "right")
         if label not in ("right", "left"):
             raise Refusal("the map's node %s has label %r; a wide-map label sits right or left of its marker" % (name, label))
-        nodes[name] = dict(name=name, lane=n["lane"], row=n["row"], born=b,
+        # The phone map nudges a node sideways in its column by its row,
+        # unless relations.json gives it a "narrow_row" of its own: layout
+        # only. Round 4's ParcelRound, born days apart from cft-rebound,
+        # HonestFramework and binary-sites, had no place on the phone map for
+        # a label that read as its own at its wide-map row, which that map's
+        # labels need; on the phone it and binary-sites swap rows.
+        narrow_row = n.get("narrow_row", n["row"])
+        if narrow_row not in range(len(ROWY[n["lane"]])):
+            raise Refusal("the map's node %s has narrow_row %r; its lane has rows 0 to %d"
+                          % (name, narrow_row, len(ROWY[n["lane"]]) - 1))
+        nodes[name] = dict(name=name, lane=n["lane"], row=n["row"], narrow_row=narrow_row, born=b,
                            vis=facts.api_visibility([name]), trunk=n.get("trunk", False), note=note, label=label)
     edges = all_edges()
     for e in edges:
@@ -303,7 +324,7 @@ def _select(M, omit):
 
 
 def svg_wide(M, omit=None, dim_lane=None):
-    """The wide map, WIDE_W x 440, time left to right. -> (svg, {node names
+    """The wide map, WIDE_W x WIDE_H, time left to right. -> (svg, {node names
     drawn}, {(tail, head, kind) drawn}): the same two kinds of set
     svg_narrow returns, so block() can hold them equal. dim_lane (a thread
     page's slice): every node outside that lane, and every edge that neither
@@ -315,11 +336,14 @@ def svg_wide(M, omit=None, dim_lane=None):
     whose left is not. Round 3's snapshot ran the axis to 2026-11-02, and at
     that scale three labels ran into a neighbour (cft-rebound into
     nextpnr-xilinx, HonestFramework over HonestHarness's marker, atlas-optical
-    into StoryDocs). No gate reads where text lands; that is a stated limit."""
+    into StoryDocs). Round 4's ran it to 2026-12-01, and two more did
+    (atlas-engine into ParcelRound, cft-fp256 over binary-sites' marker). No
+    gate reads where text lands; that is a stated limit."""
     nodes, edges = _select(M, omit)
     ax = Axis([n["born"].text for n in nodes.values()] + [M["now"].text] + [f["last"] for f in M["families"]])
     pos = {name: (ax.x(n["born"].text, name), ROWY[n["lane"]][n["row"]]) for name, n in nodes.items()}
-    o = ['<svg viewBox="0 0 %d 440" role="img" aria-labelledby="map-t-wide" xmlns="http://www.w3.org/2000/svg">' % WIDE_W,
+    o = ['<svg viewBox="0 0 %d %d" role="img" aria-labelledby="map-t-wide" xmlns="http://www.w3.org/2000/svg">'
+         % (WIDE_W, WIDE_H),
          '<title id="map-t-wide">Where each project came from: born dates across, threads down, typed relations '
          'between them</title>', _defs()]
     for label, top in zip(DATA["lanes"], LANE_TOP):
@@ -359,12 +383,11 @@ def svg_wide(M, omit=None, dim_lane=None):
 
 
 def svg_narrow(M, omit=None, dim_lane=None):
-    """The phone map: time down a vertical axis, the three lanes as columns.
-    Every label sits centred under its marker, so a long name spreads to
-    either side rather than running past the viewBox - the one thing that
-    would force a sideways scroll on a phone - and where a side has too
-    little room, the label moves sideways just far enough to fit. -> the
-    same (svg, node names, edge triples) shape as svg_wide."""
+    """The phone map: time down a vertical axis, the lanes as columns.
+    Every label sits next to its own marker where it can (below, beside or
+    above it; the comment on placing them says how), and never runs past the
+    viewBox - the one thing that would force a sideways scroll on a phone.
+    -> the same (svg, node names, edge triples) shape as svg_wide."""
     nodes, edges = _select(M, omit)
     ax = Axis([n["born"].text for n in nodes.values()] + [M["now"].text] + [f["last"] for f in M["families"]],
              x0=NARROW_Y0, x1=NARROW_Y1, stub_x0=NARROW_STUB_Y0)
@@ -373,33 +396,42 @@ def svg_narrow(M, omit=None, dim_lane=None):
         n = len(ROWY[lane])
         return COL_X[lane] + (row - (n - 1) / 2.0) * ROW_DX
 
-    pos = {name: (jitter(n["lane"], n["row"]), ax.x(n["born"].text, name)) for name, n in nodes.items()}
+    pos = {name: (jitter(n["lane"], n["narrow_row"]), ax.x(n["born"].text, name)) for name, n in nodes.items()}
     height = ax.x(ax.main1.isoformat(), "the bottom margin") + 40
     o = ['<svg viewBox="0 0 %d %.0f" role="img" aria-labelledby="map-t-narrow" xmlns="http://www.w3.org/2000/svg">'
         % (NARROW_VB_W, height),
         '<title id="map-t-narrow">Where each project came from, phone layout: born dates down the page, threads '
         'as columns, typed relations between them</title>', _defs()]
     for label, cx in zip(DATA["lanes"], COL_X):
-        # A lane name too wide for its column (FILM & PHOTOGRAPHY) breaks at
-        # its " & ", onto a second line; a narrower name (DETERMINISM,
-        # PRESERVATION) stays on one.
+        # A lane name too wide for its column breaks onto a second line: at
+        # its " & " (FILM & PHOTOGRAPHY), or else at its last space (MACHINE
+        # LEARNING); a narrower name (DETERMINISM, PRESERVATION) stays on one.
         if " & " in label:
             first, second = label.split(" & ", 1)
-            o.append('<text class="lane" x="%.1f" y="10" text-anchor="middle">%s &amp;</text>'
+            first = first + " &"
+        elif " " in label:
+            first, second = label.rsplit(" ", 1)
+        else:
+            first, second = label, None
+        if second is not None:
+            o.append('<text class="lane" x="%.1f" y="10" text-anchor="middle">%s</text>'
                      '<text class="lane" x="%.1f" y="19" text-anchor="middle">%s</text>'
                      % (cx, esc(first), cx, esc(second)))
         else:
             o.append('<text class="lane" x="%.1f" y="14" text-anchor="middle">%s</text>' % (cx, esc(label)))
-    for cx in ((COL_X[0] + COL_X[1]) / 2, (COL_X[1] + COL_X[2]) / 2):
+    for left, right in zip(COL_X, COL_X[1:]):
+        cx = (left + right) / 2
         o.append('<line class="sep" x1="%.1f" x2="%.1f" y1="22" y2="%.1f"/>' % (cx, cx, height - 8))
     now = M["now"]
     yn = ax.x(now.text, "the snapshot")
     o.append('<line class="now" x1="8" x2="%d" y1="%.1f" y2="%.1f"/>' % (NARROW_VB_W - 8, yn, yn))
     # At the line's right end: its left end sits in the Determinism column,
     # where a node born days before the snapshot labels itself (round 3's
-    # muse-softfloat printed over it there).
+    # muse-softfloat printed over it there). And under the line: above it,
+    # the Machine learning column's newest nodes label themselves (round 4's
+    # ML-AirHockey and Portal-ML, born days before the snapshot).
     o.append('<text class="tick" x="%d" y="%.1f" text-anchor="end">snapshot %s</text>'
-             % (NARROW_VB_W - 8, yn - 4, mark(now)))
+             % (NARROW_VB_W - 8, yn + 12, mark(now)))
     ys1 = ax.x(STUB1.isoformat(), "axis")
     o.append('<path class="axis" d="M%.1f %.1fV%.1f M%.1f %.1fV%.1f"/>'
              % (NARROW_AXIS_X, NARROW_STUB_Y0 - 4, ys1 + 3, NARROW_AXIS_X, NARROW_Y0 - 8, height - 12))
@@ -409,8 +441,10 @@ def svg_narrow(M, omit=None, dim_lane=None):
         y = ax.x(d.isoformat(), "a tick")
         o.append('<path class="axis" d="M%.1f %.1fh5"/><text class="tick" x="%.1f" y="%.1f">%s</text>'
                  % (NARROW_AXIS_X, y, NARROW_AXIS_X + 8, y + 3.5, label))
-        # its box as a browser draws 9.5px of the font: 9.2 above the baseline, 3.3 below
-        ticks.append((NARROW_AXIS_X + 8, NARROW_AXIS_X + 8 + len(label) * NARROW_SMALL_W, y + 3.5 - 9.2, y + 3.5 + 3.3))
+        # its box as a browser draws 9.5px of the font
+        ticks.append((NARROW_AXIS_X + 8, NARROW_AXIS_X + 8 + len(label) * NARROW_SMALL_W,
+                      y + 3.5 - NARROW_SMALL_UP, y + 3.5 + NARROW_DOWN))
+    family_boxes = []
     for f in M["families"]:
         y0, y1 = ax.x(f["first"], f["label"]), ax.x(f["last"], f["label"])
         cx = COL_X[f["lane"]]
@@ -421,63 +455,145 @@ def svg_narrow(M, omit=None, dim_lane=None):
         o.append('<text x="%.1f" y="%.1f" text-anchor="middle">%s %s</text>'
                  '<text class="note" x="%.1f" y="%.1f" text-anchor="middle">created %s</text>'
                  % (cx, y1 + 20, mark(f["v"]), esc(f["label"]), cx, y1 + 32, mark(f["span"])))
+        # Its two lines' box, which the node labels below keep off (round 4:
+        # at four columns, atlas-darkroom's name printed over it).
+        half = max(len("%s %s" % (f["v"].text, f["label"])) * NARROW_NAME_W,
+                   len("created %s" % f["span"].text) * NARROW_SMALL_W) / 2
+        family_boxes.append((cx - half, cx + half, y1 + 20 - NARROW_NAME_UP, y1 + 32 + NARROW_DOWN))
     for e in edges:
         e_dim = dim_lane is not None and dim_lane not in (nodes[e["tail"]]["lane"], nodes[e["head"]]["lane"])
         o.append(_edge_svg(e, pos, dim=e_dim))
-    # A label sits below its marker at y+16, but two markers in one lane born
-    # close together would print one label over the other (row alone does not
-    # decide this: a later date can carry an earlier row, and the two can
-    # cancel out). So each lane's labels are walked earliest-born first, and
-    # any label that would start less than MIN_LABEL_GAP below the previous
-    # one's own bottom (its name, and, stacked under that, any private or
-    # note line - each its own line here, never appended to the name, since
-    # that could run a long note past the viewBox) is pushed down until it
-    # doesn't: a name never prints on top of another, whatever the two dates
-    # and rows are, and a long note never widens a centred line past it.
+    # Where each label goes. Until round 4 every name sat centred under its
+    # marker and was pushed down past whatever it covered. At four columns,
+    # with the Determinism thread's autumn of 2026 a dozen births deep, that
+    # put names up to 181 below their own markers, under other nodes'. Now a
+    # label takes one of eight places next to its marker, in this order of
+    # preference: centred under it; right of it, on its line; centred above
+    # it; left of it; then under or above it, hanging right or left from its
+    # corner. A place fits when it is inside the viewBox, so no name forces a
+    # sideways scroll on a phone; off every other node's marker, every label
+    # already placed, the month ticks (round 3's muse-softfloat, born days
+    # before November's), the families' two lines and the snapshot's label;
+    # and nearer its own marker than any other (fits() says how near). The
+    # label with the fewest places that fit goes next, the earliest born
+    # among equals, and takes its first, so a label with few places is not
+    # left with none by one that had many. A label none of the eight fits
+    # moves away from its marker until one does (nearest()). A
+    # private or note line sits under its name, its own line, never appended
+    # to it, so a long note never widens the name's line. No gate reads where
+    # text lands: the lead checks it in the browser at phone width, a stated
+    # limit.
     LINE_H = 12.0
-    MIN_LABEL_GAP = 15.0
     lines_of = {name: _node_svg(n)[1] for name, n in nodes.items()}
-    # A centred label wider than the room on one side of its marker is moved
-    # sideways until it fits the viewBox (round 3's softfloat-bootstrap, at the
-    # Determinism column's left, ran past its edge), and never further.
-    half_of, label_x = {}, {}
-    for name in nodes:
-        widths = [len(name) * NARROW_NAME_W] + [len(html.unescape(re.sub(r"<[^>]+>", "", ln))) * NARROW_SMALL_W
-                                                for ln in lines_of[name]]
-        half_of[name] = max(widths) / 2
-        label_x[name] = min(max(pos[name][0], half_of[name] + 4), NARROW_VB_W - half_of[name] - 4)
-    by_lane = {}
-    for name, n in nodes.items():
-        by_lane.setdefault(n["lane"], []).append((pos[name][1], name))
-    label_y = {}
-    for items in by_lane.values():
-        bottom = None
-        for my, name in sorted(items):
-            ly = my + 16
-            if bottom is not None and ly < bottom + MIN_LABEL_GAP:
-                ly = bottom + MIN_LABEL_GAP
-            # Nor on a month tick: pushed down past any tick label its own
-            # lines would cover (round 3's muse-softfloat, born days before
-            # November's), with 2 of room. A name's box, as a browser draws
-            # 11px of the font, is 10.6 above its baseline and 3.8 below.
-            x0, x1 = label_x[name] - half_of[name], label_x[name] + half_of[name]
-            moved = True
-            while moved:
-                moved = False
-                for tx0, tx1, top, bot in ticks:
-                    if x0 < tx1 and tx0 < x1 and ly - 10.6 < bot + 2 and top - 2 < ly + len(lines_of[name]) * LINE_H + 3.8:
-                        ly, moved = bot + 2 + 10.6, True
-            label_y[name] = ly
-            bottom = ly + len(lines_of[name]) * LINE_H
+    width_of = {name: max([len(name) * NARROW_NAME_W] + [len(html.unescape(re.sub(r"<[^>]+>", "", ln))) * NARROW_SMALL_W
+                                                         for ln in lines_of[name]])
+                for name in nodes}
+    snapshot_w = len("snapshot " + now.text) * NARROW_SMALL_W
+    # What a label keeps off, each (x0, x1, top, bottom, room to either side):
+    # text keeps 6 to either side, so two labels never read as one line
+    # (round 4's binary-sites' "private" ran on from ParcelRound's name); a
+    # marker, none.
+    fixed = [t + (6,) for t in ticks + family_boxes] + [
+        (NARROW_VB_W - 8 - snapshot_w, NARROW_VB_W - 8, yn + 12 - NARROW_SMALL_UP, yn + 12 + NARROW_DOWN, 6)]
+    markers = {m: (pos[m][0] - 3.5, pos[m][0] + 3.5, pos[m][1] - 3.5, pos[m][1] + 3.5, 0) for m in nodes}
+
+    def box(name, anchor, lx, ly):
+        # A name's box as a browser draws 11px of the font, and LINE_H more
+        # for each 9.5px line under it.
+        w = width_of[name]
+        x0 = {"middle": lx - w / 2, "start": lx, "end": lx - w}[anchor]
+        return (x0, x0 + w, ly - NARROW_NAME_UP, ly + len(lines_of[name]) * LINE_H + NARROW_DOWN)
+
+    def covers(b, others):
+        # With 2 of room above and below, and each one's own to either side.
+        x0, x1, top, bot = b[:4]
+        return [o for o in others if x0 < o[1] + o[4] and o[0] - o[4] < x1 and top < o[3] + 2 and o[2] - 2 < bot]
+
+    def spots(name):
+        # The eight places, each (text-anchor, x, baseline, side): side 1
+        # under the marker, 0 beside it, -1 above it. Centred, a label wider
+        # than the room on one side of its marker moves sideways until it
+        # fits the viewBox (round 3's softfloat-bootstrap, at the Determinism
+        # column's left, ran past its edge), and never further.
+        x, y = pos[name]
+        cx = min(max(x, width_of[name] / 2 + 4), NARROW_VB_W - width_of[name] / 2 - 4)
+        above = y - 9.5 - len(lines_of[name]) * LINE_H
+        return [("middle", cx, y + 16, 1), ("start", x + 9, y + 4.5, 0), ("middle", cx, above, -1),
+                ("end", x - 9, y + 4.5, 0), ("start", x - 3.5, y + 16, 1), ("end", x + 3.5, y + 16, 1),
+                ("start", x - 3.5, above, -1), ("end", x + 3.5, above, -1)]
+
+    still = {name: fixed + [b for m, b in markers.items() if m != name] for name in nodes}
+
+    def gap(b, x, y):
+        return math.hypot(max(b[0] - x, 0, x - b[1]), max(b[2] - y, 0, y - b[3]))
+
+    def point(name, s):
+        # Where a label meets its marker: the middle of a centred label's
+        # edge toward it, at the marker's own x where it hangs from a corner,
+        # or the near end of its line where it sits beside it.
+        anchor, lx, ly, side = s
+        x0, x1, top, bot = box(name, anchor, lx, ly)
+        if side == 0:
+            return (x0 if anchor == "start" else x1), ly - 3.5
+        return {"middle": lx, "start": x0 + 3.5, "end": x1 - 3.5}[anchor], (top if side == 1 else bot)
+
+    def fits(name, s, others, strict=True):
+        # Free, and read as its own marker's. Strictly: no other marker's
+        # centre is nearer the label than its own marker's (round 4's
+        # ParcelRound, moved out of a knot of four Determinism markers born
+        # days apart, printed under binary-sites' marker, nearer it than its
+        # own); two markers born the same day, side by side, are as near a
+        # label that spans both (Portal-ML's, under ML-AirHockey's marker and
+        # its own), and that holds. Else, for a label no strict place fits: no
+        # other marker's centre is as near the point where it meets its own.
+        b = box(name, *s[:3])
+        if not (4 <= b[0] and b[1] <= NARROW_VB_W - 4) or covers(b, others):
+            return False
+        if strict:
+            d = gap(b, *pos[name])
+            return all(gap(b, *pos[m]) >= d for m in nodes if m != name)
+        px, py = point(name, s)
+        d = math.hypot(px - pos[name][0], py - pos[name][1])
+        return all(math.hypot(px - pos[m][0], py - pos[m][1]) > d for m in nodes if m != name)
+
+    def nearest(name):
+        # A label with no free place of the eight moves away from its marker,
+        # 2 at a time, the eight tried in turn at each distance: under it or
+        # above it, further down or up; beside it, down, then up. It takes
+        # the first that fits strictly, or else the first that fits at all;
+        # past 120 it is pushed down past what it covers. At round 4's
+        # snapshot one label moves, cft-rebound's, 6 above its place.
+        for strict in (True, False):
+            for step in range(0, 122, 2):
+                for anchor, lx, ly, side in spots(name):
+                    for d in ((side,) if side else (1, -1)):
+                        if fits(name, (anchor, lx, ly + d * step, side), placed + still[name], strict):
+                            return anchor, lx, ly + d * step, side
+        anchor, lx, ly, side = spots(name)[0]
+        hit = covers(box(name, anchor, lx, ly), placed + still[name])
+        while hit:
+            ly = max(o[3] for o in hit) + 2 + NARROW_NAME_UP
+            hit = covers(box(name, anchor, lx, ly), placed + still[name])
+        return anchor, lx, ly, side
+
+    clear = {name: [s for s in spots(name) if fits(name, s, still[name])] for name in nodes}
+    place, placed, todo = {}, [], set(nodes)
+    while todo:
+        free = {m: [s for s in clear[m] if not covers(box(m, *s[:3]), placed)] for m in todo}
+        name = min(todo, key=lambda m: (len(free[m]), pos[m][1], pos[m][0], m))
+        place[name] = free[name][0] if free[name] else nearest(name)
+        placed.append(box(name, *place[name][:3]) + (6,))
+        todo.remove(name)
     for name, n in nodes.items():
         x, y = pos[name]
         cls, lines = _node_svg(n)
         if dim_lane is not None and n["lane"] != dim_lane:
             cls += " dim"
-        ly, lx = label_y[name], label_x[name]
-        texts = ['<text x="%.1f" y="%.1f" text-anchor="middle">%s</text>' % (lx, ly, esc(name))]
+        anchor, lx, ly = place[name][:3]
+        texts = ['<text x="%.1f" y="%.1f" text-anchor="%s">%s</text>' % (lx, ly, anchor, esc(name))]
         for i, line in enumerate(lines, 1):
-            texts.append('<text class="note" x="%.1f" y="%.1f" text-anchor="middle">%s</text>' % (lx, ly + i * LINE_H, line))
+            texts.append('<text class="note" x="%.1f" y="%.1f" text-anchor="%s">%s</text>'
+                         % (lx, ly + i * LINE_H, anchor, line))
         o.append('<g class="%s"><rect x="%.1f" y="%.1f" width="7" height="7"/>%s</g>'
                  % (cls, x - 3.5, y - 3.5, "".join(texts)))
     o.append("</svg>")

@@ -76,13 +76,13 @@ def account():
         ".” muse-softfloat is “",
         P("muse-softfloat", "README.md",
           r"^(An IEEE 754 softfloat library for the RP2040 — binary16, binary32 and binary64 —\s+built with Meta's "
-          r"Muse models under two working methods,\s+\[HonestFramework\]\([^)]*\) and ParcelRound)"),
+          r"Muse models under two working methods,\s+\[HonestFramework\]\([^)]*\) and \[ParcelRound\]\([^)]*\))"),
         ",” and its README adds “",
         P("muse-softfloat", "README.md",
-          r"\((the owner's methods, carried in the hackathon bootstrap kit, not in this\s+repository)\)"),
+          r"\((the owner's methods, carried in the \[hackathon bootstrap kit\]\([^)]*\), not in this\s+repository)\)"),
         ".” Its README names the workload that proves it in public: “",
         P("muse-softfloat", "README.md",
-          r"The workload that proves it in public: \*\*(REBOUND's IAS15 integrator running on a\s+Raspberry Pi Pico "
+          r"The workload that proves it in public: \*\*(\[REBOUND\]\([^)]*\)'s IAS15 integrator running on a\s+Raspberry Pi Pico "
           r"through this library, bit-identical to the unmodified desktop\s+run)\*\*"),
         ".”"]))
     paras.append(render([

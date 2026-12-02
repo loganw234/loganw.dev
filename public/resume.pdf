@@ -74,7 +74,7 @@ BT /F1 10 Tf 1 0 0 1 66.00 166.00 Tm (The card replayed the conformance sets on 
 BT /F1 10 Tf 1 0 0 1 66.00 153.00 Tm (at each point of the 2026-09-23/24 clock sweep from 145 to 170 MHz. A binary256 soak on the card ran 541) Tj ET
 BT /F1 10 Tf 1 0 0 1 66.00 140.00 Tm (passes in 70 minutes, each a resident run of a million elements at fma, add and mul, with 0 failures.) Tj ET
 BT /F1 10 Tf 1 0 0 1 56.00 166.00 Tm (\225) Tj ET
-BT /F1 10 Tf 1 0 0 1 66.00 125.00 Tm (A 61-hour stress run of the card with no failure; nightly sweeps to 2026-10-29: 10 nights, 20,759,013,456,650) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 125.00 Tm (A 61-hour stress run of the card with no failure; nightly sweeps to 2026-11-30: 32 nights, 99,753,655,317,762) Tj ET
 BT /F1 10 Tf 1 0 0 1 66.00 112.00 Tm (cases, 0 disagreements, where the sweep's case totals add items whose tools count different things.) Tj ET
 BT /F1 10 Tf 1 0 0 1 56.00 125.00 Tm (\225) Tj ET
 BT /F1 10 Tf 1 0 0 1 66.00 97.00 Tm (cft-rebound is REBOUND's IAS15 integrator with its arithmetic routed through libcft. At binary64 it is) Tj ET
@@ -100,13 +100,13 @@ endobj
 << /Type /Annot /Subtype /Link /Rect [143.53 335.02 258.27 344.38] /Border [0 0 0] /A << /S /URI /URI (https://github.com/loganw234/ParcelRound/blob/f42242ecc1707a3d36c52e4b2a3b580ee2783e5b/METHOD.md) >> >>
 endobj
 11 0 obj
-<< /Type /Annot /Subtype /Link /Rect [263.27 335.02 444.57 344.38] /Border [0 0 0] /A << /S /URI /URI (https://github.com/loganw234/HonestHarness/blob/b69ed7613bdb655fb4b42acd1517b0b30631af7a/Rounds/HonestHarness-R1/CASE-STUDY.md) >> >>
+<< /Type /Annot /Subtype /Link /Rect [263.27 335.02 444.57 344.38] /Border [0 0 0] /A << /S /URI /URI (https://github.com/loganw234/HonestHarness/blob/e20f7eea1b94c581c10f5d280edfc49a77ca885c/Rounds/HonestHarness-R1/CASE-STUDY.md) >> >>
 endobj
 12 0 obj
-<< /Type /Annot /Subtype /Link /Rect [143.53 67.02 224.07 76.38] /Border [0 0 0] /A << /S /URI /URI (https://github.com/loganw234/cft-fp256/blob/19de866c3bf9519672fe847771f4784571835c30/docs/VALIDATION.md) >> >>
+<< /Type /Annot /Subtype /Link /Rect [143.53 67.02 224.07 76.38] /Border [0 0 0] /A << /S /URI /URI (https://github.com/loganw234/cft-fp256/blob/be0653be9cbfe76d874d1ec6eb34fed7323c2b38/docs/VALIDATION.md) >> >>
 endobj
 13 0 obj
-<< /Type /Annot /Subtype /Link /Rect [229.07 67.02 330.62 76.38] /Border [0 0 0] /A << /S /URI /URI (https://github.com/loganw234/cft-fp256/blob/19de866c3bf9519672fe847771f4784571835c30/CONFORMANCE.md) >> >>
+<< /Type /Annot /Subtype /Link /Rect [229.07 67.02 330.62 76.38] /Border [0 0 0] /A << /S /URI /URI (https://github.com/loganw234/cft-fp256/blob/be0653be9cbfe76d874d1ec6eb34fed7323c2b38/CONFORMANCE.md) >> >>
 endobj
 14 0 obj
 << /Type /Annot /Subtype /Link /Rect [353.14 67.02 427.16 76.38] /Border [0 0 0] /A << /S /URI /URI (https://loganw234.github.io/cft-fp256/) >> >>

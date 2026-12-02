@@ -25,6 +25,8 @@ as resume.pdf, which printout.py writes from the page's text twin,
 resume.txt, and from nothing else.
 """
 import dataclasses
+import json
+import re
 
 import facts
 import printout
@@ -98,6 +100,34 @@ def first_month(name):
     y, m, _ = b.raw.split("-")
     return V("%s %s" % (MONTHS[int(m) - 1], y), dataclasses.replace(b.src, detail=b.src.detail + "; its month"),
              raw=b.raw, num=True)
+
+
+@fact
+def nightly_totals(name, path="site/nightly.json"):
+    """The nightly campaign's totals, summed to its newest night, as the data
+    file at the pin gives them: its `totals` object's nights, cases and
+    disagreements, the cases with thousands separators, cited at that object's
+    line. The date beside them is the same file's newest night, so the two
+    cannot come from different nights. Round 4 found the ledger's last
+    "Totals:" line at night 10 while the file had reached night 32."""
+    p = facts.pin(name)
+    text = p.show(path)
+    totals = json.loads(text).get("totals")
+    if not isinstance(totals, dict):
+        raise facts.Refusal("%s %s %s: no totals object" % (name, p.short, path))
+    vals = []
+    for k in ("nights", "cases", "disagreements"):
+        v = totals.get(k)
+        if isinstance(v, bool) or not isinstance(v, int):
+            raise facts.Refusal("%s %s %s: totals.%s is %r, not a count" % (name, p.short, path, k, v))
+        vals.append(v)
+    m = re.search(r'^ "totals": \{$', text, re.M)
+    if m is None:
+        raise facts.Refusal("%s %s %s: the totals object is not written on a line of its own" % (name, p.short, path))
+    line = text.count("\n", 0, m.start()) + 1
+    shown = "%d nights, %s cases, %d disagreements" % (vals[0], "{:,}".format(vals[1]), vals[2])
+    return V(shown, p.src("file", "%s:%d" % (path, line), "totals: nights, cases and disagreements", path, line),
+             raw=shown, num=True)
 
 
 def q(v):
@@ -211,16 +241,18 @@ def cft_block():
         # the printout's first page (it had 29 pt to spare before this item,
         # and has 1 with it: any growth here moves it to page 2). The run is the
         # README's own sentence on it. The totals are the campaign's, summed to
-        # its newest night: the last of the ledger's "Totals:" lines, dated by
-        # the newest night that site/nightly.json gives (Logan, the same day:
-        # "Date them"); and their units are the tools' own, as the ledger's
-        # entry on the long run says, so that sentence goes beside them.
+        # its newest night, read with the date from the one data file,
+        # site/nightly.json (Logan, the same day: "Date them"). Round 4: the
+        # ledger's last "Totals:" line stopped at night 10, so the date and the
+        # totals came from different nights. Their units are the tools' own, as
+        # the ledger's entry on the long run says, so that sentence goes beside
+        # them.
         ["A ", q(P(r"a (\d+-hour stress run of the card with\s+no failure)")),
          "; nightly sweeps to ",
          q(prose("cft-fp256", "site/nightly.json", r'^ "newest": \{"night": \d+, "date": "(\d{4}-\d{2}-\d{2})"',
                  num=True)),
          ": ",
-         q(V_(r"Totals: (\d+ nights, [\d,]+ cases, \d+ disagreements)", last=True)),
+         q(nightly_totals("cft-fp256")),
          ", where the ",
          q(V_(r"\*\*The units differ by item\.\*\* The (sweep's case totals add items whose tools count different "
               r"things) \(above\)")),

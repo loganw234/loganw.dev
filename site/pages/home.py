@@ -85,15 +85,19 @@ def newest_date(name, path):
 def newest_subject(name, path):
     """The newest entry's heading, from after its date to its first colon; or,
     in a heading written `YYYY-MM-DD: subject` with no colon after it, as
-    softfloat-bootstrap's are, everything after its date. A stated limit: the
-    cut is at the first colon even inside brackets, which no heading at the
-    pin has (verifier-P0)."""
+    softfloat-bootstrap's are, everything after its date; or, in one written
+    `YYYY-MM-DD — subject`, as edsdk-bridge's are, everything after the dash.
+    A stated limit: the cut is at the first colon even inside brackets, which
+    no heading at the pin has (verifier-P0)."""
     e = _newest(name, path)
     m = re.match(r"\d{4}-\d{2}-\d{2} - ([^:]+):", e["title"])
     how = "the newest entry's heading, to its first colon"
     if not m:
         m = re.match(r"\d{4}-\d{2}-\d{2}: ([^:]+)$", e["title"])
         how = "the newest entry's heading, after its date"
+    if not m:
+        m = re.match(r"\d{4}-\d{2}-\d{2} — ([^:]+)$", e["title"])
+        how = "the newest entry's heading, after its date and dash"
     if not m:
         raise facts.Refusal("%s %s:%d: the newest heading has no subject before a colon: %r"
                             % (name, path, e["line"], e["title"][:70]))
@@ -193,10 +197,30 @@ def rows():
                    [C("bash " + facts.exists("muse-softfloat", "tools/run.sh").text + " smoke"),
                     "; its record, which the Record does not merge, is ",
                     L(facts.pin("muse-softfloat").href("docs/RECORD.md"), facts.exists("muse-softfloat", "docs/RECORD.md"))]))
+    # Round 4 (SPEC decision 59): two new projects in this lane, each in its own README's words at its pin.
+    out.append(row(T, "cft-debris",
+                   [P("cft-debris", "README.md", r"^(Space-debris tracking and simulation), held to the methods of")],
+                   [P("cft-debris", "README.md", r"since round DEBRIS-E, (the first build: M1, a CPU reference "
+                                                 r"propagator), in `src/`", num=True)],
+                   [C("bash " + facts.exists("cft-debris", "tests/build.sh").text + " <cft-fp256>/host <build dir>")]))
+    out.append(row(T, "muse-softfloat-toy",
+                   [P("muse-softfloat-toy", "README.md",
+                      r"^(A deterministic desk toy: a gallery of exact simulations \(orbits,\s+chaos, precision "
+                      r"demos\))")],
+                   [P("muse-softfloat-toy", "README.md",
+                      r"^(Thirteen cartridges so far, each proven host == board == browser)\.")],
+                   [C("bash " + facts.exists("muse-softfloat-toy", "tools/run.sh").text + " check")]))
     T = "Film & photography"
     for name in ("CanonBracketTool", "Microscope-Stacker"):
         out.append(row(T, name, [facts.api_description(name)], [S("a beginning project, from before the method")],
                        [L(facts.repo_meta(name)["url"], "repository")]))
+    # Round 4 (SPEC decision 59): after CanonBracketTool's line, in its own README's and ledger's words.
+    out.append(row(T, "edsdk-bridge",
+                   [P("edsdk-bridge", "README.md", r"^(Unofficial, cross-platform Python bindings), "), " for ",
+                    P("edsdk-bridge", "README.md", r" for (Canon's EOS Digital SDK) \(EDSDK")],
+                   ["its newest ledger entry, of ", newest_date("edsdk-bridge", "docs/VALIDATION.md"),
+                    ", is “", newest_subject("edsdk-bridge", "docs/VALIDATION.md"), "”"],
+                   [C("python " + facts.exists("edsdk-bridge", "tools/check.py").text)]))
     out.append(row(T, "atlas-darkroom",
                    [P("atlas-darkroom", "README.md",
                       r"^(A print engine for the \[Atlas of Mathematical Forms\]\(https://github\.com/loganw234/PrettyCloud\))")],
@@ -234,6 +258,42 @@ def rows():
                    ["one of ", facts.family("(mercs2-|merc2-|wad-simulator)", ["Merc2-Mods-Exp"]),
                     " public mercs2 repositories on Logan's own account besides Merc2-Mods-Exp"],
                    [L(facts.repo_meta("mercs2-lua-essentials")["url"], "repository")]))
+    # Round 4 (SPEC decision 59): ProbeTab in this lane, beside the Mercenaries2 work, in its own words.
+    out.append(row(T, "ProbeTab",
+                   [P("ProbeTab", "README.md", r"^(Classroom sensors in a browser tab)\.")],
+                   ["status, ", P("ProbeTab", "README.md", r"^\*\*Status, (\d{4}-\d{2}-\d{2}):", num=True), ": ",
+                    P("ProbeTab", "README.md", r"^\*\*Status, \d{4}-\d{2}-\d{2}: (Phase 0, the first contact with a "
+                                               r"LabPro, is under way)\.\*\*", num=True)],
+                   [C("python " + facts.exists("ProbeTab", "tools/check.py").text)]))
+    # Round 4 (SPEC decision 57): the fourth thread, Machine learning, each in its own words at its pin.
+    T = "Machine learning"
+    out.append(row(T, "ML-AirHockey",
+                   [P("ML-AirHockey", "README.md",
+                      r"^(A small neural network that learns to play air hockey by neuroevolution),")],
+                   [P("ML-AirHockey", "README.md", r"^\*\*(Phase 0, the headless spike, measured) \(\d{4}-\d{2}-\d{2}\)",
+                      num=True), ", ",
+                    P("ML-AirHockey", "README.md", r"^\*\*Phase 0, the headless spike, measured \((\d{4}-\d{2}-\d{2})\)",
+                      num=True)],
+                   [C("node " + facts.exists("ML-AirHockey", "tools/check.ts").text)]))
+    out.append(row(T, "Portal-ML",
+                   [P("Portal-ML", "README.md",
+                      r"^A \*\*(4-layer decoupled neuroevolutionary reasoning agent)\*\* for \*Portal 1\*", num=True),
+                    " for ", P("Portal-ML", "README.md", r"reasoning agent\*\* for \*(Portal 1)\* \(Source Engine\)",
+                               num=True)],
+                   ["release ", P("Portal-ML", "CHANGELOG.md", r"^## \[(\d+\.\d+\.\d+)\] — \d{4}-\d{2}-\d{2}$",
+                                  num=True), " of ",
+                    P("Portal-ML", "CHANGELOG.md", r"^## \[\d+\.\d+\.\d+\] — (\d{4}-\d{2}-\d{2})$", num=True), ": “",
+                    P("Portal-ML", "CHANGELOG.md", r"^(First full 4-layer core release):", num=True), "”"],
+                   [C("python " + facts.exists("Portal-ML", "tools/check.py").text + " --control")]))
+    out.append(row(T, "Undertone",
+                   [P("Undertone", "README.md",
+                      r"^A research project: (a small machine-learning model in FPGA fabric whose weights stay "
+                      r"adaptable while it runs, on one AMD Alveo U50),", num=True)],
+                   ["where it stands, ",
+                    P("Undertone", "README.md", r"^## Where it stands \((\d{4}-\d{2}-\d{2})\)$", num=True), ": ",
+                    P("Undertone", "README.md", r"^\*\*(Round \d+ is done: stage E2, induced drift, on the card)\.\*\*",
+                      num=True)],
+                   [C("bash " + facts.exists("Undertone", "verify/run.sh").text)]))
     return out
 
 

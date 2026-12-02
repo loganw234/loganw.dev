@@ -1,6 +1,6 @@
 {
  "about": "The map's one source: lanes, nodes and typed edges. An edge is a claim, so each names the file that makes it and the words that say so; the build refuses an edge whose words are gone. Positions across are dates the build reads, never typed here. lane, row, bend and label are layout only. storydocs_projects maps a StoryDocs projects/ directory, read at its pin, to the map node(s) it documents; site/mapgen.py lists the directories actually there and refuses one this map does not name. Most map to their own name (prettycloud to PrettyCloud); 'method' needed its own manifest read (projects/method/storydocs.yaml and README.md), since the name matches no node - it turned out to be a StoryDocs paper about both HonestFramework and ParcelRound, so it maps to both.",
- "lanes": ["DETERMINISM", "FILM & PHOTOGRAPHY", "PRESERVATION"],
+ "lanes": ["DETERMINISM", "FILM & PHOTOGRAPHY", "PRESERVATION", "MACHINE LEARNING"],
  "kinds": [
   ["grew-into", "grew into"],
   ["extracted", "spun out"],
@@ -12,15 +12,17 @@
  ],
  "nodes": [
   {"name": "PrettyCloud", "lane": 0, "row": 1},
-  {"name": "atlas-engine", "lane": 0, "row": 0},
-  {"name": "cft-fp256", "lane": 0, "row": 2, "trunk": true},
+  {"name": "atlas-engine", "lane": 0, "row": 0, "label": "left"},
+  {"name": "cft-fp256", "lane": 0, "row": 2, "trunk": true, "label": "left"},
   {"name": "cft-rebound", "lane": 0, "row": 1, "label": "left"},
-  {"name": "ParcelRound", "lane": 0, "row": 0},
+  {"name": "ParcelRound", "lane": 0, "row": 0, "narrow_row": 2},
   {"name": "HonestFramework", "lane": 0, "row": 3, "label": "left"},
   {"name": "HonestHarness", "lane": 0, "row": 3},
   {"name": "softfloat-bootstrap", "lane": 0, "row": 0},
   {"name": "muse-softfloat", "lane": 0, "row": 1},
-  {"name": "binary-sites", "lane": 0, "row": 2},
+  {"name": "muse-softfloat-toy", "lane": 0, "row": 3},
+  {"name": "cft-debris", "lane": 0, "row": 2},
+  {"name": "binary-sites", "lane": 0, "row": 2, "narrow_row": 0},
   {"name": "nextpnr-xilinx", "lane": 0, "row": 1, "created_api": true},
   {"name": "CanonBracketTool", "lane": 1, "row": 0},
   {"name": "Microscope-Stacker", "lane": 1, "row": 2},
@@ -32,9 +34,14 @@
   {"name": "Quantum-Film", "lane": 1, "row": 0},
   {"name": "QRO-Crate", "lane": 1, "row": 2},
   {"name": "StoryDocs", "lane": 1, "row": 1},
+  {"name": "edsdk-bridge", "lane": 1, "row": 1},
   {"name": "Mercenaries2", "lane": 2, "row": 0,
    "note": {"path": "README.md", "pattern": "The public server at `(refesl\\.live)`", "format": "server %s"}},
-  {"name": "Merc2-Mods-Exp", "lane": 2, "row": 1}
+  {"name": "Merc2-Mods-Exp", "lane": 2, "row": 1},
+  {"name": "ProbeTab", "lane": 2, "row": 0},
+  {"name": "Undertone", "lane": 3, "row": 0},
+  {"name": "ML-AirHockey", "lane": 3, "row": 1},
+  {"name": "Portal-ML", "lane": 3, "row": 2}
  ],
  "storydocs_projects": {
   "atlas-engine": {"nodes": ["atlas-engine"], "bend": -12},
@@ -104,13 +111,25 @@
    "pattern": "(The four sources, HonestFramework, ParcelRound, QRO-Crate\\s+and cft-fp256, are read from git objects at the commits \\[build/sources\\.lock\\]\\([^)]*\\) pins)"},
   {"tail": "softfloat-bootstrap", "head": "muse-softfloat", "kind": "built-on", "bend": 0,
    "repo": "muse-softfloat", "path": "README.md",
-   "pattern": "\\((the owner's methods, carried in the hackathon bootstrap kit, not in this\\s+repository)\\)"},
+   "pattern": "\\((the owner's methods, carried in the \\[hackathon bootstrap kit\\]\\([^)]*\\), not in this\\s+repository)\\)"},
   {"tail": "muse-softfloat", "head": "cft-fp256", "kind": "verified-by", "bend": 0,
    "repo": "cft-fp256", "path": "docs/VALIDATION.md",
    "pattern": "(from a clean-room audit of loganw234/muse-softfloat \\(binary16/32/64\\), cross-tested against this library and an exact arbiter)"},
   {"tail": "Mercenaries2", "head": "Merc2-Mods-Exp", "kind": "grew-into", "bend": 0,
    "repo": "Mercenaries2", "path": "README.md", "pattern": "(For the mods developed during this phase of the project, visit \\[Merc2-Mods-Exp\\])"},
   {"tail": "atlas-darkroom", "head": "StoryDocs", "kind": "extracted", "bend": 0,
-   "repo": "StoryDocs", "path": "README.md", "pattern": "(taken out of atlas-darkroom)"}
+   "repo": "StoryDocs", "path": "README.md", "pattern": "(taken out of atlas-darkroom)"},
+  {"tail": "HonestFramework", "head": "cft-debris", "kind": "built-on", "bend": 0,
+   "repo": "cft-debris", "path": "README.md", "pattern": "(held to the methods of \\[HonestFramework\\]\\([^)]*\\) and \\[ParcelRound\\]\\([^)]*\\))"},
+  {"tail": "ParcelRound", "head": "cft-debris", "kind": "built-on", "bend": 0,
+   "repo": "cft-debris", "path": "README.md", "pattern": "(held to the methods of \\[HonestFramework\\]\\([^)]*\\) and \\[ParcelRound\\]\\([^)]*\\))"},
+  {"tail": "cft-fp256", "head": "cft-debris", "kind": "built-on", "bend": 0,
+   "repo": "cft-debris", "path": "README.md", "pattern": "Round DEBRIS-I wrote (M1's force model as a cft program, run on libcft's software executor)"},
+  {"tail": "muse-softfloat", "head": "muse-softfloat-toy", "kind": "built-on", "bend": 0,
+   "repo": "muse-softfloat-toy", "path": "README.md", "pattern": "(Built on\\s+\\[muse-softfloat\\]\\([^)]*\\)\\s+\\(vendored as a pinned submodule at its sealed `v1\\.0\\.0` tag\\))"},
+  {"tail": "HonestFramework", "head": "Undertone", "kind": "built-on", "bend": 0,
+   "repo": "Undertone", "path": "README.md", "pattern": "^Under (two methods of the owner's: HonestFramework \\(no claim rests on an agent's judgement\\) and ParcelRound \\(splitting work across agents without losing the seams\\))\\."},
+  {"tail": "ParcelRound", "head": "Undertone", "kind": "built-on", "bend": 0,
+   "repo": "Undertone", "path": "README.md", "pattern": "^Under (two methods of the owner's: HonestFramework \\(no claim rests on an agent's judgement\\) and ParcelRound \\(splitting work across agents without losing the seams\\))\\."}
  ]
 }

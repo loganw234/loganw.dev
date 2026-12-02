@@ -52,9 +52,9 @@ def _sections(built):
     verified = S("Verified", [
         _dossier.para(["Last verified: ", facts.last_verified(NAME), "."]),
         _dossier.list_([
-            [L(facts.pin(NAME).href("docs/VALIDATION.md", 123), _dossier.ledger_title(NAME, "docs/VALIDATION.md", 123))],
-            [_dossier.ledger_date(NAME, "docs/VALIDATION.md", 3638), " — ",
-             L(facts.pin(NAME).href("docs/VALIDATION.md", 3638), _dossier.ledger_title(NAME, "docs/VALIDATION.md", 3638))],
+            [L(facts.pin(NAME).href("docs/VALIDATION.md", 124), _dossier.ledger_title(NAME, "docs/VALIDATION.md", 124))],
+            [_dossier.ledger_date(NAME, "docs/VALIDATION.md", 3639), " — ",
+             L(facts.pin(NAME).href("docs/VALIDATION.md", 3639), _dossier.ledger_title(NAME, "docs/VALIDATION.md", 3639))],
         ])])
 
     kept_failures = S("Kept failures", [_dossier.list_([
@@ -64,16 +64,16 @@ def _sections(built):
          prose(NAME, "docs/VALIDATION.md",
                r"(So the polynomial is not stale\. It is aliased, and the survivors do not\s+inherit each other's "
                r"coefficients - they inherit fragments of the level\s+above)\."),
-         " — ", _dossier.ledger_date(NAME, "docs/VALIDATION.md", 2705), ", ",
-         L(facts.pin(NAME).href("docs/VALIDATION.md", 2705), _dossier.ledger_title(NAME, "docs/VALIDATION.md", 2705)),
+         " — ", _dossier.ledger_date(NAME, "docs/VALIDATION.md", 2706), ", ",
+         L(facts.pin(NAME).href("docs/VALIDATION.md", 2706), _dossier.ledger_title(NAME, "docs/VALIDATION.md", 2706)),
          ". Fixed by commit ",
          _dossier.kept_failure(NAME, "1561d35", "ias15_engine_alias_resize gathers the seven coefficient levels "
                                 "into a shadow at the old stride and reads them back at the new one"), "."],
         [prose(NAME, "docs/VALIDATION.md",
                r"(A banner is the only place in this suite that states a step count\s+without executing it, so "
                r"under `--light` it was the only place that\s+could overstate the work done)\."),
-         " — ", _dossier.ledger_date(NAME, "docs/VALIDATION.md", 3070), ", ",
-         L(facts.pin(NAME).href("docs/VALIDATION.md", 3070), _dossier.ledger_title(NAME, "docs/VALIDATION.md", 3070)),
+         " — ", _dossier.ledger_date(NAME, "docs/VALIDATION.md", 3071), ", ",
+         L(facts.pin(NAME).href("docs/VALIDATION.md", 3071), _dossier.ledger_title(NAME, "docs/VALIDATION.md", 3071)),
          ". Fixed by commit ",
          _dossier.kept_failure(NAME, "e12aed9", "every banner prints light_ran(steps), the count that actually ran"),
          "."],
@@ -81,14 +81,14 @@ def _sections(built):
 
     test_it = S("Test it", [_dossier.list_([
         [C("make check-quick"), ": ", prose(NAME, "CLAUDE.md", r"\| `make check-quick` \| (cheaper arguments \+ "
-           r"the gate cache) \|"), ", ", prose(NAME, "CLAUDE.md", r"\| `make check-quick` \|[^|]+\| (5 s warm) \|"),
+           r"the gate cache) \|"), ", ", prose(NAME, "CLAUDE.md", r"\| `make check-quick` \|[^|]+\| ([^|\n]+?) \|$", num=True),
          "."],
         [C("make check-light"), ": ", prose(NAME, "CLAUDE.md", r"\| `make check-light` \| (cheaper arguments \+ "
            r"cache \+ \*\*scaled step counts\*\*) \|", display="cheaper arguments, the cache, and step counts "
-           "scaled down"), ", ", prose(NAME, "CLAUDE.md", r"\| `make check-light` \|[^|]+\| (~9 min) \|"), "."],
+           "scaled down"), ", ", prose(NAME, "CLAUDE.md", r"\| `make check-light` \|[^|]+\| ([^|\n]+?) \|$", num=True), "."],
         [C("make check"), ": ", prose(NAME, "CLAUDE.md", r"\| `make check` \| (every gate at every format, "
            r"\*\*never skips\*\*) \|", display="every gate at every format, never skipping one"), ", ",
-         prose(NAME, "CLAUDE.md", r"\| `make check` \|[^|]+\| (~55–70 min) \|"), "."],
+         prose(NAME, "CLAUDE.md", r"\| `make check` \|[^|]+\| ([^|\n]+?) \|$", num=True), "."],
     ], ordered=True)])
 
     prove_it_wrong = S("Prove it wrong", [
