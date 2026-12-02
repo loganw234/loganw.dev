@@ -2867,3 +2867,209 @@ the copy; its entries on this archive's own push are not in it.
 when it was caught: two more times typed instead of read, for six in the
 round. One was a heading of the lead's file, and one the time of the
 integration verifier's third report.
+
+## 2026-12-02 - round 4: a fourth thread, Machine learning; seven new projects on Map & Ledger and the map; five pins moved; parcels on Sonnet, verifiers on Haiku, 10 of 10 planted faults caught
+
+**What Logan asked for** (SPEC decisions 57 to 63): "Its time again to
+update the site, including potentially adding an AI/ML track along with the
+other three". His twelve answers of 2026-12-01 chose the thread's projects,
+its name and its door, the other new projects, which pins move, no new
+dossiers, and the four choices round 3's entry left with him. The plan is
+[ROUND4.md](ROUND4.md). Its verifier, on Haiku, made two passes, on six
+defects and then two wording points, and Logan approved draft 3, `83b075c`,
+in round 3's shape. One more answer came mid-round (decision 63, below).
+
+**What moved.** Five pins went to their GitHub mains as they were on
+2026-12-01: cft-fp256 from `19de866` to `be0653b`, cft-rebound from
+`039e3c3` to `6137773`, HonestHarness from `b69ed76` to `e20f7ee`,
+muse-softfloat from `a2241fc` to `b78af18`, and QRO-Crate from `8858978` to
+`4ddb35a`. Seven new pins, read from the site's own clones (CLAUDE.md trap
+9): muse-softfloat-toy at `b74a0aa`, cft-debris at `969b8f4`, edsdk-bridge
+at `e530c71`, ProbeTab at `90d3fe1`, ML-AirHockey at `0f78163`, Portal-ML at
+`8b4a029` and Undertone at `8ee0978`. The snapshot is
+`sources/github-2026-12-02-0454.json`, the round's second: the first lacked
+the runs of three workflows P0 then classed `verifies`. The
+Mercenaries-Fan-Build organisation's three pins stay where they were
+(decision 60).
+
+**What changed:**
+
+- **P0**, the lead's (`0e1e98e`, `15f1017`, `6589b3b` and `cd34825`), and
+  the seam (`d9eb942`):
+  - the pins and the snapshot; a Map & Ledger row for each of the seven, in
+    its thread; the dossiers' "Prove it wrong" opening without "Cheapest
+    first;" (decision 62); the resume's nightly item, whose totals are now
+    read from the data file beside its date;
+  - the map's fourth lane, MACHINE LEARNING, its seven nodes, and eight
+    edges, each quoting its file at its pin. The wide map's two labels that
+    the later snapshot ran into a neighbour sit left of their markers. The
+    phone map places each label in one of eight places next to its marker,
+    only where no other node's marker is nearer it, in place of round 3's
+    rule, which had put names up to 181 below their own markers at four
+    columns;
+  - three workflows that run their repository's checks before they deploy
+    are classed `verifies`, so ML-AirHockey's, ProbeTab's and
+    muse-softfloat-toy's rows read their passes; a new pass form reads
+    cft-rebound's RESULT lines, so its "Last verified" reads 2026-11-21;
+  - two Map & Ledger rows brought to their repositories' newest words, after
+    the designs found them behind (muse-softfloat-toy's record of
+    2026-11-06, ML-AirHockey's newest status line);
+  - SPEC: decisions 57 to 63, and section 4's rule for a workflow's class,
+    with its stated limits.
+- **P1**, cft-fp256's dossier: Verified gains six rows, to G3D-2's merge of
+  2026-11-30, the date "Last verified" prints; the nightly sweep's legs
+  count its 23 timed out; the contract dates the profile's line by its own
+  date; the golden stage's timing is the run of 2026-11-30's, 8,286 s on
+  amd-arc-box; Kept failures adds the audit's second wrong-pool defect;
+  Prove it wrong quotes the audit of the oracle's pools and its known limit;
+  and a guard, `nightly_pairing`, refuses a data file whose totals and
+  newest night are two nights'.
+- **P2**, Verify and Corrections: issue 1's row quotes the entry's first
+  known limit, "the gate ran on the desktop, not on the box", then what
+  later entries ran on the box, at other commits, and says neither that a
+  limit stands nor that it is closed (decision 62). Verify's costs are the
+  record's newest, each with where and when; the GPU stages are named, each
+  with its own row; the browser replay's module is given its later stale
+  period and rebuild; the cardstress item quotes its source's clause
+  (decision 62) and the record's later timings; and two later defects join
+  what the gates do not reach.
+- **P3**, the Machine learning thread (decisions 57 and 58): a new page on
+  ML-AirHockey, Portal-ML and Undertone, each in its own repository's words,
+  with each result of a model read from the run record that measured it
+  where one is committed; the thread's map slice; threads.py's four threads;
+  and Propose's fourth door, Logan's words with his full stop.
+- **P4**, cft-rebound's dossier: Verified gains entries 58 and 59, and what
+  the newest does not establish; Kept failures gains entry 52, fixed by
+  `68551e2` to `06c4384` as the entry says; Test it quotes CLAUDE.md's
+  paragraph on its costs; and the README's GPU backend and its two known
+  defects in checkpoints.
+- **P5**, the three threads: Determinism gains cft-debris and
+  muse-softfloat-toy in their READMEs' and record's words, and HonestHarness's
+  study of muse-softfloat, and names its two make targets without their
+  costs (decision 62); Film & photography gains edsdk-bridge, and
+  Preservation gains ProbeTab, each in its own README's words.
+
+**What the site had published** at round 3's pins: no verifier of this round
+reported a sentence wrong at the pin it was published at. Round 3's "Last
+verified" for cft-rebound, 2026-09-14, was right at `039e3c3`, which holds no
+RESULT line the new form reads.
+
+**Verified.** Every parcel ran on claude-sonnet-5-5 and every verifier on
+claude-haiku-5-5, each read from the agent's own transcript. Each parcel's
+verifier read a copy of its work that held two planted faults, in a clone
+that held no other branch, and its report was held out of the round's
+ledger until the last of them had reported: 10 of 10 were caught, all on
+first passes. Five plants were sentences that said more than their sources,
+three were quotes their repositories' later words overtake, and two were
+captions that named the wrong source or date. The keys are in the round's
+ledger.
+
+Beyond the plants, the verifiers found eleven points in the parcels' own
+work, none of them in P5's. Two were sentences their sources contradict:
+Verify's "the newest box gate of the record", and cft-rebound's entry 52's
+fix named by its first commit alone. One changed Logan's words: the Machine
+learning door was printed without his full stop, which the lead had told P3
+to drop on a claim the lead did not check. One was a quote of a check's cost
+that later timings in its repository's ledger overtake. The rest were
+wording, comments and a guard. P2, P3 and P4 fixed theirs, and their
+verifiers' second passes were READY. The lead restated P1's three, its guard
+and two comments, after P1's merge; and after P2's and P3's, what their
+verifiers' second passes noted: a comment of P2's, and P3's docstring and
+door comment.
+
+verifier-P0 made three passes on P0. Its first was NOT READY on the dash
+that said "no workflow of it verifies" of rows whose one workflow runs their
+checks, decision 59's note, and cft-rebound's `ci` class, with no workflow
+at its pin; its second and third on SPEC's new rule for a workflow's class,
+which one workflow and then two contradicted. Logan settled the rule as
+decision 63, "Purpose rule, go on (Recommended)". verifier-seam was READY on
+its first pass.
+
+The lead merged each parcel's own commits by their SHAs, `--no-ff`, rebuilt
+`public/` at each merge rather than merging it (trap 7), ran the full gate
+after each, and restated after it. `bash verify/run.sh --require-all` on
+`cedbe17`, the round's last commit before this entry: VERDICT: PASS, nothing
+skipped; 11 passed; `--control` caught 529 of 529.
+
+**Known limits:**
+
+- Whether the words around a quote say only what the quote says is read by
+  a verifier. No stage holds it.
+- A workflow's class is the lead's reading of what it is for (decision 63).
+  The build holds that every listed workflow has one, not that it is right;
+  a listed workflow need not exist at the pin; and the snapshot records runs
+  only of the workflows classed `verifies` when it is taken.
+- `build.SOURCE_PATHS` is one list for every repository. A Provenance path,
+  a `C()` span and a `facts.exists` link are not held to it.
+- A thread's door is held to its module's own constant, and the constant to
+  Logan's words by reading.
+- A quote's control may name words its source never had, and is refused
+  whatever the page says.
+- cft-rebound's Kept failures names its fix's commits; a list with one of
+  them dropped is caught only by `--check`'s comparison of `public/`.
+- `_dossier.ledger_date` prints a ranged heading's date as its last day.
+- `nightly_pairing` holds the nights, the newest night and the cases, not
+  the legs, slices or disagreements the dossier prints.
+- No stage reads where the map's text lands. The lead checked both maps in a
+  browser at five widths, and verifier-seam read the SVG.
+
+**The lead's slips,** each written in the round's ledger when it was caught:
+- **Times typed instead of read,** two, each corrected by a later entry; and
+  a key's hash recorded with the backslash `sha256sum` puts before an
+  escaped Windows path.
+- **Claims unchecked or too wide:** the answer that told P3 to drop the
+  door's full stop, taken from P3's design unchecked; SPEC's rule for a
+  workflow's class, wrong twice; a commit message's count of the phone
+  map's moved labels; the axis called "1100 long", where 1100 is its end; a
+  wide map's "0 problems" measured at a width where that map is hidden.
+- **Records behind their sources,** in P0's rows: muse-softfloat-toy's
+  README line against its newer record, ML-AirHockey's first status line,
+  and three rows' dash.
+- **Briefs:** P5's, and the plan, put QRO-Crate on the Determinism page,
+  which reads it nowhere; a brief of the lead's carried an absolute path,
+  taken out in the round.
+
+**Cost**, from the session's transcripts, from Logan's request at 19:41:32
+on 2026-12-01 to 10:10:00 on 2026-12-02, 868 minutes of wall clock, which
+take in the night's wait for his approval of the plan, by round 2's script
+with this round's prefix, "R4 ":
+
+| agent | model | runs | minutes | tool uses | output | fresh | cache reads |
+|---|---|---:|---:|---:|---:|---:|---:|
+| verifier-plan | claude-haiku-5-5 | 2 | 30 | 81 | 112 k | 380 k | 13.4 M |
+| verifier-P0 | claude-haiku-5-5 | 3 | 40 | 144 | 155 k | 1.0 M | 30.4 M |
+| P2 | claude-sonnet-5-5 | 3 | 50 | 107 | 102 k | 935 k | 23.0 M |
+| P1 | claude-sonnet-5-5 | 2 | 50 | 100 | 74 k | 545 k | 18.3 M |
+| P3 | claude-sonnet-5-5 | 3 | 53 | 84 | 95 k | 847 k | 15.8 M |
+| P4 | claude-sonnet-5-5 | 3 | 57 | 108 | 57 k | 732 k | 18.2 M |
+| P5 | claude-sonnet-5-5 | 2 | 30 | 70 | 51 k | 378 k | 9.8 M |
+| verifier-seam | claude-haiku-5-5 | 2 | 20 | 65 | 77 k | 291 k | 8.9 M |
+| verifier-P5 | claude-haiku-5-5 | 2 | 10 | 36 | 29 k | 331 k | 3.9 M |
+| verifier-P2 | claude-haiku-5-5 | 3 | 21 | 61 | 101 k | 891 k | 12.0 M |
+| verifier-P3 | claude-haiku-5-5 | 3 | 19 | 56 | 92 k | 776 k | 9.8 M |
+| verifier-P4 | claude-haiku-5-5 | 3 | 18 | 55 | 55 k | 331 k | 7.5 M |
+| verifier-P1 | claude-haiku-5-5 | 2 | 14 | 57 | 68 k | 447 k | 7.8 M |
+| the lead | claude-opus-5-5 | - | 868 (wall) | 683 | 724 k | 3.4 M | 344.4 M |
+| all | | 33 | 413 | 1707 | 1.8 M | 11.3 M | 523.1 M |
+
+Fresh tokens are input, cache writes and output. The "all" row's minutes are
+the agents'; the lead's are wall clock, and are not added to them. The
+verifiers wrote 38.4% of the output, the parcels 21.2% and the lead 40.4%. A
+parcel's runs are its design, its build and any fix. A verifier's runs are
+its passes, and for verifier-seam and the five planted-copy verifiers one
+more, in which it filed its report by command. The integration verifier
+comes after this entry, so it is not in the table.
+
+**Left with Logan:**
+- The push: main to round4's tip, at his word.
+- For other repositories' own sessions, findings the site quotes around and
+  does not settle:
+  - muse-softfloat-toy's README, last changed 2026-11-04, still says
+    "Thirteen cartridges so far" and "proven today on RP2040"; its own record
+    has the 23-cartridge proof on the RP2350 since 2026-11-06;
+  - Undertone's README and its roadmap disagree on stage E3 in software,
+    which no page quotes;
+  - cft-rebound's main moved past the pin on 2026-12-01, with round 6's CI
+    workflow.
+- Where the round's ledger is archived, and the plant branches, which are
+  bundled and deleted at the round's end.
