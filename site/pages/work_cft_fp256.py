@@ -96,6 +96,29 @@ def nightly(name, keys, first=None, part=None):
              raw=value, num=bool(re.fullmatch(r"[0-9][0-9,.: -]*", out)))
 
 
+def nightly_pairing(text, where=NIGHTLY):
+    """Refuse a data file whose totals and newest night are not the same night's. The page prints the totals
+    beside the newest night's number and date; a file in which `totals.nights`, `newest` and the last of
+    `nights` come from different nights (the shape of round 3's resume, which paired the newest night's date
+    with an older night's totals) is refused by name. Returns the newest night's number and date."""
+    try:
+        d = json.loads(text)
+        t, newest, nights = d["totals"], d["newest"], d["nights"]
+        last = nights[-1]
+    except (ValueError, KeyError, IndexError, TypeError) as e:
+        raise Refusal("%s: not a file with totals, newest and nights: %r" % (where, e))
+    if t.get("nights") != newest.get("night"):
+        raise Refusal("%s: totals.nights is %s but newest.night is %s: the totals and the newest night are not "
+                      "one night's" % (where, t.get("nights"), newest.get("night")))
+    if last.get("n") != newest.get("night") or last.get("date") != newest.get("date"):
+        raise Refusal("%s: newest is night %s of %s but the last of nights is night %s of %s"
+                      % (where, newest.get("night"), newest.get("date"), last.get("n"), last.get("date")))
+    if sum(n.get("cases", 0) for n in nights) != t.get("cases"):
+        raise Refusal("%s: totals.cases is %s but the nights' cases add up to %s"
+                      % (where, t.get("cases"), sum(n.get("cases", 0) for n in nights)))
+    return newest["night"], newest["date"]
+
+
 @fact
 def entry_title(name, path, line):
     """A ledger entry's heading by its line, as _dossier.ledger_title gives it, with its markdown marks taken out
@@ -167,10 +190,11 @@ def _sections(built):
                        prose(NAME, "CONFORMANCE.md",
                              r"\*\*The tree is at profile 3\.1\*\* \(2026-10-13\), (a minor step: cases\s+added, none "
                              r"moved)\."),
-                       ",” is that document's own word as of its last change, ",
-                       facts.last_change(NAME, "CONFORMANCE.md"),
-                       ". The ledger's newest entry, of ", _dossier.ledger_date(NAME, LEDGER, 26149),
-                       ", reports a fix that changed published records: “",
+                       ",” is that document's own word at the pin, where the line is dated ",
+                       prose(NAME, "CONFORMANCE.md",
+                             r"\*\*The tree is at profile 3\.1\*\* \((2026-10-13)\)", num=True),
+                       ". The ledger's entry of ", _dossier.ledger_date(NAME, LEDGER, 26149),
+                       " reports a fix that changed published records: “",
                        prose(NAME, LEDGER,
                              r"(The 8 that change are the rtz and rdn transcendental sets of each format, each by "
                              r"exactly one record, exp2m1\(emax \+ 1\): the same value, flags 20 to 16\. The unfixed "
@@ -181,6 +205,8 @@ def _sections(built):
                              r"\*\*A major step\*\* is (a change to any recorded bit or flag, or to an\s+accepted "
                              r"image's result, flags, STATUS or acceptance)"),
                        ".” The pin holds both."])])
+
+    nightly_pairing(pin(NAME).show(NIGHTLY), "%s %s %s" % (NAME, pin(NAME).short, NIGHTLY))
 
     def N(*keys, **cut):
         """One figure of the nightly page's data file, by its key path (nightly(), above)."""
@@ -204,18 +230,21 @@ def _sections(built):
                _dossier.ledger_title(NAME, "docs/VALIDATION.md", 18248))],
             [L(facts.pin(NAME).href("docs/VALIDATION.md", 18547),
                _dossier.ledger_title(NAME, "docs/VALIDATION.md", 18547))],
-            # Round 3: eight of the record's entries after 2026-10-06, newest last, each one that verifies:
-            # revision 8's hard workloads, the card's long stress run, M1's seventh wave, the three outside test
-            # sources, the wide division and square-root soak and the wide class modes against MPFR, program.c's
-            # parity for sin, cos and tan, and the entry in which sin, cos and tan are built at all four formats,
-            # the milestone P1's brief names. The record holds 82 other entries in that span (90 dated headings
-            # after 2026-10-06 at the pin), of many kinds and verifying ones among them, such as other gate runs
-            # and the math library's other routines; the nightly sweep follows this list, and issue 1 is under
-            # Kept failures. The selection is editorial,
-            # and its newest row is of 2026-10-30, the date "Last verified" prints above it at the pin
-            # (verifier-P1's three passes, round 3). Each row is its entry's heading whole, so the row says what
-            # the entry says: the fourth says in its own heading that none of it has touched the card or
-            # amd-arc-box.
+            # Round 3 chose eight of the record's entries after 2026-10-06 (revision 8's hard workloads, the card's
+            # long stress run, M1's seventh wave, the three outside test sources, the wide division and
+            # square-root soak and the wide class modes against MPFR, program.c's parity for sin, cos and tan, and
+            # the entry in which sin, cos and tan are built at all four formats); round 4 adds six, newest last,
+            # each an entry that verifies: the MPFR oracle's pools audited family by family (2026-11-02), the
+            # closing entries of M2's and M4's builds, which end at the card, the GPU backend's round 2 closed,
+            # and the merges of rounds 3's G3D-1 and G3D-2, the second of which is the ledger's newest heading and
+            # of the date "Last verified" prints above the list at the pin. The record holds 155 other entries
+            # in that span (169 dated headings after 2026-10-06 at the pin, counted by grep), of many kinds and
+            # verifying ones among them. Left out on purpose: the M3 build's wave merges, which verify in part,
+            # since no entry at the pin closes M3 and a row must not say it verified end to end; M2's card leg,
+            # which its closing entry says; and the other gate runs. The nightly sweep follows this list, and
+            # issue 1 is under Kept failures. The selection is editorial (verifier-P1's three passes, round 3).
+            # Each row is its entry's heading whole, so the row says what the entry says: the audit's says in its
+            # own heading that none of it touched the library, the card or amd-arc-box.
             row(18943),
             row(21042),
             row(21275),
@@ -224,6 +253,12 @@ def _sections(built):
             row(25104),
             row(25753),
             row(26082),
+            row(26234),
+            row(26974),
+            row(28367),
+            row(28450),
+            row(30475),
+            row(30852),
         ], ordered=False),
         # The nightly sweep, as the data file at the pin gives it. Every figure is the file's `totals` (the
         # campaign summed to its newest night), never one night's own; the stop night is printed twice; and the
@@ -238,7 +273,8 @@ def _sections(built):
                        ". In them: ", N("totals", "slices"), " slices, ", N("totals", "cases"), " cases and ",
                        N("totals", "disagreements"), " disagreements, and ", N("totals", "legs", "total"),
                        " legs, of which ", N("totals", "legs", "by_status", "pass"), " passed, ",
-                       N("totals", "legs", "by_status", "fail"), " failed and ",
+                       N("totals", "legs", "by_status", "fail"), " failed, ",
+                       N("totals", "legs", "by_status", "timeout"), " timed out and ",
                        N("totals", "legs", "by_status", "skipped"),
                        " were skipped. The file says what a night is: “", N("rules", "night"), "”"]),
         _dossier.para(["Reading those figures. The sweep has items no tile computes: the file counts “",
@@ -247,12 +283,7 @@ def _sections(built):
                        ",” and the record says “",
                        prose(NAME, LEDGER, r"(The sweep's case totals add items whose tools count different things)"),
                        ".” These are the pin's figures, through night ", N("newest", "night"), ". The ",
-                       L(nightly_url, "live page"), " goes on past them: the entry of ",
-                       _dossier.ledger_date(NAME, LEDGER, 26082), " records “",
-                       prose(NAME, LEDGER, r"; (the weekend window launched);"),
-                       ",” and says of that run “",
-                       prose(NAME, LEDGER, r"(It waits for 18:00 and runs until Monday 2026-11-02 07:45)\."),
-                       ".” The entry that built the page is ",
+                       L(nightly_url, "live page"), " goes on past them. The entry that built the page is ",
                        L(facts.pin(NAME).href(LEDGER, 23603), "in the same ledger"), "."])])
 
     kept_failures = S("Kept failures", [_dossier.list_([
@@ -299,7 +330,10 @@ def _sections(built):
          ".” Fixed by commit ",
          _dossier.kept_failure(NAME, "48e2aa22", "the merge of fix-exp2m1 (issue 1's fix): exp2m1's overflow shortcut "
                                                  "starts at emax + 2, the MPFR check runs the ten functions on both "
-                                                 "pools, and the WebAssembly module is rebuilt"), "."],
+                                                 "pools, and the WebAssembly module is rebuilt"), ". A follow-up, in the "
+         "entry of ", _dossier.ledger_date(NAME, LEDGER, 26396), ": “",
+         prose(NAME, LEDGER, r"\*\*(OPS found a second wrong-pool defect, in main),\*\*"),
+         ",” found by the audit of the oracle's pools (", L(facts.pin(NAME).href(LEDGER, 26234), "the entry"), ")."],
     ])])
 
     test_it = S("Test it", [_dossier.list_([
@@ -309,13 +343,19 @@ def _sections(built):
         [C("make golden"), ": ",
          prose(NAME, "README.md",
                r"^(The golden model's self-tests \(any Python 3\.10\+, mpmath optional but\s+recommended\)):"),
-         ", after “", prose(NAME, "README.md", r"^(pip install pytest mpmath)$"), "”. The record's newest timing of "
-         "the golden stage is one run on one machine: the runner's stage, which runs “",
+         ", after “", prose(NAME, "README.md", r"^(pip install pytest mpmath)$"), "”. A late timing of the golden stage in the record "
+         "is one run on one machine: the runner's stage, which runs “",
          prose(NAME, "verify/run.sh", r'^  (PY -m pytest "\$ROOT/python/tests" -q -rs --color=no)$'),
          "” and names no worker option, took “",
-         prose(NAME, LEDGER, r"(golden ok 3,385 s, 5,951 passed and 3 skipped)"), "” on ",
-         prose(NAME, LEDGER, r"runs behind it were MEASURED on (amd-arc-box) \(box_m2f2\.sh"),
-         ", in the entry of ", _dossier.ledger_date(NAME, LEDGER, 26082), ". What ", C("make golden"),
+         prose(NAME, LEDGER, r"golden alone in the other clone: (PASS, 8,525 passed and 4 skipped in 8,286 s)"),
+         "” on ",
+         prose(NAME, LEDGER, r"box_gate_m3f3\.sh on (amd-arc-box), 2026-11-30 07:55:26 to 10:54:44; two clones"),
+         ", in the run of ",
+         prose(NAME, LEDGER, r"box_gate_m3f3\.sh on amd-arc-box, (2026-11-30) 07:55:26 to 10:54:44", num=True),
+         " (",
+         prose(NAME, LEDGER, r"10:54:44; (two clones of one bundle)"),
+         ", the gate's other stages in the first), recorded in the entry of ",
+         _dossier.ledger_date(NAME, LEDGER, 30569), ". What ", C("make golden"),
          " takes elsewhere depends on the machine and on whether pytest is given workers."],
         ["the card: ", prose(NAME, "CONFORMANCE.md",
                               r"\*\*A device\.\*\* `host/tests/device_test\.c` (compares a device against\s+the "
@@ -339,17 +379,15 @@ def _sections(built):
             ["Replay the identity protocol yourself in another language and compare its checksum line against the "
              "ones ", facts.exists(NAME, "docs/COMPATIBILITY.md"), " records; a differing hex value is a disproof."],
             ["Rebuild ", C("host/tools/mpfr_check.c"), " and widen its sweep past the campaign's own cases: the "
-             "independent oracle is only as good as the cases put to it. The record names one it lacks: “",
-             prose(NAME, "docs/VALIDATION.md",
-                   r"(\*\*The MPFR campaign's pool\*\* \(host/tools/mpfr_check\.c, `build_tpool`\) lacks the tie's "
-                   r"argument, so the gate's `mpfr` stage does not test the fix; XT-1's probe does)\."), ".”",
-             # Round 3: the record's newest entry is the same kind of gap, found by a report; its own known limit
-             # is a ranked attack target, so it is quoted here and not left in the entry.
-             " The record's newest entry adds a limit of the same kind, after a case the oracle had never been "
-             "asked (", L(facts.pin(NAME).href(LEDGER, 26149), "the entry"), "): “",
+             "independent oracle is only as good as the cases put to it. The record's audit of its pools "
+             "(", L(facts.pin(NAME).href(LEDGER, 26234), "the entry"), ") says the cases it added “",
+             prose(NAME, LEDGER, r"they (find the exp2 tie of 2026-10-05 in the library as it stood)"),
+             ",” and names what its sources, being lists, still cannot ask: “",
              prose(NAME, LEDGER,
-                   r"(the oracle is only as wide as its pools: the ten now see both, and nothing but this case moved, "
-                   r"but no sweep has asked which families any pool lacks)"), ".”"],
+                   "(" + ws("A hard case nobody has written down is not found by an audit whose sources are lists. "
+                            "The worst cases for rounding of exp, log, pow and the rest (the known "
+                            "hardest-to-round arguments) are in no pool; the reduction's are") + r")\."),
+             ".”"],
         ], ordered=True)])
 
     connections = S("Connections", [_dossier.connections_block(NAME)])
@@ -394,7 +432,10 @@ def controls():
     pin does not have, and a `part` that does not match the string once. A
     refusal that is only the machine lacking the clone (facts.Unavailable) is
     not a caught fault: it is passed up, and the page's controls are skipped
-    by name there."""
+    by name there.
+    4. Round 4 (P1): a nightly figure read at the old pin's newest night is shown to differ, by name (the
+    page's newest night against 19de866's), and nightly_pairing() refuses, by name, a file whose totals and
+    newest night are two nights', or whose newest is not the last of its nights."""
     out = []
     try:
         _dossier.kept_failure(NAME, "48e2aa23", "a planted mutation of a real commit")
@@ -421,6 +462,35 @@ def controls():
         except facts.Refusal as e:
             named = NIGHTLY in str(e) and must in str(e)
             out.append((name, named, "%s was refused%s: %s" % (what, " by name" if named else ", but not by name", e)))
+
+    # Round 4 (P1): a nightly figure read at the old pin's newest night is shown to differ, by name, and a file
+    # whose totals and newest night are two nights' is refused.
+    text = pin(NAME).show(NIGHTLY)
+    old_text = pin(NAME).git("show", "19de866:" + NIGHTLY)
+    now_night = json.loads(text)["newest"]["night"]
+    old_night = json.loads(old_text)["newest"]["night"]
+    printed = nightly(NAME, ["newest", "night"]).text
+    out.append(("nightly-old-night", printed == "{:,}".format(now_night) and now_night != old_night,
+                "the page's newest night, %s, is the pin's file's (%s) and not the old pin's (19de866: night %s)"
+                % (printed, now_night, old_night)))
+    old_newest = json.dumps(json.loads(old_text)["newest"])
+    planted = json.loads(text)
+    planted["newest"] = json.loads(old_newest)
+    for name, what, body in (
+            ("nightly-pairing", "the pin's totals with the old pin's newest night", json.dumps(planted)),
+            ("nightly-pairing", "the pin's file with its last night removed",
+             json.dumps(dict(json.loads(text), nights=json.loads(text)["nights"][:-1])))):
+        try:
+            nightly_pairing(body)
+            out.append((name, False, "%s was accepted" % what))
+        except facts.Refusal as e:
+            out.append((name, NIGHTLY in str(e), "%s was refused%s: %s"
+                        % (what, " by name" if NIGHTLY in str(e) else ", but not by name", e)))
+    try:
+        nightly_pairing(text)
+        out.append(("nightly-pairing", True, "the pin's own file is accepted"))
+    except facts.Refusal as e:
+        out.append(("nightly-pairing", False, "the pin's own file was refused: %s" % e))
 
     def links_corrections(block):
         return 'href="corrections.html"' in block["html"]

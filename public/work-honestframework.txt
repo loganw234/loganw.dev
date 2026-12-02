@@ -3,35 +3,35 @@ HonestFramework — dossier
 
 I. What it is
 
-A way to lay out a project so that an AI can write nearly all of it and no claim about it ever rests on the AI's judgement [fact 3252].
+A way to lay out a project so that an AI can write nearly all of it and no claim about it ever rests on the AI's judgement [fact 3260].
 
 II. What it is not
 
-- Not a prompting guide. Nothing here depends on phrasing, model, or version. The mechanisms are files and exit codes [fact 3253]
-- Not a substitute for tests. It is a set of properties your tests and build must have before their green means anything [fact 3254]
-- Not free. A project built this way carries a reference implementation it could have done without, a second copy of some checks, and a ledger that only grows [fact 3255]
-- Not about distrusting the agent. The agent in the case study wrote essentially all of 743,605 lines across six repositories, including every mechanism described here, and found most of the defects listed in it [fact 3256]
+- Not a prompting guide. Nothing here depends on phrasing, model, or version. The mechanisms are files and exit codes [fact 3261]
+- Not a substitute for tests. It is a set of properties your tests and build must have before their green means anything [fact 3262]
+- Not free. A project built this way carries a reference implementation it could have done without, a second copy of some checks, and a ledger that only grows [fact 3263]
+- Not about distrusting the agent. The agent in the case study wrote essentially all of 743,605 lines across six repositories, including every mechanism described here, and found most of the defects listed in it [fact 3264]
 
 III. The contract
 
-That is the whole thesis in one example [fact 3257]. The agent wrote every line of the fix [fact 3258]. It decided nothing about whether the fix worked [fact 3259].
+That is the whole thesis in one example [fact 3265]. The agent wrote every line of the fix [fact 3266]. It decided nothing about whether the fix worked [fact 3267].
 
 IV. Verified
 
-No docs/VALIDATION.md ledger: HonestFramework is a document, not a build. What it records instead is its own tools/check_claims.py [fact 3260], which holds facts about itself equal on every run. Re-read here from the pin, not by running that script against a checkout:
+No docs/VALIDATION.md ledger: HonestFramework is a document, not a build. What it records instead is its own tools/check_claims.py [fact 3268], which holds facts about itself equal on every run. Re-read here from the pin, not by running that script against a checkout:
 
-- METHOD.md's numbered mechanisms: 10 [fact 3250], agreeing with the word README.md states for them.
-- CASE-STUDY.md's per-repository table sums to 743,605 [fact 3251] tracked lines, agreeing with the headline both documents quote.
+- METHOD.md's numbered mechanisms: 10 [fact 3258], agreeing with the word README.md states for them.
+- CASE-STUDY.md's per-repository table sums to 743,605 [fact 3259] tracked lines, agreeing with the headline both documents quote.
 
 V. Kept failures
 
-- The trap has a second floor, and I fell through it [fact 3261]. atlas-optical's own gate: “The gate and the test use the computed one [fact 3262].” So the rule needs its sharper form: [fact 3263] a committed source figure is an external authority only if the source derived it from something other than the input you are feeding it [fact 3264]. Corrected by commit 65447fd [fact 3265] — this dossier's own pin.
-- This is the part I got wrong, and it is worth more than the part I got right [fact 3266]. “its controls, its key and both audit reports all landed in one commit [fact 3267].” “There is no state of the repository in which the controls exist without the key [fact 3268]” — so the blinding was never verifiable from the record. Make the blinding a property of the record, not of your working tree [fact 3269] is the fix. Corrected by commit 759bb68 [fact 3270].
+- The trap has a second floor, and I fell through it [fact 3269]. atlas-optical's own gate: “The gate and the test use the computed one [fact 3270].” So the rule needs its sharper form: [fact 3271] a committed source figure is an external authority only if the source derived it from something other than the input you are feeding it [fact 3272]. Corrected by commit 65447fd [fact 3273] — this dossier's own pin.
+- This is the part I got wrong, and it is worth more than the part I got right [fact 3274]. “its controls, its key and both audit reports all landed in one commit [fact 3275].” “There is no state of the repository in which the controls exist without the key [fact 3276]” — so the blinding was never verifiable from the record. Make the blinding a property of the record, not of your working tree [fact 3277] is the fix. Corrected by commit 759bb68 [fact 3278].
 
 VI. Test it
 
-- python tools/check_claims.py: This repo's own gate [fact 3271] — links, the mechanism count and the case-study total are among what it re-checks.
-- Recompute CASE-STUDY.md's per-repository table by hand: the same arithmetic 743,605 [fact 3251] already shows, done again with nothing but the table.
+- python tools/check_claims.py: This repo's own gate [fact 3279] — links, the mechanism count and the case-study total are among what it re-checks.
+- Recompute CASE-STUDY.md's per-repository table by hand: the same arithmetic 743,605 [fact 3259] already shows, done again with nothing but the table.
 
 VII. Prove it wrong
 
@@ -44,19 +44,19 @@ The site-wide rules of engagement are stated once, on the Corrections page.
 
 VIII. Connections
 
-- cft-fp256 was distilled into HonestFramework: §1 bit-identity authority, §2 refusal, §3 the gates, §4 single-sourcing, §6 artifact manifests [fact 3285]
-- HonestFramework underlies HonestHarness: A harness for running ParcelRound and HonestFramework on open-weight models [fact 3287]
-- HonestFramework underlies softfloat-bootstrap: The four sources, HonestFramework, ParcelRound, QRO-Crate and cft-fp256, are read from git objects at the commits build/sources.lock pins [fact 3289]
-- HonestFramework underlies cft-debris: held to the methods of HonestFramework and ParcelRound [fact 3297]
-- HonestFramework underlies Undertone: two methods of the owner's: HonestFramework (no claim rests on an agent's judgement) and ParcelRound (splitting work across agents without losing the seams) [fact 3301]
-- HonestFramework underlies ML-AirHockey: The method is Logan's HonestFramework and ParcelRound, applied light [fact 3303]
-- StoryDocs documents HonestFramework: HonestFramework and ParcelRound [fact 3309]
+- cft-fp256 was distilled into HonestFramework: §1 bit-identity authority, §2 refusal, §3 the gates, §4 single-sourcing, §6 artifact manifests [fact 3293]
+- HonestFramework underlies HonestHarness: A harness for running ParcelRound and HonestFramework on open-weight models [fact 3295]
+- HonestFramework underlies softfloat-bootstrap: The four sources, HonestFramework, ParcelRound, QRO-Crate and cft-fp256, are read from git objects at the commits build/sources.lock pins [fact 3297]
+- HonestFramework underlies cft-debris: held to the methods of HonestFramework and ParcelRound [fact 3305]
+- HonestFramework underlies Undertone: two methods of the owner's: HonestFramework (no claim rests on an agent's judgement) and ParcelRound (splitting work across agents without losing the seams) [fact 3309]
+- HonestFramework underlies ML-AirHockey: The method is Logan's HonestFramework and ParcelRound, applied light [fact 3311]
+- StoryDocs documents HonestFramework: HonestFramework and ParcelRound [fact 3317]
 
 IX. Provenance
 
-HonestFramework read at 65447fd [fact 3312].
+HonestFramework read at 65447fd [fact 3320].
 
-- README.md [fact 3313]
-- METHOD.md [fact 3314]
-- CASE-STUDY.md [fact 3315]
-- tools/check_claims.py [fact 3316]
+- README.md [fact 3321]
+- METHOD.md [fact 3322]
+- CASE-STUDY.md [fact 3323]
+- tools/check_claims.py [fact 3324]
