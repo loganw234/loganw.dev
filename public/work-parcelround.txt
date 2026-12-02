@@ -3,69 +3,69 @@ ParcelRound — dossier
 
 I. What it is
 
-A method for splitting one body of work across several coding agents at once, without the pieces failing to meet [fact 3336].
+A method for splitting one body of work across several coding agents at once, without the pieces failing to meet [fact 3355].
 
 II. What it is not
 
-Under “Is this for you? [fact 3337]”: “Don't” for a single task, for exploratory work where the split isn't obvious yet, or where the pieces can't be tested separately [fact 3338]. Two agents on a two-way split is usually slower than doing it yourself, because the brief costs more than the work [fact 3339].
+Under “Is this for you? [fact 3356]”: “Don't” for a single task, for exploratory work where the split isn't obvious yet, or where the pieces can't be tested separately [fact 3357]. Two agents on a two-way split is usually slower than doing it yourself, because the brief costs more than the work [fact 3358].
 
 III. The contract
 
-Under “The one failure mode [fact 3340]”: the work between the parcels belongs to nobody, and it is invisible because every parcel's own gate is green [fact 3341]. Of its own rules it says: “Every rule here is here because something broke without it, or because its practice caught a defect before it shipped, or, where the rule says so, because it rests on practice that held, on a cost, or on the owner's word [fact 3342].”
+Under “The one failure mode [fact 3359]”: the work between the parcels belongs to nobody, and it is invisible because every parcel's own gate is green [fact 3360]. Of its own rules it says: “Every rule here is here because something broke without it, or because its practice caught a defect before it shipped, or, where the rule says so, because it rests on practice that held, on a cost, or on the owner's word [fact 3361].”
 
 IV. Verified
 
-No docs/VALIDATION.md ledger and no workflow. The sixth round's case study records what that round added: “a gate of its own, tools/check_method.py, and an adoption record, ADOPTION.md, one row per proposal [fact 3343].” Of what the gate reads, its own docstring says: “It reads structure and citations, never what a rule says [fact 3344].” Further on, it says which of its checks do: “Checks 7 and 9 read text, and are such limits [fact 3345].” It gives the gate's threat model: “Threat model (the owner's decision, 2026-10-02). The gate guards against two things [fact 3346]”, namely “drift by honest, fallible authors [fact 3347]” and “accidental publication [fact 3348]”; and it states what it does not guard against: “It does not guard against deliberate evasion [fact 3349].” This page quotes the gate and does not run it; Test it, below, says how you can.
+No docs/VALIDATION.md ledger and no workflow. The sixth round's case study records what that round added: “a gate of its own, tools/check_method.py, and an adoption record, ADOPTION.md, one row per proposal [fact 3362].” Of what the gate reads, its own docstring says: “It reads structure and citations, never what a rule says [fact 3363].” Further on, it says which of its checks do: “Checks 7 and 9 read text, and are such limits [fact 3364].” It gives the gate's threat model: “Threat model (the owner's decision, 2026-10-02). The gate guards against two things [fact 3365]”, namely “drift by honest, fallible authors [fact 3366]” and “accidental publication [fact 3367]”; and it states what it does not guard against: “It does not guard against deliberate evasion [fact 3368].” This page quotes the gate and does not run it; Test it, below, says how you can.
 
 What the method's records hold, and what its case studies measured:
 
-- ADOPTION.md, which says what METHOD.md has taken in from each case study, holds 121 rows: 87 adopted, 8 adopted in part, 23 pending, 3 not adopted [fact 3350]. For a pending row it says: “A pending proposal is the owner's to settle [fact 3351].”
-- The round CASE-STUDY.md measures returned “twelve corrections from five parcels — every single parcel corrected its brief [fact 3352]”, on the strength of one line: “Report anything you found that this brief got wrong [fact 3353].”
-- The sixth round records the same of its own parcels: “Every parcel corrected its brief [fact 3354]”, and for its first wave “Thirteen brief errors from four parcels, each confirmed by the lead at its source [fact 3355].”
-- The sixth round also planted faults in the copies its verifiers worked on: “ten of ten caught, from the sources [fact 3356].” Its own reading of that figure: “A verifier that read the design first could have found every plant by comparison alone [fact 3357].”
+- ADOPTION.md, which says what METHOD.md has taken in from each case study, holds 121 rows: 87 adopted, 8 adopted in part, 23 pending, 3 not adopted [fact 3369]. For a pending row it says: “A pending proposal is the owner's to settle [fact 3370].”
+- The round CASE-STUDY.md measures returned “twelve corrections from five parcels — every single parcel corrected its brief [fact 3371]”, on the strength of one line: “Report anything you found that this brief got wrong [fact 3372].”
+- The sixth round records the same of its own parcels: “Every parcel corrected its brief [fact 3373]”, and for its first wave “Thirteen brief errors from four parcels, each confirmed by the lead at its source [fact 3374].”
+- The sixth round also planted faults in the copies its verifiers worked on: “ten of ten caught, from the sources [fact 3375].” Its own reading of that figure: “A verifier that read the design first could have found every plant by comparison alone [fact 3376].”
 
 V. Kept failures
 
-- every guess was AHEAD of the clock (by 3 to 90 minutes) [fact 3358], across every author of that round. The fix that finally held for the lead was mechanical: write the entry with a placeholder and let the append command substitute date [fact 3359] The method's own rule now: “stamps are substituted, not typed [fact 3360].” METHOD.md adds, from the third round, that “a typed stamp errs in both directions [fact 3361]”: “Most guesses there ran ahead of the clock too, but two ran behind, both by about four minutes [fact 3362].” Recorded by commit f2a0483 [fact 3363].
-- which is how a wrong number propagates - it was in the ledger for fifteen minutes and got used once [fact 3364]. a correction should EDIT nothing but should be linked from the entry it corrects [fact 3365] ("see 11:52" appended below the old entry is an append, not an edit [fact 3366]), and a number a sibling might reuse should be stated in the entry that supersedes it in the form the sibling would search for [fact 3367]. Recorded by commit 42e76cc [fact 3368].
-- The method's own gate, in its sixth round: “A parcel found a gate control that could not fail [fact 3369].” “Once a parcel cited a cft-fp256 line beside the pin, as every parcel would, the pin was named and the control could not fail [fact 3370].” The method's own rule: “A gate that cannot fail is not a gate [fact 3371].” Fixed by commit 1dc5ed4 [fact 3372].
+- every guess was AHEAD of the clock (by 3 to 90 minutes) [fact 3377], across every author of that round. The fix that finally held for the lead was mechanical: write the entry with a placeholder and let the append command substitute date [fact 3378] The method's own rule now: “stamps are substituted, not typed [fact 3379].” METHOD.md adds, from the third round, that “a typed stamp errs in both directions [fact 3380]”: “Most guesses there ran ahead of the clock too, but two ran behind, both by about four minutes [fact 3381].” Recorded by commit f2a0483 [fact 3382].
+- which is how a wrong number propagates - it was in the ledger for fifteen minutes and got used once [fact 3383]. a correction should EDIT nothing but should be linked from the entry it corrects [fact 3384] ("see 11:52" appended below the old entry is an append, not an edit [fact 3385]), and a number a sibling might reuse should be stated in the entry that supersedes it in the form the sibling would search for [fact 3386]. Recorded by commit 42e76cc [fact 3387].
+- The method's own gate, in its sixth round: “A parcel found a gate control that could not fail [fact 3388].” “Once a parcel cited a cft-fp256 line beside the pin, as every parcel would, the pin was named and the control could not fail [fact 3389].” The method's own rule: “A gate that cannot fail is not a gate [fact 3390].” Fixed by commit 1dc5ed4 [fact 3391].
 
 VI. Test it
 
-- python tools/check_method.py: “The front door: python tools/check_method.py says whether the method still holds together [fact 3373].” Its docstring adds: “There is no cache: each run reads everything again [fact 3374].”
-- python tools/check_method.py --control: “--control shows each of its checks can fail [fact 3375]”; in its docstring's words, it will “plant faults, each in a copy of the tree or in a scratch repository, at least one per check; each must be caught [fact 3376].”
-- Read CASE-STUDY.md's worked example yourself and check that its account holds together — free, and README.md calls it “The clearest single argument for it [fact 3377].”
-- Compare templates/brief.md and templates/verifier.md with METHOD.md: ADOPTION.md says “Each rule in a template is tagged, in parentheses, with the METHOD.md section it comes from, or "own" for the templates' own guidance, as each template's legend says [fact 3378],” so follow a tag, and read the section it names.
+- python tools/check_method.py: “The front door: python tools/check_method.py says whether the method still holds together [fact 3392].” Its docstring adds: “There is no cache: each run reads everything again [fact 3393].”
+- python tools/check_method.py --control: “--control shows each of its checks can fail [fact 3394]”; in its docstring's words, it will “plant faults, each in a copy of the tree or in a scratch repository, at least one per check; each must be caught [fact 3395].”
+- Read CASE-STUDY.md's worked example yourself and check that its account holds together — free, and README.md calls it “The clearest single argument for it [fact 3396].”
+- Compare templates/brief.md and templates/verifier.md with METHOD.md: ADOPTION.md says “Each rule in a template is tagged, in parentheses, with the METHOD.md section it comes from, or "own" for the templates' own guidance, as each template's legend says [fact 3397],” so follow a tag, and read the section it names.
 - Try the step the method takes before any split, on a codebase you already know: list every file each of several independent changes would touch, and see whether one file appears in several such lists at once.
 
 VII. Prove it wrong
 
 The site-wide rules of engagement are stated once, on the Corrections page.
 
-- Build a fault the gate's threat model covers, in a copy of the tree, and run python tools/check_method.py. Its docstring claims: “Inside the threat model, the gate must catch it or a limit below must state it [fact 3379].” A fault inside the model that passes, with no stated limit covering it, is a disproof.
-- Pick a row of ADOPTION.md marked adopted, or a line of a template tagged with a section, and read the METHOD.md section it names. The gate states what it cannot see there: “it holds that an adopted row's headings exist, not that the rule is under them [fact 3380],” and “It holds that a section named exists, not that it holds the rule the line beside it claims [fact 3381].” A section that does not hold the rule is a disproof.
-- Check the sources of the timeline in CASE-STUDY-6.md [fact 3382]. Its heading says “from the ledger's own timestamps, and from the commits' times where a row says so [fact 3383].” Compare a row that says so with the times of the commits it describes, and any other row with the stamp of the ledger entry it comes from. A row that disagrees with its source is a disproof.
-- Recount the sixth round against the ledger its case study archives: “The ledger is archived beside this file as archive/round6-ledger.zip [fact 3384].” The figures Verified quotes from that case study are counts a recount can disagree with; a count the archived ledger does not bear out is a disproof.
+- Build a fault the gate's threat model covers, in a copy of the tree, and run python tools/check_method.py. Its docstring claims: “Inside the threat model, the gate must catch it or a limit below must state it [fact 3398].” A fault inside the model that passes, with no stated limit covering it, is a disproof.
+- Pick a row of ADOPTION.md marked adopted, or a line of a template tagged with a section, and read the METHOD.md section it names. The gate states what it cannot see there: “it holds that an adopted row's headings exist, not that the rule is under them [fact 3399],” and “It holds that a section named exists, not that it holds the rule the line beside it claims [fact 3400].” A section that does not hold the rule is a disproof.
+- Check the sources of the timeline in CASE-STUDY-6.md [fact 3401]. Its heading says “from the ledger's own timestamps, and from the commits' times where a row says so [fact 3402].” Compare a row that says so with the times of the commits it describes, and any other row with the stamp of the ledger entry it comes from. A row that disagrees with its source is a disproof.
+- Recount the sixth round against the ledger its case study archives: “The ledger is archived beside this file as archive/round6-ledger.zip [fact 3403].” The figures Verified quotes from that case study are counts a recount can disagree with; a count the archived ledger does not bear out is a disproof.
 - Apply the method to a real, multi-agent piece of work of your own and see whether the one failure mode still finds something the briefs missed; a clean round is evidence against the method's reach, not proof it is wrong, since “found nothing” is a stated, acceptable result here too.
 
 VIII. Connections
 
-- cft-rebound was distilled into ParcelRound: lifted into a standalone repository [fact 3397]
-- ParcelRound underlies HonestHarness: A harness for running ParcelRound and HonestFramework on open-weight models [fact 3399]
-- ParcelRound underlies softfloat-bootstrap: The four sources, HonestFramework, ParcelRound, QRO-Crate and cft-fp256, are read from git objects at the commits build/sources.lock pins [fact 3403]
-- ParcelRound underlies cft-debris: held to the methods of HonestFramework and ParcelRound [fact 3411]
-- ParcelRound underlies Undertone: two methods of the owner's: HonestFramework (no claim rests on an agent's judgement) and ParcelRound (splitting work across agents without losing the seams) [fact 3415]
-- ParcelRound underlies ML-AirHockey: The method is Logan's HonestFramework and ParcelRound, applied light [fact 3417]
-- StoryDocs documents ParcelRound: HonestFramework and ParcelRound [fact 3422]
+- cft-rebound was distilled into ParcelRound: lifted into a standalone repository [fact 3416]
+- ParcelRound underlies HonestHarness: A harness for running ParcelRound and HonestFramework on open-weight models [fact 3418]
+- ParcelRound underlies softfloat-bootstrap: The four sources, HonestFramework, ParcelRound, QRO-Crate and cft-fp256, are read from git objects at the commits build/sources.lock pins [fact 3422]
+- ParcelRound underlies cft-debris: held to the methods of HonestFramework and ParcelRound [fact 3430]
+- ParcelRound underlies Undertone: two methods of the owner's: HonestFramework (no claim rests on an agent's judgement) and ParcelRound (splitting work across agents without losing the seams) [fact 3434]
+- ParcelRound underlies ML-AirHockey: The method is Logan's HonestFramework and ParcelRound, applied light [fact 3436]
+- StoryDocs documents ParcelRound: HonestFramework and ParcelRound [fact 3441]
 
 IX. Provenance
 
-ParcelRound read at f42242e [fact 3425].
+ParcelRound read at f42242e [fact 3444].
 
-- README.md [fact 3426]
-- METHOD.md [fact 3427]
-- ADOPTION.md [fact 3428]
-- CASE-STUDY.md [fact 3429]
-- CASE-STUDY-2.md [fact 3430]
-- CASE-STUDY-6.md [fact 3431]
-- tools/check_method.py [fact 3432]
+- README.md [fact 3445]
+- METHOD.md [fact 3446]
+- ADOPTION.md [fact 3447]
+- CASE-STUDY.md [fact 3448]
+- CASE-STUDY-2.md [fact 3449]
+- CASE-STUDY-6.md [fact 3450]
+- tools/check_method.py [fact 3451]

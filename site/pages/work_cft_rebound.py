@@ -19,7 +19,15 @@ def _sections(built):
               r"^(REBOUND's IAS15 integrator with its arithmetic routed through libcft,\s+the IEEE 754-2019 "
               r"binary32/64/128/256 library of the cft-fp256\s+project, so that the same integrator runs at "
               r"binary64, binary128 and\s+binary256 - and, given an artifact, on the FP256 tile - with the same"
-              r"\s+bits everywhere)\."), "."])])
+              r"\s+bits everywhere)\."), "."]),
+        _dossier.para(["On a GPU, the README says: “",
+                       prose(NAME, "README.md", r"(`HIP=1` builds libcft with cft-fp256's GPU backend, the `hip:N`\s+device)\s\(docs"),
+                       "”. Of the record-making legs of its GPU check, ", C("check-gpu"), ": “",
+                       prose(NAME, "README.md",
+                             r"(Every process those legs start\s+must print the device's `CFT_HIP_INFO` line, and "
+                             r"its record and output\s+files must be the software backend's from the same arguments, "
+                             r"byte for\s+byte but for the backend's name, the self-tests' banners, the timings\s+and "
+                             r"the routes the device does not publish)\."), ".”"])])
 
     what_it_is_not = S("What it is not", [
         _dossier.para(["The README carries no “what it is not” heading. Its nearest equivalent is “",
@@ -32,6 +40,13 @@ def _sections(built):
                              r"(The list is one table in code\s+\(`cft_support_rows`, src/cft_supported\.c\) that "
                              r"both entry points walk,\s+and the gate walks it too and fails on any row no case "
                              r"exercises)\."), "”"]),
+        _dossier.para(["Separately, the README names known defects in checkpoints: “",
+                       prose(NAME, "README.md", r"\*\*(Two known defects in checkpoints, measured 2026-12-01 and not yet\s+fixed\.)\*\*"),
+                       "” Its first warning: “",
+                       prose(NAME, "README.md", r"\*\*(Do not resume a save above binary64 made without\s+`cft_archive_bind\(r\)`\.)\*\*"),
+                       "” Its second: “",
+                       prose(NAME, "README.md", r"\*\*(Do not load any ias15_cft checkpoint from Python on Windows),\*\*"),
+                       ".”"]),
         _dossier.list_([
             [prose(NAME, "README.md", r"\| the tree code \(`REB_GRAVITY_TREE`\) \| "
                                        r"(this is direct summation\. `REB_GRAVITY_COMPENSATED` is refused too: a "
@@ -55,7 +70,16 @@ def _sections(built):
             [L(facts.pin(NAME).href("docs/VALIDATION.md", 124), _dossier.ledger_title(NAME, "docs/VALIDATION.md", 124))],
             [_dossier.ledger_date(NAME, "docs/VALIDATION.md", 3639), " — ",
              L(facts.pin(NAME).href("docs/VALIDATION.md", 3639), _dossier.ledger_title(NAME, "docs/VALIDATION.md", 3639))],
-        ])])
+            [_dossier.ledger_date(NAME, "docs/VALIDATION.md", 8408), " — ",
+             L(facts.pin(NAME).href("docs/VALIDATION.md", 8408), _dossier.ledger_title(NAME, "docs/VALIDATION.md", 8408))],
+            [_dossier.ledger_date(NAME, "docs/VALIDATION.md", 8722), " — ",
+             L(facts.pin(NAME).href("docs/VALIDATION.md", 8722), _dossier.ledger_title(NAME, "docs/VALIDATION.md", 8722))],
+        ]),
+        _dossier.para(["What the newest of these does not establish, in its own words: “",
+                       prose(NAME, "docs/VALIDATION.md",
+                             r"- (\*\*New library code on the desktop\.\*\* Without HIP the two pins compile\s+to the "
+                             r"same machine code \(above\), so the desktop checks hold the build\s+and its identity\. "
+                             r"The new code ran only in the GPU builds\.)"), "”"])])
 
     kept_failures = S("Kept failures", [_dossier.list_([
         [prose(NAME, "docs/VALIDATION.md",
@@ -77,6 +101,22 @@ def _sections(built):
          ". Fixed by commit ",
          _dossier.kept_failure(NAME, "e12aed9", "every banner prints light_ran(steps), the count that actually ran"),
          "."],
+        [prose(NAME, "docs/VALIDATION.md",
+               r"(state_to_problem\.py wrote the name, G, N and the bodies\.\s+Round 4's P0 gave the grammar its "
+               r"`active` and `zonal` lines, and no one\s+owned this tool, so it dropped them \(entry 46's limits, "
+               r"READ by\s+DEBRIS-A\)\. No gate ran either tool\.)"),
+         " — ", _dossier.ledger_date(NAME, "docs/VALIDATION.md", 6646), ", ",
+         L(facts.pin(NAME).href("docs/VALIDATION.md", 6646), _dossier.ledger_title(NAME, "docs/VALIDATION.md", 6646)),
+         ". The entry names its fix “",
+         prose(NAME, "docs/VALIDATION.md", r"### (The fix, `68551e2` to `06c4384`)"),
+         "”, by these commits: ",
+         _dossier.kept_failure(NAME, "68551e2", "the tools, the gate and its leg, in the entry's words"), ", ",
+         _dossier.kept_failure(NAME, "ac2a152", "the entry names it as the commit after its verifier's first look"), " and ",
+         _dossier.kept_failure(NAME, "06c4384", "the entry names it as the commit after its verifier's second look"),
+         ". Of them the entry says: “",
+         prose(NAME, "docs/VALIDATION.md",
+               r"(VS, the fix's verifier, said READY on `68551e2`, with a\s+defect and a gap in the gate that "
+               r"`ac2a152` answers, and READY on\s+`ac2a152`, with three items that `06c4384` answers)\."), ".”"],
     ])])
 
     test_it = S("Test it", [_dossier.list_([
@@ -89,7 +129,14 @@ def _sections(built):
         [C("make check"), ": ", prose(NAME, "CLAUDE.md", r"\| `make check` \| (every gate at every format, "
            r"\*\*never skips\*\*) \|", display="every gate at every format, never skipping one"), ", ",
          prose(NAME, "CLAUDE.md", r"\| `make check` \|[^|]+\| ([^|\n]+?) \|$", num=True), "."],
-    ], ordered=True)])
+    ], ordered=True),
+        _dossier.para(["The cells are CLAUDE.md's “last measured” column, and CLAUDE.md says under it: “",
+                       prose(NAME, "CLAUDE.md",
+                             r"(24 legs each at `d9c8c8c`, 25 since check_reversal \(entry 52\), and 26\s+since "
+                             r"check_wave \(entry 56\): count the `--leg` lines under each target,\s+since every "
+                             r"round adds some\.\s+A time from a shared host is that host's load as much as the "
+                             r"suite's,\s+and the rows are not like for like: `9e9879f`'s and round 5's ran from\s+"
+                             r"clean with the build, round 4's on a built tree\.)"), "”"])])
 
     prove_it_wrong = S("Prove it wrong", [
         _dossier.prove_it_wrong_opening(built),
