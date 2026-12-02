@@ -1,7 +1,7 @@
 {
  "about": "The one list of what this site reads. Every figure on it is read at one of these commits, or from the GitHub snapshot named here, and nowhere else. A pin moves only by a dated commit that changes this file (docs/SPEC.md, decisions 3 and 4). A key 'owner/name' is another owner's repository. A pin with a dir is read from the owner's clone of that name; one without is read only from the site's own clone under .cache/, fetched with LOGANW_FETCH=1. workflows classifies every GitHub Actions workflow the snapshot lists for a repository, read from what it runs: 'verifies' runs checks that can fail on a wrong result, 'builds' compiles, packages or lints without them, 'deploys' publishes a site, an image or a release. An unclassified workflow refuses the build.",
  "owner": "loganw234",
- "snapshot": "sources/github-2026-12-01-2031.json",
+ "snapshot": "sources/github-2026-12-02-0454.json",
  "repos": {
   "PrettyCloud": {"dir": "PrettyCloud", "commit": "5161daa", "workflows": {"pages-build-deployment": "deploys"}},
   "atlas-darkroom": {"dir": "atlas-darkroom", "commit": "c1b9b6e","workflows": {"tests": "verifies", "cadence-image": "deploys"}},
@@ -16,11 +16,11 @@
   "QRO-Crate": {"dir": "QRO-Crate", "commit": "4ddb35a", "workflows": {}},
   "softfloat-bootstrap": {"commit": "a23a0ff", "workflows": {}},
   "muse-softfloat": {"commit": "b78af18", "workflows": {"Library CI": "verifies", "Deploy demo site to GitHub Pages": "deploys"}},
-  "muse-softfloat-toy": {"commit": "b74a0aa", "workflows": {"Deploy live emulator to GitHub Pages": "deploys"}},
+  "muse-softfloat-toy": {"commit": "b74a0aa", "workflows": {"Deploy live emulator to GitHub Pages": "verifies"}},
   "cft-debris": {"commit": "969b8f4", "workflows": {}},
   "edsdk-bridge": {"commit": "e530c71", "workflows": {"CI": "verifies"}},
-  "ProbeTab": {"commit": "90d3fe1", "workflows": {"Pages": "deploys"}},
-  "ML-AirHockey": {"commit": "0f78163", "workflows": {"pages": "deploys"}},
+  "ProbeTab": {"commit": "90d3fe1", "workflows": {"Pages": "verifies"}},
+  "ML-AirHockey": {"commit": "0f78163", "workflows": {"pages": "verifies"}},
   "Portal-ML": {"commit": "8b4a029", "workflows": {"CI": "verifies"}},
   "Undertone": {"commit": "8ee0978", "workflows": {}},
   "Quantum-Film": {"dir": "moth-quantum", "commit": "3a73823", "verified_by": {"ledger": {"path": "docs/VALIDATION.md", "passes": {"the full runner, N passed, none skipped": "`(?:make verify|run\\.sh)(?: --require-all)?`(?: with `--require-all`)?(?: \\(run [^)]*\\))?:?\\s+\\d+ passed,\\s+none skipped"}}}, "workflows": {"Pages": "deploys"}},

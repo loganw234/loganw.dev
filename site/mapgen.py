@@ -561,8 +561,9 @@ def svg_narrow(M, omit=None, dim_lane=None):
         # 2 at a time, the eight tried in turn at each distance: under it or
         # above it, further down or up; beside it, down, then up. It takes
         # the first that fits strictly, or else the first that fits at all;
-        # past 120 it is pushed down past what it covers. At round 4's
-        # snapshot one label moves, cft-rebound's, 6 above its place.
+        # past 120 it is pushed down past what it covers. (Round 4's
+        # cft-rebound, born days before three other Determinism nodes, moves
+        # up out of their way.)
         for strict in (True, False):
             for step in range(0, 122, 2):
                 for anchor, lx, ly, side in spots(name):

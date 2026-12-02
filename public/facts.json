@@ -124,10 +124,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -191,7 +191,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -225,7 +225,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -547,7 +547,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -581,7 +581,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -704,10 +704,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {
@@ -1373,10 +1373,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -1440,7 +1440,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -1474,7 +1474,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -1796,7 +1796,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -1830,7 +1830,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -1953,10 +1953,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {
@@ -2201,10 +2201,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -2268,7 +2268,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -2302,7 +2302,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -2624,7 +2624,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -2658,7 +2658,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -2781,10 +2781,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {
@@ -2838,7 +2838,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -2872,7 +2872,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -2906,7 +2906,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -2940,7 +2940,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -2974,7 +2974,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3008,7 +3008,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3042,7 +3042,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3076,7 +3076,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3110,7 +3110,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3144,7 +3144,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3178,7 +3178,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3212,7 +3212,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3228,7 +3228,7 @@
    "raw": "2026-09-23",
    "said": "",
    "text": "2026-09-23",
-   "where": "GitHub snapshot 2026-12-01: created (a fork - dated by GitHub's record of when the fork itself was made, in UTC, never by a commit, since its earliest commit belongs to the project it forked)"
+   "where": "GitHub snapshot 2026-12-02: created (a fork - dated by GitHub's record of when the fork itself was made, in UTC, never by a commit, since its earliest commit belongs to the project it forked)"
   },
   {
    "args": {
@@ -3246,7 +3246,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3262,7 +3262,7 @@
    "raw": "2025-11-04",
    "said": "",
    "text": "2025-11-04",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3280,7 +3280,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3296,7 +3296,7 @@
    "raw": "2025-11-06",
    "said": "",
    "text": "2025-11-06",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3314,7 +3314,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3348,7 +3348,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3387,7 +3387,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3426,7 +3426,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3460,7 +3460,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3494,7 +3494,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3528,7 +3528,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3562,7 +3562,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3617,7 +3617,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3651,7 +3651,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3685,7 +3685,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3719,7 +3719,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3753,7 +3753,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -3787,7 +3787,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -4580,7 +4580,7 @@
    "raw": "2026-06-29 2026-07-25",
    "said": "",
    "text": "06-29 to 07-25",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -4599,7 +4599,7 @@
    "raw": "22",
    "said": "",
    "text": "22",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {},
@@ -4610,10 +4610,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {
@@ -4703,7 +4703,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -4782,7 +4782,7 @@
    "raw": "2026-09-18T14:37:16Z",
    "said": "",
    "text": "2026-09-18",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -4814,7 +4814,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -4928,7 +4928,7 @@
    "raw": "2026-11-30T22:19:14Z",
    "said": "",
    "text": "2026-11-30",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -4960,7 +4960,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -5071,7 +5071,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -5110,7 +5110,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -5147,7 +5147,7 @@
    "raw": "2026-09-21T19:37:16Z",
    "said": "",
    "text": "2026-09-21",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -5179,7 +5179,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -5216,7 +5216,7 @@
    "raw": "",
    "said": "",
    "text": "—",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -5232,7 +5232,7 @@
    "raw": "",
    "said": "",
    "text": "—",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -5353,7 +5353,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -5460,7 +5460,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -5588,7 +5588,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -5708,7 +5708,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -5800,7 +5800,7 @@
    "raw": "2026-11-03T11:20:22Z",
    "said": "",
    "text": "2026-11-03",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -5832,7 +5832,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -5939,7 +5939,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -6004,17 +6004,17 @@
    "args": {
     "name": "muse-softfloat-toy"
    },
-   "detail": "no workflow of it verifies, and no ledger line is declared as a pass",
-   "href": "https://github.com/loganw234/muse-softfloat-toy/tree/b74a0aa5ca5349c2bec5aa4e971b1611317d2528",
+   "detail": "muse-softfloat-toy: workflow Deploy live emulator to GitHub Pages passed on b74a0aa, created 2026-11-09T04:11:13Z (2026-11-08 21:11 -0700 on the pinned commit's calendar); the newest pass at or before the pin",
+   "href": "https://github.com/loganw234/muse-softfloat-toy/actions/runs/42560388975",
    "id": 340,
-   "kind": "git",
+   "kind": "api",
    "method": "facts.last_verified",
    "num": true,
    "private": false,
-   "raw": "",
+   "raw": "2026-11-09T04:11:13Z",
    "said": "",
-   "text": "—",
-   "where": "muse-softfloat-toy b74a0aa"
+   "text": "2026-11-08",
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -6046,7 +6046,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -6062,7 +6062,7 @@
    "raw": "A python based webtool and sdk wrapper for interacting with the Canon SDK to create shot sequences easily and automate shooting.",
    "said": "",
    "text": "A python based webtool and sdk wrapper for interacting with the Canon SDK to create shot sequences easily and automate shooting.",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -6098,7 +6098,7 @@
    "raw": "",
    "said": "",
    "text": "—",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -6114,7 +6114,7 @@
    "raw": "0/9",
    "said": "",
    "text": "0/9",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -6130,7 +6130,7 @@
    "raw": "A tool for stacking images captured on microscopes at various magnifications and exporting a final combined photo retaining detail at all magnifications in one image.",
    "said": "",
    "text": "A tool for stacking images captured on microscopes at various magnifications and exporting a final combined photo retaining detail at all magnifications in one image.",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -6166,7 +6166,7 @@
    "raw": "",
    "said": "",
    "text": "—",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -6182,7 +6182,7 @@
    "raw": "0/7",
    "said": "",
    "text": "0/7",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -6291,7 +6291,7 @@
    "raw": "2026-12-02T02:51:57Z",
    "said": "",
    "text": "2026-12-01",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -6323,7 +6323,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -6362,7 +6362,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -6378,7 +6378,7 @@
    "raw": "2026-09-05T15:34:29Z",
    "said": "",
    "text": "2026-09-05",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -6410,7 +6410,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -6449,7 +6449,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -6486,7 +6486,7 @@
    "raw": "2026-09-05T13:52:52Z",
    "said": "",
    "text": "2026-09-05",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -6518,7 +6518,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -6614,7 +6614,7 @@
    "raw": "2026-09-05T12:08:40Z",
    "said": "",
    "text": "2026-09-05",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -6646,7 +6646,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -6774,7 +6774,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -6902,7 +6902,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -7009,7 +7009,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -7049,7 +7049,7 @@
    "raw": "22",
    "said": "",
    "text": "22",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -7065,7 +7065,7 @@
    "raw": "2026-08-05T02:21:37Z",
    "said": "",
    "text": "2026-08-04",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -7097,7 +7097,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -7183,17 +7183,17 @@
    "args": {
     "name": "ProbeTab"
    },
-   "detail": "no workflow of it verifies, and no ledger line is declared as a pass",
-   "href": "https://github.com/loganw234/ProbeTab/tree/90d3fe11589b977bcdf86aeded14ee92b06e7ea0",
+   "detail": "ProbeTab: workflow Pages passed on 90d3fe1, created 2026-12-02T00:23:23Z (2026-12-01 17:23 -0700 on the pinned commit's calendar); the newest pass at or before the pin",
+   "href": "https://github.com/loganw234/ProbeTab/actions/runs/46778455816",
    "id": 406,
-   "kind": "git",
+   "kind": "api",
    "method": "facts.last_verified",
    "num": true,
    "private": false,
-   "raw": "",
+   "raw": "2026-12-02T00:23:23Z",
    "said": "",
-   "text": "—",
-   "where": "ProbeTab 90d3fe1"
+   "text": "2026-12-01",
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -7225,7 +7225,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -7311,17 +7311,17 @@
    "args": {
     "name": "ML-AirHockey"
    },
-   "detail": "no workflow of it verifies, and no ledger line is declared as a pass",
-   "href": "https://github.com/loganw234/ML-AirHockey/tree/0f7816379f18cc1ff10bf3bbdf084d8b7659c116",
+   "detail": "ML-AirHockey: workflow pages passed on 0f78163, created 2026-12-01T22:41:30Z (2026-12-01 15:41 -0700 on the pinned commit's calendar); the newest pass at or before the pin",
+   "href": "https://github.com/loganw234/ML-AirHockey/actions/runs/46762391518",
    "id": 413,
-   "kind": "git",
+   "kind": "api",
    "method": "facts.last_verified",
    "num": true,
    "private": false,
-   "raw": "",
+   "raw": "2026-12-01T22:41:30Z",
    "said": "",
-   "text": "—",
-   "where": "ML-AirHockey 0f78163"
+   "text": "2026-12-01",
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -7353,7 +7353,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -7491,7 +7491,7 @@
    "raw": "2026-11-27T16:49:28Z",
    "said": "",
    "text": "2026-11-27",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -7523,7 +7523,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -7651,7 +7651,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -7847,7 +7847,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -7934,10 +7934,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -8001,7 +8001,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -8035,7 +8035,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -8357,7 +8357,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -8391,7 +8391,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -8514,10 +8514,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {
@@ -9200,10 +9200,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -9267,7 +9267,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -9301,7 +9301,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -9623,7 +9623,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -9657,7 +9657,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -9780,10 +9780,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {
@@ -10150,10 +10150,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -10217,7 +10217,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -10251,7 +10251,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -10573,7 +10573,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -10607,7 +10607,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -10730,10 +10730,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {
@@ -30758,10 +30758,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -30825,7 +30825,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -30859,7 +30859,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -31181,7 +31181,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -31215,7 +31215,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -31338,10 +31338,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {
@@ -32633,10 +32633,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -32700,7 +32700,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -32734,7 +32734,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -33056,7 +33056,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -33090,7 +33090,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -33213,10 +33213,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {
@@ -33756,7 +33756,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -33814,7 +33814,7 @@
    "raw": "2026-09-23",
    "said": "",
    "text": "2026-09-23",
-   "where": "GitHub snapshot 2026-12-01: created (a fork - dated by GitHub's record of when the fork itself was made, in UTC, never by a commit, since its earliest commit belongs to the project it forked)"
+   "where": "GitHub snapshot 2026-12-02: created (a fork - dated by GitHub's record of when the fork itself was made, in UTC, never by a commit, since its earliest commit belongs to the project it forked)"
   },
   {
    "args": {
@@ -33851,7 +33851,7 @@
    "raw": "2018-05-23",
    "said": "",
    "text": "2018-05-23",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -33885,7 +33885,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -33919,7 +33919,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -33953,7 +33953,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -33987,7 +33987,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34021,7 +34021,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34055,7 +34055,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34089,7 +34089,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34123,7 +34123,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34157,7 +34157,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34191,7 +34191,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34225,7 +34225,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34259,7 +34259,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34275,7 +34275,7 @@
    "raw": "2026-09-23",
    "said": "",
    "text": "2026-09-23",
-   "where": "GitHub snapshot 2026-12-01: created (a fork - dated by GitHub's record of when the fork itself was made, in UTC, never by a commit, since its earliest commit belongs to the project it forked)"
+   "where": "GitHub snapshot 2026-12-02: created (a fork - dated by GitHub's record of when the fork itself was made, in UTC, never by a commit, since its earliest commit belongs to the project it forked)"
   },
   {
    "args": {
@@ -34293,7 +34293,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34309,7 +34309,7 @@
    "raw": "2025-11-04",
    "said": "",
    "text": "2025-11-04",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34327,7 +34327,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34343,7 +34343,7 @@
    "raw": "2025-11-06",
    "said": "",
    "text": "2025-11-06",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34361,7 +34361,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34395,7 +34395,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34434,7 +34434,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34473,7 +34473,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34507,7 +34507,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34541,7 +34541,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34575,7 +34575,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34609,7 +34609,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34664,7 +34664,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34698,7 +34698,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34732,7 +34732,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34766,7 +34766,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34800,7 +34800,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -34834,7 +34834,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -35627,7 +35627,7 @@
    "raw": "2026-06-29 2026-07-25",
    "said": "",
    "text": "06-29 to 07-25",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -35646,7 +35646,7 @@
    "raw": "22",
    "said": "",
    "text": "22",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {},
@@ -35657,10 +35657,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -35685,10 +35685,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -35752,7 +35752,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -35786,7 +35786,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -36108,7 +36108,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -36142,7 +36142,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -36265,10 +36265,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {
@@ -36304,7 +36304,7 @@
    "raw": "A python based webtool and sdk wrapper for interacting with the Canon SDK to create shot sequences easily and automate shooting.",
    "said": "",
    "text": "A python based webtool and sdk wrapper for interacting with the Canon SDK to create shot sequences easily and automate shooting.",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -36320,7 +36320,7 @@
    "raw": "A tool for stacking images captured on microscopes at various magnifications and exporting a final combined photo retaining detail at all magnifications in one image.",
    "said": "",
    "text": "A tool for stacking images captured on microscopes at various magnifications and exporting a final combined photo retaining detail at all magnifications in one image.",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -36359,7 +36359,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -36398,7 +36398,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -36762,7 +36762,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -36812,7 +36812,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -36846,7 +36846,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -36880,7 +36880,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -36914,7 +36914,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -36948,7 +36948,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -36982,7 +36982,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37016,7 +37016,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37050,7 +37050,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37084,7 +37084,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37118,7 +37118,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37152,7 +37152,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37186,7 +37186,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37202,7 +37202,7 @@
    "raw": "2026-09-23",
    "said": "",
    "text": "2026-09-23",
-   "where": "GitHub snapshot 2026-12-01: created (a fork - dated by GitHub's record of when the fork itself was made, in UTC, never by a commit, since its earliest commit belongs to the project it forked)"
+   "where": "GitHub snapshot 2026-12-02: created (a fork - dated by GitHub's record of when the fork itself was made, in UTC, never by a commit, since its earliest commit belongs to the project it forked)"
   },
   {
    "args": {
@@ -37220,7 +37220,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37236,7 +37236,7 @@
    "raw": "2025-11-04",
    "said": "",
    "text": "2025-11-04",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37254,7 +37254,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37270,7 +37270,7 @@
    "raw": "2025-11-06",
    "said": "",
    "text": "2025-11-06",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37288,7 +37288,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37322,7 +37322,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37361,7 +37361,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37400,7 +37400,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37434,7 +37434,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37468,7 +37468,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37502,7 +37502,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37536,7 +37536,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37591,7 +37591,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37625,7 +37625,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37659,7 +37659,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37693,7 +37693,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37727,7 +37727,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -37761,7 +37761,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -38554,7 +38554,7 @@
    "raw": "2026-06-29 2026-07-25",
    "said": "",
    "text": "06-29 to 07-25",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -38573,7 +38573,7 @@
    "raw": "22",
    "said": "",
    "text": "22",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {},
@@ -38584,10 +38584,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -38612,10 +38612,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -38679,7 +38679,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -38713,7 +38713,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -39035,7 +39035,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -39069,7 +39069,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -39192,10 +39192,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {
@@ -39339,7 +39339,7 @@
    "raw": "22",
    "said": "",
    "text": "22",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -39499,7 +39499,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -39533,7 +39533,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -39567,7 +39567,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -39601,7 +39601,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -39635,7 +39635,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -39669,7 +39669,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -39703,7 +39703,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -39737,7 +39737,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -39771,7 +39771,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -39805,7 +39805,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -39839,7 +39839,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -39873,7 +39873,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -39889,7 +39889,7 @@
    "raw": "2026-09-23",
    "said": "",
    "text": "2026-09-23",
-   "where": "GitHub snapshot 2026-12-01: created (a fork - dated by GitHub's record of when the fork itself was made, in UTC, never by a commit, since its earliest commit belongs to the project it forked)"
+   "where": "GitHub snapshot 2026-12-02: created (a fork - dated by GitHub's record of when the fork itself was made, in UTC, never by a commit, since its earliest commit belongs to the project it forked)"
   },
   {
    "args": {
@@ -39907,7 +39907,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -39923,7 +39923,7 @@
    "raw": "2025-11-04",
    "said": "",
    "text": "2025-11-04",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -39941,7 +39941,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -39957,7 +39957,7 @@
    "raw": "2025-11-06",
    "said": "",
    "text": "2025-11-06",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -39975,7 +39975,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -40009,7 +40009,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -40048,7 +40048,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -40087,7 +40087,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -40121,7 +40121,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -40155,7 +40155,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -40189,7 +40189,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -40223,7 +40223,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -40278,7 +40278,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -40312,7 +40312,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -40346,7 +40346,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -40380,7 +40380,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -40414,7 +40414,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -40448,7 +40448,7 @@
    "raw": "public",
    "said": "",
    "text": "public",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -41241,7 +41241,7 @@
    "raw": "2026-06-29 2026-07-25",
    "said": "",
    "text": "06-29 to 07-25",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -41260,7 +41260,7 @@
    "raw": "22",
    "said": "",
    "text": "22",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {},
@@ -41271,10 +41271,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {
@@ -41557,10 +41557,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -41624,7 +41624,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -41658,7 +41658,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -41980,7 +41980,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -42014,7 +42014,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -42137,10 +42137,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -42165,10 +42165,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -42232,7 +42232,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -42266,7 +42266,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -42588,7 +42588,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -42622,7 +42622,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -42745,10 +42745,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {
@@ -43703,10 +43703,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -43770,7 +43770,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -43804,7 +43804,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -44126,7 +44126,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -44160,7 +44160,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -44283,10 +44283,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {
@@ -44376,7 +44376,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -44455,7 +44455,7 @@
    "raw": "2026-09-18T14:37:16Z",
    "said": "",
    "text": "2026-09-18",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -44487,7 +44487,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -44601,7 +44601,7 @@
    "raw": "2026-11-30T22:19:14Z",
    "said": "",
    "text": "2026-11-30",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -44633,7 +44633,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -44744,7 +44744,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -44783,7 +44783,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -44820,7 +44820,7 @@
    "raw": "2026-09-21T19:37:16Z",
    "said": "",
    "text": "2026-09-21",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -44852,7 +44852,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -44889,7 +44889,7 @@
    "raw": "",
    "said": "",
    "text": "—",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -44905,7 +44905,7 @@
    "raw": "",
    "said": "",
    "text": "—",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -45026,7 +45026,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -45133,7 +45133,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -45261,7 +45261,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -45381,7 +45381,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -45473,7 +45473,7 @@
    "raw": "2026-11-03T11:20:22Z",
    "said": "",
    "text": "2026-11-03",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -45505,7 +45505,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -45612,7 +45612,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -45677,17 +45677,17 @@
    "args": {
     "name": "muse-softfloat-toy"
    },
-   "detail": "no workflow of it verifies, and no ledger line is declared as a pass",
-   "href": "https://github.com/loganw234/muse-softfloat-toy/tree/b74a0aa5ca5349c2bec5aa4e971b1611317d2528",
+   "detail": "muse-softfloat-toy: workflow Deploy live emulator to GitHub Pages passed on b74a0aa, created 2026-11-09T04:11:13Z (2026-11-08 21:11 -0700 on the pinned commit's calendar); the newest pass at or before the pin",
+   "href": "https://github.com/loganw234/muse-softfloat-toy/actions/runs/42560388975",
    "id": 2550,
-   "kind": "git",
+   "kind": "api",
    "method": "facts.last_verified",
    "num": true,
    "private": false,
-   "raw": "",
+   "raw": "2026-11-09T04:11:13Z",
    "said": "",
-   "text": "—",
-   "where": "muse-softfloat-toy b74a0aa"
+   "text": "2026-11-08",
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -45719,7 +45719,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -45735,7 +45735,7 @@
    "raw": "A python based webtool and sdk wrapper for interacting with the Canon SDK to create shot sequences easily and automate shooting.",
    "said": "",
    "text": "A python based webtool and sdk wrapper for interacting with the Canon SDK to create shot sequences easily and automate shooting.",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -45771,7 +45771,7 @@
    "raw": "",
    "said": "",
    "text": "—",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -45787,7 +45787,7 @@
    "raw": "0/9",
    "said": "",
    "text": "0/9",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -45803,7 +45803,7 @@
    "raw": "A tool for stacking images captured on microscopes at various magnifications and exporting a final combined photo retaining detail at all magnifications in one image.",
    "said": "",
    "text": "A tool for stacking images captured on microscopes at various magnifications and exporting a final combined photo retaining detail at all magnifications in one image.",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -45839,7 +45839,7 @@
    "raw": "",
    "said": "",
    "text": "—",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -45855,7 +45855,7 @@
    "raw": "0/7",
    "said": "",
    "text": "0/7",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -45964,7 +45964,7 @@
    "raw": "2026-12-02T02:51:57Z",
    "said": "",
    "text": "2026-12-01",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -45996,7 +45996,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -46035,7 +46035,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -46051,7 +46051,7 @@
    "raw": "2026-09-05T15:34:29Z",
    "said": "",
    "text": "2026-09-05",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -46083,7 +46083,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -46122,7 +46122,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -46159,7 +46159,7 @@
    "raw": "2026-09-05T13:52:52Z",
    "said": "",
    "text": "2026-09-05",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -46191,7 +46191,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -46287,7 +46287,7 @@
    "raw": "2026-09-05T12:08:40Z",
    "said": "",
    "text": "2026-09-05",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -46319,7 +46319,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -46447,7 +46447,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -46575,7 +46575,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -46682,7 +46682,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -46722,7 +46722,7 @@
    "raw": "22",
    "said": "",
    "text": "22",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -46738,7 +46738,7 @@
    "raw": "2026-08-05T02:21:37Z",
    "said": "",
    "text": "2026-08-04",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -46770,7 +46770,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -46856,17 +46856,17 @@
    "args": {
     "name": "ProbeTab"
    },
-   "detail": "no workflow of it verifies, and no ledger line is declared as a pass",
-   "href": "https://github.com/loganw234/ProbeTab/tree/90d3fe11589b977bcdf86aeded14ee92b06e7ea0",
+   "detail": "ProbeTab: workflow Pages passed on 90d3fe1, created 2026-12-02T00:23:23Z (2026-12-01 17:23 -0700 on the pinned commit's calendar); the newest pass at or before the pin",
+   "href": "https://github.com/loganw234/ProbeTab/actions/runs/46778455816",
    "id": 2616,
-   "kind": "git",
+   "kind": "api",
    "method": "facts.last_verified",
    "num": true,
    "private": false,
-   "raw": "",
+   "raw": "2026-12-02T00:23:23Z",
    "said": "",
-   "text": "—",
-   "where": "ProbeTab 90d3fe1"
+   "text": "2026-12-01",
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -46898,7 +46898,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -46984,17 +46984,17 @@
    "args": {
     "name": "ML-AirHockey"
    },
-   "detail": "no workflow of it verifies, and no ledger line is declared as a pass",
-   "href": "https://github.com/loganw234/ML-AirHockey/tree/0f7816379f18cc1ff10bf3bbdf084d8b7659c116",
+   "detail": "ML-AirHockey: workflow pages passed on 0f78163, created 2026-12-01T22:41:30Z (2026-12-01 15:41 -0700 on the pinned commit's calendar); the newest pass at or before the pin",
+   "href": "https://github.com/loganw234/ML-AirHockey/actions/runs/46762391518",
    "id": 2623,
-   "kind": "git",
+   "kind": "api",
    "method": "facts.last_verified",
    "num": true,
    "private": false,
-   "raw": "",
+   "raw": "2026-12-01T22:41:30Z",
    "said": "",
-   "text": "—",
-   "where": "ML-AirHockey 0f78163"
+   "text": "2026-12-01",
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -47026,7 +47026,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -47164,7 +47164,7 @@
    "raw": "2026-11-27T16:49:28Z",
    "said": "",
    "text": "2026-11-27",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -47196,7 +47196,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -47324,7 +47324,7 @@
    "raw": "",
    "said": "",
    "text": "",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {},
@@ -47363,10 +47363,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -47430,7 +47430,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -47464,7 +47464,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -47786,7 +47786,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -47820,7 +47820,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -47943,10 +47943,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {
@@ -48417,7 +48417,7 @@
    "raw": "2026-11-30T22:19:14Z",
    "said": "",
    "text": "2026-11-30",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -50581,10 +50581,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -50648,7 +50648,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -50682,7 +50682,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -51004,7 +51004,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -51038,7 +51038,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -51161,10 +51161,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {
@@ -52607,10 +52607,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -52674,7 +52674,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -52708,7 +52708,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -53030,7 +53030,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -53064,7 +53064,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -53187,10 +53187,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {
@@ -54515,10 +54515,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -54582,7 +54582,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -54616,7 +54616,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -54938,7 +54938,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -54972,7 +54972,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -55095,10 +55095,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {
@@ -57043,10 +57043,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -57110,7 +57110,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -57144,7 +57144,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -57466,7 +57466,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -57500,7 +57500,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -57623,10 +57623,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {
@@ -59265,10 +59265,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   },
   {
    "args": {},
@@ -59332,7 +59332,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -59366,7 +59366,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -59688,7 +59688,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -59722,7 +59722,7 @@
    "raw": "private",
    "said": "",
    "text": "private",
-   "where": "GitHub snapshot 2026-12-01"
+   "where": "GitHub snapshot 2026-12-02"
   },
   {
    "args": {
@@ -59845,10 +59845,10 @@
    "method": "facts.snapshot_date",
    "num": true,
    "private": false,
-   "raw": "2026-12-01T20:31:22-07:00",
+   "raw": "2026-12-02T04:54:09-07:00",
    "said": "",
-   "text": "2026-12-01",
-   "where": "sources/github-2026-12-01-2031.json"
+   "text": "2026-12-02",
+   "where": "sources/github-2026-12-02-0454.json"
   }
  ],
  "pins": {
@@ -59883,5 +59883,5 @@
   "muse-softfloat-toy": "b74a0aa",
   "softfloat-bootstrap": "a23a0ff"
  },
- "snapshot": "sources/github-2026-12-01-2031.json"
+ "snapshot": "sources/github-2026-12-02-0454.json"
 }

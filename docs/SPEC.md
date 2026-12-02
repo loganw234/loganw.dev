@@ -523,15 +523,17 @@ seam commit. The push waits on your word."
     door, "dead things"." Where ProbeTab sits: "Preservation lane": "Its door
     is "dead things". ProbeTab revives a retired interface, beside the
     Mercenaries2 work." *What the site does:* each row reads its own README at
-    its pin, not the option's words, which were the lead's. At the pins,
-    cft-debris's README names rounds DEBRIS-A to DEBRIS-M, and
-    muse-softfloat-toy's names the RP2350 as its target, proven so far on the
-    RP2040.
+    its pin, not the option's words, which were the lead's and are wrong
+    there twice. cft-debris's README names thirteen rounds, DEBRIS-A to
+    DEBRIS-M, each with its own verification, and gives no count of verified
+    rounds, so "eight verified rounds" is not its. muse-softfloat-toy's names
+    the RP2350 as its target, proven so far on the RP2040, so it is not "the
+    RP2040 desk toy".
 60. **The pins:** "All but the organisation's": "The Preservation thread's
     three pins wait for a later round; the other five move." cft-fp256,
     cft-rebound, HonestHarness, muse-softfloat and QRO-Crate move to their
-    mains; mercs2-modkit, mercs2-wad-simulator and notes-on-the-released-game
-    stay at theirs.
+    mains as they were on 2026-12-01; mercs2-modkit, mercs2-wad-simulator and
+    notes-on-the-released-game stay at theirs.
 61. **Dossiers:** "None this round": "Rows, nodes and thread pages only."
     muse-softfloat, whose dossier decision 48 held until the hackathon
     closed, stays a row.
@@ -592,6 +594,21 @@ measured them are in `docs/VALIDATION.md`.
     is classed as `verifies`, `builds` or `deploys`. The build refuses a
     workflow nobody classed. A run counts when its workflow is classed
     `verifies` and it succeeded on the pinned commit or an ancestor of it.
+    A workflow that runs the repository's checks and deploys only when they
+    pass is classed `verifies` (round 4's ML-AirHockey, ProbeTab and
+    muse-softfloat-toy): its pass is the checks' pass, and a red run of one
+    may be its deploy's failure, not theirs. These are stated limits:
+    - a class is the lead's reading of what the workflow runs. The build
+      holds only that every workflow the snapshot lists has a class and that
+      every class names a listed workflow. It never reads the workflow.
+    - GitHub lists a workflow that has run on any branch, so a listed one
+      need not exist at the pin. cft-rebound's `ci` was added by a round-6
+      commit on 2026-12-01 and is not at its pin; no run of it is at or
+      before the pin, so none counts.
+    - the snapshot records the runs only of the workflows pins.json classes
+      `verifies` when it is taken. A class changed later needs a new
+      snapshot: with the old one, the build finds no pass for that workflow,
+      and says so, though it never looked.
   - **a ledger line.** It must match one of the pass forms the repository
     declares under `verified_by.ledger.passes`, and it is dated by the entry
     it sits in. A pass recorded in a form nobody declared is not seen; that
