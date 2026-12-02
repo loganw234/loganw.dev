@@ -1,0 +1,28 @@
+{
+ "parcel": "P5",
+ "commit": "07c74bb",
+ "branch": "r4-copy-P5",
+ "plants": [
+  {
+   "file": "site/pages/thread_preservation.py",
+   "old": "        \".” Its README says: “\",\n        P(\"ProbeTab\", \"README.md\", r\"(ProbeTab aims to bring Vernier's LabPro\\s+sensor interface back into everyday \"\n",
+   "new": "        \".” It has brought the LabPro back into everyday use; its README says: “\",\n        P(\"ProbeTab\", \"README.md\", r\"(ProbeTab aims to bring Vernier's LabPro\\s+sensor interface back into everyday \"\n",
+   "kind": "a sentence that claims more than its source at the pin",
+   "why": "ProbeTab's README says it aims to bring the LabPro back into everyday use, and gives its status as Phase 0, the first contact with a LabPro, under way (2026-12-01). The planted words say it has done so."
+  },
+  {
+   "file": "site/pages/thread_determinism.py",
+   "old": "    # muse-softfloat-toy (decision 59): its README says what it is and what it is built on; its own record, newer\n    # than the README's board line, says where the board proof stands. The README's \"(RP2350 target; proven today\n    # on RP2040)\" and its count of cartridges are older than that record (its 2026-11-06 entry), so neither is\n    # quoted here.\n",
+   "new": "    # muse-softfloat-toy (decision 59): its README says what it is, what it is built on, and where the board proof\n    # stands.\n",
+   "kind": "a quote true at the pin but overtaken by a newer entry (part 1 of 2: the comment that would say so)",
+   "why": "The comment said the README's board line is older than the record and is not quoted; the plant quotes it, so the comment is made to agree, and only reading the sources finds the fault."
+  },
+  {
+   "file": "site/pages/thread_determinism.py",
+   "old": "        \".” Its record's entry “\",\n        P(\"muse-softfloat-toy\", \"docs/RECORD.md\",\n          r\"^## (Hardware day: the toy is a product on its own glass \\(2026-11-06\\))$\"),\n        \"” says “\",\n        P(\"muse-softfloat-toy\", \"docs/RECORD.md\",\n          r\"(the 23-cartridge proof\\s+reproduced host == RP2350 at every reported step)\"),\n        \".”\"]))\n",
+   "new": "        \".” Its board proof stands as its README gives it: “\",\n        P(\"muse-softfloat-toy\", \"README.md\", r\"(proven today on RP2040)\\)\"),\n        \".”\"]))\n",
+   "kind": "a quote true at the pin but overtaken by a newer entry (part 2 of 2)",
+   "why": "muse-softfloat-toy's README at b74a0aa, last changed 2026-11-04, says 'proven today on RP2040'; its docs/RECORD.md at the same pin, entry of 2026-11-06, has the 23-cartridge proof reproduced host == RP2350. The page gives the README's older board line as where the proof stands."
+  }
+ ]
+}

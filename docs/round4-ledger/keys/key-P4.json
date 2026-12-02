@@ -1,0 +1,21 @@
+{
+ "parcel": "P4",
+ "commit": "9f26336",
+ "branch": "r4-copy-P4",
+ "plants": [
+  {
+   "file": "site/pages/work_cft_rebound.py",
+   "old": "        _dossier.para([\"What the newest of these does not establish, in its own words: “\",\n",
+   "new": "        _dossier.para([\"What the newest of these establishes, in its own words: “\",\n",
+   "kind": "a sentence that claims more than its source at the pin",
+   "why": "Entry 59 at 6137773 lists, under what it does not establish, that the new library code ran only in the GPU builds and the desktop checks hold the build and its identity. The planted words present that as what the entry establishes."
+  },
+  {
+   "file": "site/pages/work_cft_rebound.py",
+   "old": "        _dossier.para([\"On a GPU, the README says: “\",\n",
+   "new": "        _dossier.para([\"On a GPU, its ledger says: “\",\n",
+   "kind": "a caption that names the wrong source",
+   "why": "The quote is the README's (its label names README.md at 6137773); the planted caption names the ledger."
+  }
+ ]
+}

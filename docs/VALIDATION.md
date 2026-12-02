@@ -3169,3 +3169,36 @@ commit by its key's two plants alone.
 beside two reads of the lead's transcript, which slowed its build to 291 s
 and its controls to 1353 s, where the gate on `d25cacc` took 55 s and
 562 s (CLAUDE.md trap 19). It passed.
+
+## 2026-12-02 - round 4 pushed at Logan's word and live byte for byte; its ledger archived as docs/round4-ledger/
+
+**The gate before the push.** `bash verify/run.sh --require-all` on
+`f1bdc3f`, round4's tip, alone: VERDICT: PASS, nothing skipped; 11 passed;
+`--control` caught 529 of 529.
+
+**The push.** Logan answered in chat at 13:02: "Push it". GitHub's main was
+still `3c61c2c`. main fast-forwarded to `f1bdc3f`, and main alone was
+pushed, at 13:02. The site's workflow, run 46958901140, passed its gate and
+deployed on its first attempt, its deploy ending at 13:12. Live at
+https://loganw.dev/:
+- BUILD names `f1bdc3f`;
+- every other published file, 43 of 43, is byte-identical to the build;
+- /resume serves the same bytes as resume.html;
+- resume.pdf is served as application/pdf.
+
+**The round's end.** The five plant branches are kept in a bundle with the
+round's ledger, outside the repository, since their plants never reach
+main. `git bundle verify` passed on it, and the round's ledger gives its
+SHA-256. Then the plant branches and the parcels' five branches, each
+merged, were deleted. The round's fifteen worktrees, a verifier's copy of
+its worktree, and the eight verifiers' clones went to the Recycle Bin, not
+deleted, and emptying it is Logan's.
+
+**The archive.** Logan's answer, through the question tool: "Archive it
+(Recommended)". The round's ledger is copied into this repository as
+[round4-ledger/](round4-ledger/), as round 2's and round 3's were, as it
+stood at 13:20: every file but the bundle and a Python cache the lead's own
+scripts left in its tools. The ledger goes on outside the repository after
+the copy; its entries on this archive's own push are not in it. His second
+answer, "Push when it passes (Recommended)", sends this commit to main once
+its own full gate passes with nothing skipped.

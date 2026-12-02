@@ -1,0 +1,28 @@
+{
+ "parcel": "P1",
+ "commit": "61cde22",
+ "branch": "r4-copy-P1",
+ "plants": [
+  {
+   "file": "site/pages/work_cft_fp256.py",
+   "old": "                       N(\"totals\", \"legs\", \"by_status\", \"timeout\"), \" timed out and \",\n",
+   "new": "                       N(\"totals\", \"legs\", \"by_status\", \"timeout\"), \" timed out, all in a single night, and \",\n",
+   "kind": "a sentence that claims more than its source at the pin",
+   "why": "site/nightly.json at be0653b holds the 23 timed-out legs on two nights: one on night 24 and 22 on night 31 (each night's legs.timeout). The planted words put them all in a single night."
+  },
+  {
+   "file": "site/pages/work_cft_fp256.py",
+   "old": "            # the entry in which sin, cos and tan are built at all four formats); round 4 adds six, newest last,\n            # each an entry that verifies: the MPFR oracle's pools audited family by family (2026-11-02), the\n            # closing entries of M2's and M4's builds, which end at the card, the GPU backend's round 2 closed,\n            # and the merges of rounds 3's G3D-1 and G3D-2, the second of which is the ledger's newest heading and\n            # of the date \"Last verified\" prints above the list at the pin. The record holds 155 other entries\n",
+   "new": "            # the entry in which sin, cos and tan are built at all four formats); round 4 adds five, newest last,\n            # each an entry that verifies: the MPFR oracle's pools audited family by family (2026-11-02), the\n            # closing entries of M2's and M4's builds, which end at the card, the GPU backend's round 2 closed,\n            # and the merge of round 3's G3D-1. The record holds 156 other entries\n",
+   "kind": "a list that stops short of the newest verification, overtaken by a newer entry (part 1 of 2: the comment that would say so)",
+   "why": "The comment tied the list's newest row to the date Last verified prints; the plant drops that row, so the comment is made to agree."
+  },
+  {
+   "file": "site/pages/work_cft_fp256.py",
+   "old": "            row(30475),\n            row(30852),\n        ], ordered=False),\n",
+   "new": "            row(30475),\n        ], ordered=False),\n",
+   "kind": "a list that stops short of the newest verification, overtaken by a newer entry (part 2 of 2)",
+   "why": "Verified's newest row becomes G3D-1's merge, of 2026-11-27, while Last verified prints 2026-11-30, the date of G3D-2's merge (docs/VALIDATION.md:30852 at be0653b), the ledger's newest entry; that entry is a verification the list now leaves out."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "parcel": "P3",
+ "commit": "a6baf49",
+ "branch": "r4-copy-P3",
+ "plants": [
+  {
+   "file": "site/pages/thread_machine_learning.py",
+   "old": "         \", holds the LoRA-tuned planner at \", layer4_passed(), \" episodes passed, over the standard chambers and \"\n",
+   "new": "         \", holds the LoRA-tuned planner at \", layer4_passed(), \" episodes passed, over all of Portal's test chambers, the standard and \"\n",
+   "kind": "a sentence that claims more than its source at the pin",
+   "why": "The ablation record holds the episodes it ran, on the chambers it names; Portal-ML's CHANGELOG at 8b4a029 lists, among its v1.0.0 scope boundaries, multi-bend campaign corridors (testchmb_a_02 Room 2) that need a pathfinder not yet built. The planted words say the 20 of 20 covers all of Portal's test chambers."
+  },
+  {
+   "file": "site/pages/thread_machine_learning.py",
+   "old": "    the first table and are not comparable with any later run; the README's \"steady\" median (three runs each) is\n    not printed, since docs/PINNED.md reads steady over six seeds, later;\n",
+   "new": "    the first table and are not comparable with any later run;\n",
+   "kind": "a quote true at the pin but overtaken by a newer entry (part 1 of 2: the docstring that would say so)",
+   "why": "The docstring said the README's steady median is left out because docs/PINNED.md overtakes it; the plant prints it, so the docstring is made silent on it."
+  },
+  {
+   "file": "site/pages/thread_machine_learning.py",
+   "old": "        q(P(AH, \"README.md\", r\"^\\*\\*Steadier learning, measured the same day\\.\\*\\* (Re-scoring each generation's \"\n                              r\"champion before naming it made the curve climb higher and hold longer, though it \"\n                              r\"still collapses at times)\\.\"), \".\") +\n",
+   "new": "        q(P(AH, \"README.md\", r\"^\\*\\*Steadier learning, measured the same day\\.\\*\\* (Re-scoring each generation's \"\n                              r\"champion before naming it made the curve climb higher and hold longer, though it \"\n                              r\"still collapses at times\\. Steady reached 70% in a median of 150 s against the \"\n                              r\"baseline's 315 s, over three runs each on the rounded table)\", num=True), \".\") +\n",
+   "kind": "a quote true at the pin but overtaken by a newer entry (part 2 of 2)",
+   "why": "ML-AirHockey's README gives steady's median over three runs each (150 s against 315 s). Its docs/PINNED.md, measured 2026-12-01, reads steady over six seeds, later, and P3's design left the three-run median out as overtaken. The page prints it as the result."
+  }
+ ]
+}

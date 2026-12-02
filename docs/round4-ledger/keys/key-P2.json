@@ -1,0 +1,35 @@
+{
+ "parcel": "P2",
+ "commit": "0e7c1bb",
+ "branch": "r4-copy-P2",
+ "plants": [
+  {
+   "file": "site/pages/corrections.py",
+   "old": "# gate of 2026-11-30 for its push. None is the gate of the commit the entry's own gate ran at.\n",
+   "new": "# gate of 2026-11-30 for its push.\n",
+   "kind": "a sentence that claims more than its source at the pin (part 1 of 2: the comment that would say so)",
+   "why": "The comment said no later box gate is the gate of the commit issue 1's own gate ran at; the plant says one is, so the comment is made silent on it."
+  },
+  {
+   "file": "site/pages/corrections.py",
+   "old": "            entry_prose(CFT, CFT_LEDGER, H, ISSUE1_OWN_GATE), \"”. Later entries ran other gates on the box, at \"\n            \"other commits: the entry of \", pinned_entry_date(CFT, CFT_LEDGER, L), \" records “\",\n",
+   "new": "            entry_prose(CFT, CFT_LEDGER, H, ISSUE1_OWN_GATE), \"”. Later entries ran that gate again on the box: \"\n            \"the entry of \", pinned_entry_date(CFT, CFT_LEDGER, L), \" records “\",\n",
+   "kind": "a sentence that claims more than its source at the pin (part 2 of 2)",
+   "why": "Issue 1's own gate ran on the desktop at b9d60ebc. The later box gates the row quotes ran at 68e6f12d (the fixes' merge, 2026-11-02) and for the push at cd78a548 (2026-11-30): other commits, so other gates. The planted words say issue 1's gate itself was run again on the box, which decision 62 would read as the limit closed."
+  },
+  {
+   "file": "site/pages/verify.py",
+   "old": "    # run's own dates in the bullet before it), read from the entry headed 2026-11-27; the run's date is\n    # 2026-11-30, so both are printed and the run's is never called the entry's. The other clone ran the gate's\n",
+   "new": "    # run's own dates in the bullet before it), read from the entry headed 2026-11-27. The other clone ran the gate's\n",
+   "kind": "a caption that names the wrong source (part 1 of 2: the comment that would say so)",
+   "why": "The comment said the run's date is never called the entry's; the plant does, so the comment is made silent on it."
+  },
+  {
+   "file": "site/pages/verify.py",
+   "old": "        \"entry dated \", pinned_entry_date(\"cft-fp256\", VALIDATION, M3F3_ENTRY), \", whose box gate was “\",\n",
+   "new": "        \"run of \", pinned_entry_date(\"cft-fp256\", VALIDATION, M3F3_ENTRY), \", whose box gate was “\",\n",
+   "kind": "a caption that names the wrong source (part 2 of 2)",
+   "why": "The date printed is the entry's heading's, 2026-11-27; the golden run it quotes ran on 2026-11-30 (box_gate_m3f3.sh, 07:55:26 to 10:54:44). The planted caption calls the heading's date the run's."
+  }
+ ]
+}
