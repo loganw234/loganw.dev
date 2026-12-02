@@ -1,5 +1,5 @@
 """Threads: the section's own page (docs/SPEC.md: "the organising spine -
-three, not a project list"). Links to the three thread pages; P2's brief
+three, not a project list"; round 4 added a fourth, decision 57). Links to the four thread pages; P2's brief
 also puts the map's own negative controls here, since this is the section
 that owns the map's layout.
 """
@@ -7,7 +7,7 @@ import mapgen
 from render import esc
 
 PAGE = {"file": "threads.html", "nav": "Threads", "index": True, "title": "Threads — loganw.dev",
-        "description": "The organising spine, not a project list: Determinism, Film & photography, Preservation. "
+        "description": "The organising spine, not a project list: Determinism, Film & photography, Preservation, Machine learning. "
                        "Each has its own account, its own slice of the map, and its own door."}
 
 THREADS = [
@@ -19,6 +19,8 @@ THREADS = [
     ("Preservation", "thread-preservation.html",
      "A Mercenaries2 revival, its modding tooling, and the contributors to the repositories it reads, credited "
      "directly."),
+    ("Machine learning", "thread-machine-learning.html",
+     "A small network that learns air hockey, a layered agent for Portal, and a learner in FPGA fabric."),
 ]
 
 
@@ -58,7 +60,7 @@ def controls():
     #
     # The property survives without any of that: each thread page's own
     # render_page links Propose exactly when ctx["built"] names it, and not
-    # before. Checked here by calling the three real modules' render_page
+    # before. Checked here by calling the four real modules' render_page
     # directly, in memory, under both states - never touching public/, and
     # never writing a file at all. To show the check itself bites, two fake
     # doors are run through the same test: one that links early, and one
@@ -66,6 +68,7 @@ def controls():
     import pages.thread_determinism as _det
     import pages.thread_film as _film
     import pages.thread_preservation as _pres
+    import pages.thread_machine_learning as _ml
 
     def links_propose(render_page, built):
         html = render_page({"built": dict(built), "pages": {}})
@@ -76,7 +79,8 @@ def controls():
         missing = not links_propose(render_page, {"Propose": "propose.html"})
         return not early and not missing
 
-    for mod, label in ((_det, "thread-determinism"), (_film, "thread-film"), (_pres, "thread-preservation")):
+    for mod, label in ((_det, "thread-determinism"), (_film, "thread-film"), (_pres, "thread-preservation"),
+                       (_ml, "thread-machine-learning")):
         ok = door_ok(mod.render_page)
         out.append(("door-not-early", ok, "%s, rendered in memory with and without Propose in ctx['built']: %s"
                    % (label, "links it only once built, as it must" if ok
