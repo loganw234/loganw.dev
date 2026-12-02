@@ -554,6 +554,18 @@ seam commit. The push waits on your word."
       cardstress item quotes cft-fp256's own line on what the stage runs (the
       driver's suite and the nightly page's test), so it can't be read as the
       nightly run itself."
+63. **How a workflow is classed.** verifier-P0's third pass on P0 found
+    SPEC's new rule for classing a workflow `verifies` (a workflow is
+    `verifies` when every pass of it means the repository's checks ran)
+    wrong twice: binary-sites's `build` skips its browser check with no
+    chromium, and its `deploy-domains`, classed `deploys`, runs `build.py`'s
+    checks before every publish. No class, row or page was wrong. Asked how
+    P0 should settle it: "Purpose rule, go on (Recommended)": "SPEC classes
+    by a workflow's purpose, as rounds 1 to 3 did, and states a skipped check
+    as a limit. No class, row or page changes. The integration verifier reads
+    the new wording at the round's end, and the five parcels start designing
+    now." (2026-12-02, by 06:06:01, read from `date` right after the
+    answer.) Section 4's "Last verified" says it.
 
 ---
 
@@ -593,16 +605,19 @@ measured them are in `docs/VALIDATION.md`.
     is classed as `verifies`, `builds` or `deploys`. The build refuses a
     workflow nobody classed. A run counts when its workflow is classed
     `verifies` and it succeeded on the pinned commit or an ancestor of it.
-    A workflow is classed `verifies` when every pass of it means the
-    repository's checks ran and passed. One that runs its checks on every
-    run and deploys only when they pass is one (round 4's ML-AirHockey,
-    ProbeTab and muse-softfloat-toy); a red run of it may be its deploy's
-    failure, not its checks'. One that passes on most runs without checking
-    is not: mercs2-lua-essentials's "Release on version bump" runs on every
-    push to its master, but runs its syntax gate only when a new version is
-    due, and otherwise passes after reading the version, so it is classed
-    `deploys`. Its CI runs that gate and its other checks on every push to
-    master and every pull request. These are stated limits:
+    A class is the lead's reading of what a workflow is for, as in rounds 1
+    to 3 (Logan's word of 2026-12-02, decision 63). A repository's check
+    workflow is classed `verifies`. A deploy workflow is classed `verifies`
+    too where it holds the repository's only checks and runs them on every
+    run (round 4's ML-AirHockey, ProbeTab and muse-softfloat-toy), and a red
+    run of one may be its deploy's failure, not its checks'. Otherwise a
+    deploy or release workflow is classed `deploys`, whatever it checks on
+    the way: binary-sites's `deploy-domains`, whose `build.py` refuses a
+    wrong module hash before it publishes, and mercs2-lua-essentials's
+    "Release on version bump", whose syntax gate runs only when a new
+    version is due. A pass means the checks that run passed: binary-sites's
+    `build` skips its browser check on a runner with no chromium, and
+    passes without it. These are stated limits:
     - a class is the lead's reading of what the workflow runs. The build
       holds only that every workflow the snapshot lists has a class and that
       every class names a listed workflow. It never reads the workflow.
@@ -612,9 +627,9 @@ measured them are in `docs/VALIDATION.md`.
       the pin, so none counts.
     - the snapshot records the runs only of the workflows pins.json classes
       `verifies` when it is taken. A class changed later needs a new
-      snapshot: with the old one, the build finds no run of that workflow,
-      and the row prints "no pass recorded at or before the pin", though the
-      snapshot never looked up its runs.
+      snapshot: with the old one, the build would find no run of that
+      workflow, and the row's dash would say "no pass recorded at or before
+      the pin", though the snapshot never looked up its runs.
   - **a ledger line.** It must match one of the pass forms the repository
     declares under `verified_by.ledger.passes`, and it is dated by the entry
     it sits in. A pass recorded in a form nobody declared is not seen; that
