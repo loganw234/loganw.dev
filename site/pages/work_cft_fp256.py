@@ -100,11 +100,16 @@ def nightly_pairing(text, where=NIGHTLY):
     """Refuse a data file whose totals and newest night are not the same night's. The page prints the totals
     beside the newest night's number and date; a file in which `totals.nights`, `newest` and the last of
     `nights` come from different nights (the shape of round 3's resume, which paired the newest night's date
-    with an older night's totals) is refused by name. Returns the newest night's number and date."""
+    with an older night's totals) is refused by name, and so is one whose totals, newest or any night is not an
+    object (verifier-P1, round 4: such a file failed with an AttributeError, not by name). Returns the newest
+    night's number and date. A stated limit: it holds the nights, the newest night and the cases, and not the
+    legs, the slices or the disagreements, which the page also prints (verifier-P1, round 4)."""
     try:
         d = json.loads(text)
         t, newest, nights = d["totals"], d["newest"], d["nights"]
         last = nights[-1]
+        if not all(isinstance(x, dict) for x in [t, newest] + list(nights)):
+            raise TypeError("totals, newest and every night must each be an object")
     except (ValueError, KeyError, IndexError, TypeError) as e:
         raise Refusal("%s: not a file with totals, newest and nights: %r" % (where, e))
     if t.get("nights") != newest.get("night"):
@@ -184,7 +189,7 @@ def _sections(built):
         # Round 3, decision D2: the pin's own record disagrees with itself here, and the site quotes both lines
         # without settling it. It says neither that the profile stepped for issue 1's fix nor that it should have:
         # no file at the pin records a step for that fix (profile.py still reads (3, 1); the step to 3.1 that
-        # docs/COMPATIBILITY.md:1002 and docs/ROADMAP.md:6446 record is of 2026-10-13), and a site that said it
+        # docs/COMPATIBILITY.md:1002 and docs/ROADMAP.md:6550 record is of 2026-10-13; 6446 at 19de866), and a site that said it
         # would be the one deciding (verifier-P1's first pass, round 3).
         _dossier.para(["What CONFORMANCE.md says of the tree, “",
                        prose(NAME, "CONFORMANCE.md",
@@ -311,7 +316,8 @@ def _sections(built):
         # Round 3, decision D1: issue 1 is the third, in the place of the reserved-MODE-bit bullet, since the spec
         # gives this section "2-3". The words are the entry's own (docs/VALIDATION.md:26149 on); the fix is the
         # merge the entry names ("merged as 48e2aa22") and Corrections prints. One of the entry's four known
-        # limits, the oracle's pools, is quoted in "Prove it wrong"; the other three are in the entry, which the
+        # limits, the oracle's pools, was quoted in "Prove it wrong" until round 4, which quotes the pools' audit
+        # there instead (verifier-P1, round 4); the other three are in the entry, which the
         # date's label links (verifier-P1's first pass, round 3). Nothing here says who opened the issue: that is
         # GitHub's record. The entry is cited by its date, whose label links its heading, and not by its heading:
         # the heading calls the report "the first outside report", and the lead's ruling of 07:39:53 on the
